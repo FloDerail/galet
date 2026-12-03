@@ -2,7 +2,7 @@
 
 Galet — logiciel libre et open source de [Florian Dérail](https://florianderail.fr).
 
-## Non publié — Visionneuse et éditeur d'images intégrés
+## 0.13.0 — Visionneuse et éditeur d'images intégrés
 
 - 🖼️ **Visionneuse d'images** : double-clic ou clic droit → « Éditer l'image… » sur une image ouvre
   une fenêtre dédiée : navigation ←/→ dans les images du dossier, zoom (boutons, Ctrl+roulette),

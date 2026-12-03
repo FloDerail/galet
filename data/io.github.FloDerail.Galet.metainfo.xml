@@ -85,6 +85,9 @@
     <keyword>explorer</keyword>
   </keywords>
   <releases>
+    <release version="0.13.0" date="2026-12-03">
+      <description><p>Built-in image viewer and editor (crop, rotate, flip, resize, save as PNG/JPEG/WebP); without VTE outside the Flatpak, the Terminal menu opens the system's default terminal in the current folder.</p></description>
+    </release>
     <release version="0.12.0" date="2026-11-15">
       <description><p>Built-in help with all keyboard shortcuts and a guide; faster first Git deployment with progress.</p></description>
     </release>
