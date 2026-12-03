@@ -80,6 +80,8 @@ DEFAULTS = {
     "ai_enabled": False,
     "ai_url": "http://localhost:11434",
     "ai_model": "llama3.2",
+    "check_updates": True,
+    "last_update_check": 0,
     "ai_provider": "ollama",
     "ai_models": {},
     "ai_cloud_ok": [],
@@ -174,6 +176,7 @@ class GaletApplication(Adw.Application):
                                ("about", self._on_about),
                                ("preferences", self._on_preferences),
                                ("help", self._on_help),
+                               ("check-updates", self._on_check_updates),
                                ("quit", lambda *_a: self.quit())):
             action = Gio.SimpleAction.new(name, None)
             action.connect("activate", callback)
@@ -192,6 +195,9 @@ class GaletApplication(Adw.Application):
 
     def do_activate(self):
         self._new_window()
+        from . import updates
+
+        updates.check_automatically(self)
 
     def do_open(self, files, _n_files, _hint):
         window = self.get_active_window()
@@ -247,6 +253,38 @@ class GaletApplication(Adw.Application):
         dialog = PreferencesDialog(self)
         dialog.set_visible_page(dialog.help_page)
         dialog.present(self.get_active_window())
+
+    def _on_check_updates(self, *_args):
+        """Main menu → "Check for Updates…": ask GitHub, then report."""
+        from . import updates
+
+        window = self.get_active_window()
+        if window is not None:
+            window.toast(_("Checking for updates…"))
+
+        def done(error, release):
+            win = self.get_active_window()
+            if win is None:
+                return
+            if error is not None or release is None:
+                win.toast(_("Could not check for updates (offline?)"))
+                return
+            version = release["version"].lstrip("vV")
+            if not updates.is_newer(release["version"], __version__):
+                win.toast(_("Galet is up to date ({version})").format(version=__version__))
+                return
+            dialog = Adw.AlertDialog(
+                heading=_("Galet {version} is available").format(version=version),
+                body=release["body"] or _("A new version of Galet is ready."))
+            dialog.add_response("later", _("Later"))
+            dialog.add_response("download", _("Download"))
+            dialog.set_response_appearance("download", Adw.ResponseAppearance.SUGGESTED)
+            dialog.set_default_response("download")
+            dialog.set_close_response("later")
+            dialog.connect("response", lambda _d, r: updates.open_download_page(win) if r == "download" else None)
+            dialog.present(win)
+
+        updates.check(done)
 
     def _on_about(self, *_args):
         about = Adw.AboutDialog(

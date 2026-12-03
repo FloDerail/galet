@@ -14,11 +14,39 @@ msgstr ""
 msgid "Gemini CLI (command line)"
 msgstr ""
 
-#: galet/application.py:257
+#: galet/application.py:263
+msgid "Checking for updates…"
+msgstr ""
+
+#: galet/application.py:270
+msgid "Could not check for updates (offline?)"
+msgstr ""
+
+#: galet/application.py:274
+msgid "Galet is up to date ({version})"
+msgstr ""
+
+#: galet/application.py:277
+msgid "Galet {version} is available"
+msgstr ""
+
+#: galet/application.py:278
+msgid "A new version of Galet is ready."
+msgstr ""
+
+#: galet/application.py:279
+msgid "Later"
+msgstr ""
+
+#: galet/application.py:280
+msgid "Download"
+msgstr ""
+
+#: galet/application.py:295
 msgid "A Finder-inspired file manager with tabs, columns and colour tags.\nFree and open source software."
 msgstr ""
 
-#: galet/application.py:265
+#: galet/application.py:303
 msgid "Source Code"
 msgstr ""
 
@@ -1530,383 +1558,395 @@ msgstr ""
 msgid "Show path and status bar"
 msgstr ""
 
-#: galet/preferences.py:197
+#: galet/preferences.py:193
+msgid "Updates"
+msgstr ""
+
+#: galet/preferences.py:194
+msgid "Check for updates at startup"
+msgstr ""
+
+#: galet/preferences.py:195
+msgid "Once a day; a notification offers the download when a new version exists."
+msgstr ""
+
+#: galet/preferences.py:202
 msgid "Sidebar"
 msgstr ""
 
-#: galet/preferences.py:198
+#: galet/preferences.py:203
 msgid "Show these items in the sidebar"
 msgstr ""
 
-#: galet/preferences.py:211
+#: galet/preferences.py:216
 msgid "Folders"
 msgstr ""
 
-#: galet/preferences.py:213
+#: galet/preferences.py:218
 msgid "Folder Colours"
 msgstr ""
 
-#: galet/preferences.py:214
+#: galet/preferences.py:219
 msgid "Right-click a folder → Folder Colour to colour it."
 msgstr ""
 
-#: galet/preferences.py:215
+#: galet/preferences.py:220
 msgid "Colour folders with their tag colour"
 msgstr ""
 
-#: galet/preferences.py:216
+#: galet/preferences.py:221
 msgid "A folder tagged “Red” shows a red folder icon"
 msgstr ""
 
-#: galet/preferences.py:217
+#: galet/preferences.py:222
 msgid "Theme icon"
 msgstr ""
 
-#: galet/preferences.py:218
+#: galet/preferences.py:223
 msgid "Default colour of all folders"
 msgstr ""
 
-#: galet/preferences.py:228
+#: galet/preferences.py:233
 msgid "Add a Folder Colour"
 msgstr ""
 
-#: galet/preferences.py:229
+#: galet/preferences.py:234
 msgid "Name"
 msgstr ""
 
-#: galet/preferences.py:258
+#: galet/preferences.py:263
 msgid "Colours in the Menu"
 msgstr ""
 
-#: galet/preferences.py:259
+#: galet/preferences.py:264
 msgid "Reset"
 msgstr ""
 
-#: galet/preferences.py:269
+#: galet/preferences.py:274
 msgid "Remove"
 msgstr ""
 
-#: galet/preferences.py:308
+#: galet/preferences.py:313
 msgid "Your Tags"
 msgstr ""
 
-#: galet/preferences.py:309
+#: galet/preferences.py:314
 msgid "Rename a tag by editing its name. The switch shows it in the sidebar."
 msgstr ""
 
-#: galet/preferences.py:316
+#: galet/preferences.py:321
 msgid "Tag"
 msgstr ""
 
-#: galet/preferences.py:327
+#: galet/preferences.py:332
 msgid "Show in sidebar"
 msgstr ""
 
-#: galet/preferences.py:332
+#: galet/preferences.py:337
 msgid "Delete Tag…"
 msgstr ""
 
-#: galet/preferences.py:339
+#: galet/preferences.py:344
 msgid "This name is already used."
 msgstr ""
 
-#: galet/preferences.py:366
+#: galet/preferences.py:371
 msgid "My Servers"
 msgstr ""
 
-#: galet/preferences.py:367
+#: galet/preferences.py:372
 msgid "Shown in the sidebar. Passwords are kept in the GNOME keyring."
 msgstr ""
 
-#: galet/preferences.py:368
+#: galet/preferences.py:373
 msgid "New Server"
 msgstr ""
 
-#: galet/preferences.py:390
+#: galet/preferences.py:395
 msgid "Not encrypted: the GNOME keyring is not available."
 msgstr ""
 
-#: galet/preferences.py:392
+#: galet/preferences.py:397
 msgid "Encrypted (AES-256), locked by your master password."
 msgstr ""
 
-#: galet/preferences.py:394
+#: galet/preferences.py:399
 msgid "Encrypted (AES-256) with a key kept in the GNOME keyring."
 msgstr ""
 
-#: galet/preferences.py:395
+#: galet/preferences.py:400
 msgid "Security"
 msgstr ""
 
-#: galet/preferences.py:396
+#: galet/preferences.py:401
 msgid "Server List"
 msgstr ""
 
-#: galet/preferences.py:399
+#: galet/preferences.py:404
 msgid "Master Password"
 msgstr ""
 
-#: galet/preferences.py:400
+#: galet/preferences.py:405
 msgid "Lock the server list like a vault: asked once per session."
 msgstr ""
 
-#: galet/preferences.py:402
+#: galet/preferences.py:407
 msgid "On"
 msgstr ""
 
-#: galet/preferences.py:402
+#: galet/preferences.py:407
 msgid "Off"
 msgstr ""
 
-#: galet/preferences.py:408
+#: galet/preferences.py:413
 msgid "Lock Servers"
 msgstr ""
 
-#: galet/preferences.py:419
+#: galet/preferences.py:424
 msgid "AI"
 msgstr ""
 
-#: galet/preferences.py:422
+#: galet/preferences.py:427
 msgid "AI (optional)"
 msgstr ""
 
-#: galet/preferences.py:423
+#: galet/preferences.py:428
 msgid "Search in plain language and get tag suggestions. With Ollama everything stays on your computer; online services receive file names and short document excerpts."
 msgstr ""
 
-#: galet/preferences.py:425
+#: galet/preferences.py:430
 msgid "Enable AI features"
 msgstr ""
 
-#: galet/preferences.py:427
+#: galet/preferences.py:432
 msgid "Provider"
 msgstr ""
 
-#: galet/preferences.py:434
+#: galet/preferences.py:439
 msgid "Analysed photos"
 msgstr ""
 
-#: galet/preferences.py:435
+#: galet/preferences.py:440
 msgid "{n} photos described by the AI, stored only on this computer"
 msgstr ""
 
-#: galet/preferences.py:437
+#: galet/preferences.py:442
 msgid "Forget"
 msgstr ""
 
-#: galet/preferences.py:455
+#: galet/preferences.py:460
 msgid "Send data to {service}?"
 msgstr ""
 
-#: galet/preferences.py:456
+#: galet/preferences.py:461
 msgid "When you use AI features, Galet will send file names and short excerpts of the selected documents to this online service. Nothing is sent until you use an AI feature."
 msgstr ""
 
-#: galet/preferences.py:459
+#: galet/preferences.py:464
 msgid "I Agree"
 msgstr ""
 
-#: galet/preferences.py:491
+#: galet/preferences.py:496
 msgid "Ollama address"
 msgstr ""
 
-#: galet/preferences.py:496
+#: galet/preferences.py:501
 msgid "Model"
 msgstr ""
 
-#: galet/preferences.py:498
+#: galet/preferences.py:503
 msgid "Refresh the list of models"
 msgstr ""
 
-#: galet/preferences.py:503
+#: galet/preferences.py:508
 msgid "Install Ollama"
 msgstr ""
 
-#: galet/preferences.py:504
+#: galet/preferences.py:509
 msgid "In a terminal: install Ollama, then download a model."
 msgstr ""
 
-#: galet/preferences.py:513
+#: galet/preferences.py:518
 msgid "API key"
 msgstr ""
 
-#: galet/preferences.py:522
+#: galet/preferences.py:527
 msgid "API key saved in the GNOME keyring"
 msgstr ""
 
-#: galet/preferences.py:529
+#: galet/preferences.py:534
 msgid "Get a key"
 msgstr ""
 
-#: galet/preferences.py:532
+#: galet/preferences.py:537
 msgid "Forget the API key"
 msgstr ""
 
-#: galet/preferences.py:545
+#: galet/preferences.py:550
 msgid "Requires the “anthropic” Python package"
 msgstr ""
 
-#: galet/preferences.py:553
+#: galet/preferences.py:558
 msgid "“{program}” is installed"
 msgstr ""
 
-#: galet/preferences.py:554
+#: galet/preferences.py:559
 msgid "“{program}” is not installed"
 msgstr ""
 
-#: galet/preferences.py:555
+#: galet/preferences.py:560
 msgid "Uses your existing subscription: no API key needed."
 msgstr ""
 
-#: galet/preferences.py:561
+#: galet/preferences.py:566
 msgid "Privacy: file names and short excerpts of the documents you select are sent to this service only when you use an AI feature."
 msgstr ""
 
-#: galet/preferences.py:600
+#: galet/preferences.py:605
 msgid "Backup"
 msgstr ""
 
-#: galet/preferences.py:601
+#: galet/preferences.py:606
 msgid "Save your settings, tags, folder colours, favourites and servers in a file, to restore them later or on another computer. API keys and passwords are not included."
 msgstr ""
 
-#: galet/preferences.py:603
+#: galet/preferences.py:608
 msgid "Tag names and colours"
 msgstr ""
 
-#: galet/preferences.py:604
+#: galet/preferences.py:609
 msgid "Tags of your files and folders"
 msgstr ""
 
-#: galet/preferences.py:605
+#: galet/preferences.py:610
 msgid "Sidebar favourites"
 msgstr ""
 
-#: galet/preferences.py:605
+#: galet/preferences.py:610
 msgid "AI photo descriptions"
 msgstr ""
 
-#: galet/preferences.py:606
+#: galet/preferences.py:611
 msgid "Servers (without their passwords)"
 msgstr ""
 
-#: galet/preferences.py:607
+#: galet/preferences.py:612
 msgid "What to include"
 msgstr ""
 
-#: galet/preferences.py:607
+#: galet/preferences.py:612
 msgid "Everything, by default"
 msgstr ""
 
-#: galet/preferences.py:614
+#: galet/preferences.py:619
 msgid "Encrypt the backup"
 msgstr ""
 
-#: galet/preferences.py:615
+#: galet/preferences.py:620
 msgid "Protected by a password you choose (AES-256)"
 msgstr ""
 
-#: galet/preferences.py:617
+#: galet/preferences.py:622
 msgid "Backup file"
 msgstr ""
 
-#: galet/preferences.py:618
+#: galet/preferences.py:623
 msgid "Export…"
 msgstr ""
 
-#: galet/preferences.py:620
+#: galet/preferences.py:625
 msgid "Import…"
 msgstr ""
 
-#: galet/preferences.py:634
+#: galet/preferences.py:639
 msgid "Backup Password"
 msgstr ""
 
-#: galet/preferences.py:636
+#: galet/preferences.py:641
 msgid "Password"
 msgstr ""
 
-#: galet/preferences.py:638
+#: galet/preferences.py:643
 msgid "Confirm"
 msgstr ""
 
-#: galet/preferences.py:643
+#: galet/preferences.py:648
 msgid "Continue"
 msgstr ""
 
-#: galet/preferences.py:675
+#: galet/preferences.py:680
 msgid "Choose a password (6 characters or more). It will be asked to import the backup; without it, the file cannot be opened."
 msgstr ""
 
-#: galet/preferences.py:686
+#: galet/preferences.py:691
 msgid "Export Galet Backup"
 msgstr ""
 
-#: galet/preferences.py:707
+#: galet/preferences.py:712
 msgid "Could not save the backup: {error}"
 msgstr ""
 
-#: galet/preferences.py:709
+#: galet/preferences.py:714
 msgid "Backup saved: {tags} tags, {files} tagged items, {colors} folder colours"
 msgstr ""
 
-#: galet/preferences.py:713
+#: galet/preferences.py:718
 msgid "Saving the backup…"
 msgstr ""
 
-#: galet/preferences.py:721
+#: galet/preferences.py:726
 msgid "Galet backups"
 msgstr ""
 
-#: galet/preferences.py:726
+#: galet/preferences.py:731
 msgid "Import Galet Backup"
 msgstr ""
 
-#: galet/preferences.py:741
+#: galet/preferences.py:746
 msgid "Encrypted Backup"
 msgstr ""
 
-#: galet/preferences.py:742
+#: galet/preferences.py:747
 msgid "Wrong password, try again."
 msgstr ""
 
-#: galet/preferences.py:743
+#: galet/preferences.py:748
 msgid "This backup is encrypted. Type its password."
 msgstr ""
 
-#: galet/preferences.py:746
+#: galet/preferences.py:751
 msgid "This file can't be imported: {error}"
 msgstr ""
 
-#: galet/preferences.py:752
+#: galet/preferences.py:757
 msgid "Backup of {date}: {tags} tags, {files} tagged items, {colors} folder colours, {bookmarks} favourites, {photos} photo descriptions, {servers} servers.\n\nTags, colours, favourites and servers are added to yours; settings are replaced."
 msgstr ""
 
-#: galet/preferences.py:758
+#: galet/preferences.py:763
 msgid "Import this backup?"
 msgstr ""
 
-#: galet/preferences.py:760
+#: galet/preferences.py:765
 msgid "Import"
 msgstr ""
 
-#: galet/preferences.py:768
+#: galet/preferences.py:773
 msgid "Backup imported: {tags} tags, {files} tagged items, {colors} folder colours"
 msgstr ""
 
-#: galet/preferences.py:777
+#: galet/preferences.py:782
 msgid "Advanced"
 msgstr ""
 
-#: galet/preferences.py:779
+#: galet/preferences.py:784
 msgid "Show all filename extensions"
 msgstr ""
 
-#: galet/preferences.py:781
+#: galet/preferences.py:786
 msgid "Keep folders on top"
 msgstr ""
 
-#: galet/preferences.py:782
+#: galet/preferences.py:787
 msgid "In icon, list and column views"
 msgstr ""
 
@@ -2679,169 +2719,173 @@ msgid "Dual Pane"
 msgstr ""
 
 #: galet/window.py:90
-msgid "Help and Keyboard Shortcuts"
+msgid "Check for Updates…"
 msgstr ""
 
 #: galet/window.py:91
+msgid "Help and Keyboard Shortcuts"
+msgstr ""
+
+#: galet/window.py:92
 msgid "About Galet"
 msgstr ""
 
-#: galet/window.py:94
+#: galet/window.py:95
 msgid "Main Menu"
 msgstr ""
 
-#: galet/window.py:96
+#: galet/window.py:97
 msgid "Search (Ctrl+F)"
 msgstr ""
 
-#: galet/window.py:107
+#: galet/window.py:108
 msgid "Sort By"
 msgstr ""
 
-#: galet/window.py:112
+#: galet/window.py:113
 msgid "Group By"
 msgstr ""
 
-#: galet/window.py:114
+#: galet/window.py:115
 msgid "Show Preview"
 msgstr ""
 
-#: galet/window.py:118
+#: galet/window.py:119
 msgid "Sort, Group and Display Options"
 msgstr ""
 
-#: galet/window.py:139
+#: galet/window.py:140
 msgid "This Folder"
 msgstr ""
 
-#: galet/window.py:139
+#: galet/window.py:140
 msgid "Filter the current folder"
 msgstr ""
 
-#: galet/window.py:140
+#: galet/window.py:141
 msgid "Subfolders"
 msgstr ""
 
-#: galet/window.py:140
+#: galet/window.py:141
 msgid "Search this folder and all its subfolders"
 msgstr ""
 
-#: galet/window.py:141
+#: galet/window.py:142
 msgid "Everywhere"
 msgstr ""
 
-#: galet/window.py:141
+#: galet/window.py:142
 msgid "Search your whole home folder"
 msgstr ""
 
-#: galet/window.py:154
+#: galet/window.py:155
 msgid "Also search inside documents (text, PDF, office files)"
 msgstr ""
 
-#: galet/window.py:159
+#: galet/window.py:160
 msgid "AI mode: describe what you are looking for, then press Enter"
 msgstr ""
 
-#: galet/window.py:168
+#: galet/window.py:169
 msgid "Save as Smart Folder"
 msgstr ""
 
-#: galet/window.py:212
+#: galet/window.py:213
 msgid "Deploy…"
 msgstr ""
 
-#: galet/window.py:398
+#: galet/window.py:399
 msgid "Sending {n} file to {device}…"
 msgstr ""
 
-#: galet/window.py:398
+#: galet/window.py:399
 msgid "Sending {n} files to {device}…"
 msgstr ""
 
-#: galet/window.py:427
+#: galet/window.py:428
 msgid "Describe what you are looking for, e.g. “PDF invoices from this week”"
 msgstr ""
 
-#: galet/window.py:517
+#: galet/window.py:518
 msgid "No new photo to analyse here"
 msgstr ""
 
-#: galet/window.py:520
+#: galet/window.py:521
 msgid "{n} photos will be described by {service} so you can find them by what they show."
 msgstr ""
 
-#: galet/window.py:523
+#: galet/window.py:524
 msgid "Reduced copies of the photos (512 pixels) are sent to this online service."
 msgstr ""
 
-#: galet/window.py:552
+#: galet/window.py:553
 msgid "{n} photo analysed"
 msgstr ""
 
-#: galet/window.py:552
+#: galet/window.py:553
 msgid "{n} photos analysed"
 msgstr ""
 
-#: galet/window.py:554
+#: galet/window.py:555
 msgid "Analysing Photos"
 msgstr ""
 
-#: galet/window.py:556
+#: galet/window.py:557
 msgid "Analyse photos with the AI?"
 msgstr ""
 
-#: galet/window.py:556
+#: galet/window.py:557
 msgid "Analyse"
 msgstr ""
 
-#: galet/window.py:708
+#: galet/window.py:709
 msgid "Could not change the folder colour: {error}"
 msgstr ""
 
-#: galet/window.py:823
+#: galet/window.py:824
 msgid "Enclosing Folder"
 msgstr ""
 
-#: galet/window.py:829
+#: galet/window.py:830
 msgid "Synchronise the two folders…"
 msgstr ""
 
-#: galet/window.py:832
+#: galet/window.py:833
 msgid "Deploy the pushed commits (Git)…"
 msgstr ""
 
-#: galet/window.py:836
+#: galet/window.py:837
 msgid "Close Dual Pane"
 msgstr ""
 
-#: galet/window.py:896
+#: galet/window.py:897
 msgid "Open your Git project on one side and the server folder on the other."
 msgstr ""
 
-#: galet/window.py:926
+#: galet/window.py:927
 msgid "{n} commit pushed since the last deployment to “{server}”"
 msgstr ""
 
-#: galet/window.py:926
+#: galet/window.py:927
 msgid "{n} commits pushed since the last deployment to “{server}”"
 msgstr ""
 
-#: galet/window.py:989
+#: galet/window.py:990
 msgid "Tag “{tag}” added"
 msgstr ""
 
-#: galet/window.py:1115
+#: galet/window.py:1116
 msgid "Save Smart Folder"
 msgstr ""
 
-#: galet/window.py:1117
+#: galet/window.py:1118
 msgid "Smart folder “{name}” saved"
 msgstr ""
 
-#: galet/window.py:1161
+#: galet/window.py:1162
 msgid "No folder at “{path}”"
 msgstr ""
 
-#: galet/window.py:1163
+#: galet/window.py:1164
 msgid "Go to Location"
 msgstr ""

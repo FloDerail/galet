@@ -4,6 +4,13 @@ Galet — logiciel libre et open source de [Florian Dérail](https://floriandera
 
 ## 0.13.0 — Visionneuse et éditeur d'images intégrés
 
+- 🔍 **Mises à jour** : menu « Vérifier les mises à jour… » interroge les releases GitHub du projet ;
+  au démarrage, une vérification automatique (une fois par jour, désactivable dans les réglages) affiche
+  une notification avec bouton « Télécharger » quand une nouvelle version existe. Dans le Flatpak, le
+  téléchargement renvoie vers la page Flathub de Galet.
+- 🇬🇧 Updates: "Check for Updates…" menu queries GitHub releases; a daily automatic check at startup
+  notifies with a Download button when a newer version exists (Flatpak build points to Flathub).
+
 - 🖼️ **Visionneuse d'images** : double-clic ou clic droit → « Éditer l'image… » sur une image ouvre
   une fenêtre dédiée : navigation ←/→ dans les images du dossier, zoom (boutons, Ctrl+roulette),
   ajustement à la fenêtre et plein écran (F11).

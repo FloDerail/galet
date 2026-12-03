@@ -189,6 +189,11 @@ class PreferencesDialog(Adw.PreferencesDialog):
         view.add(size_row)
         view.add(_switch(self.settings, "show_bottom_bar", _("Show path and status bar")))
         page.add(view)
+
+        updates = Adw.PreferencesGroup(title=_("Updates"))
+        updates.add(_switch(self.settings, "check_updates", _("Check for updates at startup"),
+                            _("Once a day; a notification offers the download when a new version exists.")))
+        page.add(updates)
         return page
 
     # ---------------------------------------------------------------- sidebar
