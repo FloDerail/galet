@@ -52,6 +52,15 @@ modules:
       - type: archive
         url: https://download.gnome.org/sources/vte/0.84/vte-0.84.1.tar.xz
         sha256: aca1caa8478aebcdbb1d67897fb3511eb7601debae6810e16a15b6fa25f31ac8
+  # Image viewer/editor (crop, rotate, resize, export) — Pillow is not in the GNOME runtime
+  - name: pillow
+    buildsystem: simple
+    build-commands:
+      - pip3 install --prefix=/app --no-cache-dir --no-deps pillow==11.3.0
+    sources:
+      - type: archive
+        url: https://files.pythonhosted.org/packages/f3/0d/d0d6dea55cd152ce3d6767bb38a8fc10e33796ba4ba210cbab9354b6d238/pillow-11.3.0.tar.gz
+        sha256: 3828ee7586cd0b2091b6209e5ad53e20d0649bbe87164a459d0676e035e8f523
   - name: galet
     buildsystem: simple
     build-commands:
@@ -66,8 +75,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/FloDerail/galet.git
-        tag: v0.12.0
-        commit: c0655cf6c8760826c5a1b826891b095e6e8b30a8
+        tag: v0.13.0
+        commit: 4a0085cf2f79c5582cb80bef5d2b29d73b6b815d
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
