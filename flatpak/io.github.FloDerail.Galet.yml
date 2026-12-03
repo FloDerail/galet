@@ -56,7 +56,8 @@ modules:
   - name: pillow
     buildsystem: simple
     build-commands:
-      - pip3 install --prefix=/app --no-cache-dir --no-deps pillow==11.3.0
+      # offline build: install from the bundled sdist, no network, no build isolation
+      - pip3 install --prefix=/app --no-cache-dir --no-deps --no-build-isolation .
     sources:
       - type: archive
         url: https://files.pythonhosted.org/packages/f3/0d/d0d6dea55cd152ce3d6767bb38a8fc10e33796ba4ba210cbab9354b6d238/pillow-11.3.0.tar.gz
