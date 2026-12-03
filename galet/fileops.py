@@ -1,5 +1,6 @@
 """File operations: open, rename, trash, copy/move with progress, undo."""
 
+import shlex
 import subprocess
 import threading
 
@@ -74,16 +75,37 @@ def quicklook(window, item):
              None, Gio.DBusCallFlags.NONE, -1, None, done)
 
 
+def _default_terminal_program():
+    """The terminal configured as the system default (GNOME: “Default applications”),
+    e.g. 'x-terminal-emulator' or 'gnome-terminal'."""
+    try:
+        settings = Gio.Settings.new("org.gnome.desktop.default-applications.terminal")
+        program = settings.get_string("exec")
+    except GLib.Error:
+        return None
+    return shlex.split(program)[0] if program else None
+
+
 def open_terminal(window, gfile):
+    """Open the system's terminal application in ``gfile``'s folder (the base Linux
+    terminal when the built-in VTE panel is unavailable)."""
     path = gfile.get_path() if gfile else None
     if not path:
         return
     from .sandbox import find_program
 
-    for program in ("ptyxis", "kgx", "gnome-terminal", "xdg-terminal-exec"):
+    programs = []
+    default = _default_terminal_program()
+    if default and default not in programs:
+        programs.append(default)
+    programs += ["x-terminal-emulator", "ptyxis", "kgx", "gnome-terminal", "xdg-terminal-exec"]
+    for program in programs:
         command = find_program(program)
         if command:
-            args = [] if program == "xdg-terminal-exec" else [f"--working-directory={path}"]
+            # xdg-terminal-exec and the generic x-terminal-emulator link take no
+            # directory argument: the new terminal inherits the current folder.
+            args = [] if program in ("xdg-terminal-exec", "x-terminal-emulator") \
+                else [f"--working-directory={path}"]
             subprocess.Popen([*command, *args], cwd=path, start_new_session=True)
             return
     window.toast(_("No terminal application found."))

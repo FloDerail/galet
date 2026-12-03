@@ -2,6 +2,23 @@
 
 Galet — logiciel libre et open source de [Florian Dérail](https://florianderail.fr).
 
+## Non publié — Visionneuse et éditeur d'images intégrés
+
+- 🖼️ **Visionneuse d'images** : double-clic ou clic droit → « Éditer l'image… » sur une image ouvre
+  une fenêtre dédiée : navigation ←/→ dans les images du dossier, zoom (boutons, Ctrl+roulette),
+  ajustement à la fenêtre et plein écran (F11).
+- ✂️ **Édition** : recadrage par sélection à la souris, rotation 90°, retournement horizontal/vertical,
+  redimensionnement avec conservation des proportions, enregistrement (Ctrl+S) ou « Enregistrer une
+  copie sous… » en PNG, JPEG ou WebP. Édition basée sur Pillow, embarqué dans le Flatpak ; les formats
+  non éditables (HEIC…) restent ouverts en simple visionneuse.
+- 🇬🇧 Built-in image viewer and editor: crop, rotate, flip, resize, save as PNG/JPEG/WebP.
+- ⌨️ **Terminal** : quand VTE n'est pas installé hors Flatpak (paquet `gir1.2-vte-3.91` manquant),
+  F4 / menu « Terminal » ouvre directement le **terminal système par défaut** (gnome-terminal,
+  x-terminal-emulator…) dans le dossier courant, au lieu d'un panneau « indisponible ».
+  « Ouvrir dans le terminal » respecte aussi désormais le terminal par défaut de GNOME.
+- 🇬🇧 Terminal: without VTE outside the Flatpak, F4 / the Terminal menu opens the system's default
+  terminal in the current folder; “Open in Terminal” honours GNOME's default terminal too.
+
 ## 0.12.0 — Aide intégrée, déploiement plus rapide
 
 - ❓ **Réglages → Aide** (ou **F1**, ou menu → « Aide et raccourcis clavier ») : tous les raccourcis

@@ -218,227 +218,227 @@ msgstr ""
 msgid "Untick what you don't want, then apply."
 msgstr ""
 
-#: galet/fileops.py:34
+#: galet/fileops.py:35
 msgid "Nothing to undo"
 msgstr ""
 
-#: galet/fileops.py:38
+#: galet/fileops.py:39
 msgid "Undone: {action}"
 msgstr ""
 
-#: galet/fileops.py:52
+#: galet/fileops.py:53
 msgid "Could not open “{name}”: {error}"
 msgstr ""
 
-#: galet/fileops.py:65
+#: galet/fileops.py:66
 msgid "Quick Look needs the “gnome-sushi” package."
 msgstr ""
 
-#: galet/fileops.py:89
+#: galet/fileops.py:111
 msgid "No terminal application found."
 msgstr ""
 
-#: galet/fileops.py:149
+#: galet/fileops.py:171
 msgid "Could not rename: {error}"
 msgstr ""
 
-#: galet/fileops.py:154
+#: galet/fileops.py:176
 msgid "Rename"
 msgstr ""
 
-#: galet/fileops.py:167
+#: galet/fileops.py:189
 msgid "untitled folder"
 msgstr ""
 
-#: galet/fileops.py:173
+#: galet/fileops.py:195
 msgid "Could not create the folder: {error}"
 msgstr ""
 
-#: galet/fileops.py:175
+#: galet/fileops.py:197
 msgid "New Folder"
 msgstr ""
 
-#: galet/fileops.py:189
+#: galet/fileops.py:211
 msgid "New Folder With Items"
 msgstr ""
 
-#: galet/fileops.py:225
+#: galet/fileops.py:247
 msgid "Could not move to the trash: {error}"
 msgstr ""
 
-#: galet/fileops.py:228
+#: galet/fileops.py:250
 msgid "Move to Trash"
 msgstr ""
 
-#: galet/fileops.py:231
+#: galet/fileops.py:253
 msgid "{n} item moved to the trash"
 msgstr ""
 
-#: galet/fileops.py:231
+#: galet/fileops.py:253
 msgid "{n} items moved to the trash"
 msgstr ""
 
-#: galet/fileops.py:284
+#: galet/fileops.py:306
 msgid "Could not restore: {error}"
 msgstr ""
 
-#: galet/fileops.py:287
+#: galet/fileops.py:309
 msgid "{n} item put back"
 msgstr ""
 
-#: galet/fileops.py:287
+#: galet/fileops.py:309
 msgid "{n} items put back"
 msgstr ""
 
-#: galet/fileops.py:313
+#: galet/fileops.py:335
 msgid "Putting Back"
 msgstr ""
 
-#: galet/fileops.py:341
+#: galet/fileops.py:363
 msgid "Emptying the Trash"
 msgstr ""
 
-#: galet/fileops.py:344
+#: galet/fileops.py:366
 msgid "Empty the Trash?"
 msgstr ""
 
-#: galet/fileops.py:344
+#: galet/fileops.py:366
 msgid "All items in the trash will be permanently deleted."
 msgstr ""
 
-#: galet/fileops.py:345
+#: galet/fileops.py:367
 msgid "Empty Trash"
 msgstr ""
 
-#: galet/fileops.py:361
+#: galet/fileops.py:383
 msgid "Deleting"
 msgstr ""
 
-#: galet/fileops.py:363
+#: galet/fileops.py:385
 msgid "Permanently delete {n} item?"
 msgstr ""
 
-#: galet/fileops.py:363
+#: galet/fileops.py:385
 msgid "Permanently delete {n} items?"
 msgstr ""
 
-#: galet/fileops.py:364
+#: galet/fileops.py:386
 msgid "This cannot be undone."
 msgstr ""
 
-#: galet/fileops.py:376
+#: galet/fileops.py:398
 msgid "Path copied"
 msgstr ""
 
-#: galet/fileops.py:405
+#: galet/fileops.py:427
 msgid "Nothing to paste"
 msgstr ""
 
-#: galet/fileops.py:446
+#: galet/fileops.py:468
 msgid "{name} copy{ext}"
 msgstr ""
 
-#: galet/fileops.py:448
+#: galet/fileops.py:470
 msgid "{name} copy {n}{ext}"
 msgstr ""
 
-#: galet/fileops.py:510
+#: galet/fileops.py:532
 msgid "An item with the same name already exists in this location."
 msgstr ""
 
-#: galet/fileops.py:512
+#: galet/fileops.py:534
 msgid "Merge: only new and modified files are copied; nothing is deleted."
 msgstr ""
 
-#: galet/fileops.py:513
+#: galet/fileops.py:535
 msgid "“{name}” already exists"
 msgstr ""
 
-#: galet/fileops.py:514
+#: galet/fileops.py:536
 msgid "Apply to all"
 msgstr ""
 
-#: galet/fileops.py:516
+#: galet/fileops.py:538
 msgid "Skip"
 msgstr ""
 
-#: galet/fileops.py:517
+#: galet/fileops.py:539
 msgid "Keep Both"
 msgstr ""
 
-#: galet/fileops.py:518
+#: galet/fileops.py:540
 msgid "Replace"
 msgstr ""
 
-#: galet/fileops.py:521
+#: galet/fileops.py:543
 msgid "Merge"
 msgstr ""
 
-#: galet/fileops.py:554
+#: galet/fileops.py:576
 msgid "Comparing “{name}”…"
 msgstr ""
 
-#: galet/fileops.py:560
+#: galet/fileops.py:582
 msgid "Merging — {name}"
 msgstr ""
 
-#: galet/fileops.py:591
+#: galet/fileops.py:613
 msgid "Moving {n} item"
 msgstr ""
 
-#: galet/fileops.py:591
+#: galet/fileops.py:613
 msgid "Moving {n} items"
 msgstr ""
 
-#: galet/fileops.py:592
+#: galet/fileops.py:614
 msgid "Copying {n} item"
 msgstr ""
 
-#: galet/fileops.py:592
+#: galet/fileops.py:614
 msgid "Copying {n} items"
 msgstr ""
 
-#: galet/fileops.py:607
+#: galet/fileops.py:629
 msgid "cannot copy a folder into itself"
 msgstr ""
 
-#: galet/fileops.py:659
+#: galet/fileops.py:681
 msgid "Some items could not be copied: {error}"
 msgstr ""
 
-#: galet/fileops.py:661
+#: galet/fileops.py:683
 msgid "Merged: {n} new or modified file sent"
 msgstr ""
 
-#: galet/fileops.py:661
+#: galet/fileops.py:683
 msgid "Merged: {n} new or modified files sent"
 msgstr ""
 
-#: galet/fileops.py:666
+#: galet/fileops.py:688
 msgid "{n} item moved"
 msgstr ""
 
-#: galet/fileops.py:666
+#: galet/fileops.py:688
 msgid "{n} items moved"
 msgstr ""
 
-#: galet/fileops.py:669
+#: galet/fileops.py:691
 msgid "{n} item copied"
 msgstr ""
 
-#: galet/fileops.py:669
+#: galet/fileops.py:691
 msgid "{n} items copied"
 msgstr ""
 
-#: galet/fileops.py:671
+#: galet/fileops.py:693
 msgid "Move"
 msgstr ""
 
-#: galet/fileops.py:671
+#: galet/fileops.py:693
 msgid "Copy"
 msgstr ""
 
-#: galet/fileops.py:694
+#: galet/fileops.py:716
 msgid "Moving Back"
 msgstr ""
 
@@ -998,6 +998,190 @@ msgstr ""
 msgid "Ctrl+letter shortcuts are left to the terminal while you type in it."
 msgstr ""
 
+#: galet/imageeditor.py:153
+msgid "Previous Image (←)"
+msgstr ""
+
+#: galet/imageeditor.py:154
+msgid "Next Image (→)"
+msgstr ""
+
+#: galet/imageeditor.py:164
+msgid "Zoom Out (−)"
+msgstr ""
+
+#: galet/imageeditor.py:167
+msgid "Zoom In (+)"
+msgstr ""
+
+#: galet/imageeditor.py:169
+msgid "Fit to Window (0)"
+msgstr ""
+
+#: galet/imageeditor.py:177
+msgid "Full Screen (F11)"
+msgstr ""
+
+#: galet/imageeditor.py:214
+msgid "Crop (C) — drag a rectangle on the image"
+msgstr ""
+
+#: galet/imageeditor.py:217
+msgid "Apply the crop selection (double-click)"
+msgstr ""
+
+#: galet/imageeditor.py:223
+msgid "Rotate Counterclockwise"
+msgstr ""
+
+#: galet/imageeditor.py:224
+msgid "Rotate Clockwise"
+msgstr ""
+
+#: galet/imageeditor.py:227
+msgid "Flip Horizontally"
+msgstr ""
+
+#: galet/imageeditor.py:228
+msgid "Flip Vertically"
+msgstr ""
+
+#: galet/imageeditor.py:232
+msgid "Resize…"
+msgstr ""
+
+#: galet/imageeditor.py:233
+msgid "Resize the image"
+msgstr ""
+
+#: galet/imageeditor.py:235
+msgid "Discard All Changes"
+msgstr ""
+
+#: galet/imageeditor.py:238
+msgid "Save (Ctrl+S) — overwrite the original file"
+msgstr ""
+
+#: galet/imageeditor.py:240
+msgid "Save a Copy As… (Ctrl+Shift+S)"
+msgstr ""
+
+#: galet/imageeditor.py:312
+msgid "Could not edit this image: {error}"
+msgstr ""
+
+#: galet/imageeditor.py:330
+msgid "modified"
+msgstr ""
+
+#: galet/imageeditor.py:424
+msgid "Drag a rectangle on the image, then Apply (or double-click)"
+msgstr ""
+
+#: galet/imageeditor.py:485
+msgid "Crop area too small"
+msgstr ""
+
+#: galet/imageeditor.py:488
+msgid "Cropped to {w} × {h}"
+msgstr ""
+
+#: galet/imageeditor.py:494
+msgid "Resize Image"
+msgstr ""
+
+#: galet/imageeditor.py:495
+msgid "New size in pixels. The aspect ratio is kept by default."
+msgstr ""
+
+#: galet/imageeditor.py:498
+msgid "Width"
+msgstr ""
+
+#: galet/imageeditor.py:501
+msgid "Height"
+msgstr ""
+
+#: galet/imageeditor.py:502
+msgid "Keep Aspect Ratio"
+msgstr ""
+
+#: galet/imageeditor.py:520
+msgid "Resize"
+msgstr ""
+
+#: galet/imageeditor.py:530
+msgid "Resized to {w} × {h}"
+msgstr ""
+
+#: galet/imageeditor.py:538
+msgid "Discard Changes?"
+msgstr ""
+
+#: galet/imageeditor.py:539
+msgid "The image will be reloaded from disk; unsaved edits are lost."
+msgstr ""
+
+#: galet/imageeditor.py:541
+msgid "Discard"
+msgstr ""
+
+#: galet/imageeditor.py:553
+msgid "No changes to save"
+msgstr ""
+
+#: galet/imageeditor.py:558
+msgid "Could not save: {error}"
+msgstr ""
+
+#: galet/imageeditor.py:562
+msgid "Image saved"
+msgstr ""
+
+#: galet/imageeditor.py:570
+msgid "Save a Copy As…"
+msgstr ""
+
+#: galet/imageeditor.py:574
+msgid "PNG image"
+msgstr ""
+
+#: galet/imageeditor.py:575
+msgid "JPEG image"
+msgstr ""
+
+#: galet/imageeditor.py:576
+msgid "WebP image"
+msgstr ""
+
+#: galet/imageeditor.py:591
+msgid "Only local files are supported"
+msgstr ""
+
+#: galet/imageeditor.py:604
+msgid "Saved as {name}"
+msgstr ""
+
+#: galet/imageeditor.py:617
+msgid "Save Changes?"
+msgstr ""
+
+#: galet/imageeditor.py:618
+msgid "“{name}” has unsaved edits."
+msgstr ""
+
+#: galet/imageeditor.py:620
+msgid "Don't Save"
+msgstr ""
+
+#: galet/imageeditor.py:621
+msgid "Save"
+msgstr ""
+
+#: galet/imageeditor.py:646
+msgid "This image is not on the local file system"
+msgstr ""
+
 #: galet/info.py:107
 msgid "No Selection"
 msgstr ""
@@ -1178,87 +1362,91 @@ msgstr ""
 msgid "{n} items selected"
 msgstr ""
 
-#: galet/pane.py:489
+#: galet/pane.py:494
 msgid "Open in New Tab"
 msgstr ""
 
-#: galet/pane.py:491
+#: galet/pane.py:496
 msgid "Open With…"
 msgstr ""
 
-#: galet/pane.py:497
+#: galet/pane.py:502
 msgid "Copy to the Other Side {arrow}"
 msgstr ""
 
-#: galet/pane.py:498
+#: galet/pane.py:503
 msgid "Move to the Other Side {arrow}"
 msgstr ""
 
-#: galet/pane.py:503
+#: galet/pane.py:508
 msgid "Put Back"
 msgstr ""
 
-#: galet/pane.py:504
+#: galet/pane.py:509
 msgid "Delete Permanently…"
 msgstr ""
 
-#: galet/pane.py:509
+#: galet/pane.py:515
+msgid "Edit Image…"
+msgstr ""
+
+#: galet/pane.py:517
 msgid "Rename…"
 msgstr ""
 
-#: galet/pane.py:514
+#: galet/pane.py:522
 msgid "Copy Path"
 msgstr ""
 
-#: galet/pane.py:526
+#: galet/pane.py:534
 msgid "Quick Actions"
 msgstr ""
 
-#: galet/pane.py:528
+#: galet/pane.py:536
 msgid "New Folder With Selection"
 msgstr ""
 
-#: galet/pane.py:536
+#: galet/pane.py:544
 msgid "Send to Phone"
 msgstr ""
 
-#: galet/pane.py:543
+#: galet/pane.py:551
 msgid "Add to Sidebar"
 msgstr ""
 
-#: galet/pane.py:547
+#: galet/pane.py:555
 msgid "Folder Colour"
 msgstr ""
 
-#: galet/pane.py:553
+#: galet/pane.py:561
 msgid "Tags…"
 msgstr ""
 
-#: galet/pane.py:555
+#: galet/pane.py:563
 msgid "Suggest Tags (AI)"
 msgstr ""
 
-#: galet/pane.py:557
+#: galet/pane.py:565
 msgid "Analyse Photos (AI)"
 msgstr ""
 
-#: galet/pane.py:576
+#: galet/pane.py:584
 msgid "Synchronise With the Other Side…"
 msgstr ""
 
-#: galet/pane.py:579
+#: galet/pane.py:587
 msgid "Deploy the Pushed Commits (Git)…"
 msgstr ""
 
-#: galet/pane.py:583
+#: galet/pane.py:591
 msgid "Analyse Photos in This Folder (AI)"
 msgstr ""
 
-#: galet/pane.py:584
+#: galet/pane.py:592
 msgid "Open in Terminal"
 msgstr ""
 
-#: galet/pane.py:585
+#: galet/pane.py:593
 msgid "Show Hidden Files"
 msgstr ""
 
@@ -1990,10 +2178,6 @@ msgstr ""
 msgid "New Master Password"
 msgstr ""
 
-#: galet/servers.py:510
-msgid "Save"
-msgstr ""
-
 #: galet/servers.py:546
 msgid "Edit Server"
 msgstr ""
@@ -2566,98 +2750,98 @@ msgstr ""
 msgid "Deploy…"
 msgstr ""
 
-#: galet/window.py:394
+#: galet/window.py:398
 msgid "Sending {n} file to {device}…"
 msgstr ""
 
-#: galet/window.py:394
+#: galet/window.py:398
 msgid "Sending {n} files to {device}…"
 msgstr ""
 
-#: galet/window.py:423
+#: galet/window.py:427
 msgid "Describe what you are looking for, e.g. “PDF invoices from this week”"
 msgstr ""
 
-#: galet/window.py:513
+#: galet/window.py:517
 msgid "No new photo to analyse here"
 msgstr ""
 
-#: galet/window.py:516
+#: galet/window.py:520
 msgid "{n} photos will be described by {service} so you can find them by what they show."
 msgstr ""
 
-#: galet/window.py:519
+#: galet/window.py:523
 msgid "Reduced copies of the photos (512 pixels) are sent to this online service."
 msgstr ""
 
-#: galet/window.py:548
+#: galet/window.py:552
 msgid "{n} photo analysed"
 msgstr ""
 
-#: galet/window.py:548
+#: galet/window.py:552
 msgid "{n} photos analysed"
 msgstr ""
 
-#: galet/window.py:550
+#: galet/window.py:554
 msgid "Analysing Photos"
 msgstr ""
 
-#: galet/window.py:552
+#: galet/window.py:556
 msgid "Analyse photos with the AI?"
 msgstr ""
 
-#: galet/window.py:552
+#: galet/window.py:556
 msgid "Analyse"
 msgstr ""
 
-#: galet/window.py:704
+#: galet/window.py:708
 msgid "Could not change the folder colour: {error}"
 msgstr ""
 
-#: galet/window.py:809
+#: galet/window.py:823
 msgid "Enclosing Folder"
 msgstr ""
 
-#: galet/window.py:815
+#: galet/window.py:829
 msgid "Synchronise the two folders…"
 msgstr ""
 
-#: galet/window.py:818
+#: galet/window.py:832
 msgid "Deploy the pushed commits (Git)…"
 msgstr ""
 
-#: galet/window.py:822
+#: galet/window.py:836
 msgid "Close Dual Pane"
 msgstr ""
 
-#: galet/window.py:882
+#: galet/window.py:896
 msgid "Open your Git project on one side and the server folder on the other."
 msgstr ""
 
-#: galet/window.py:912
+#: galet/window.py:926
 msgid "{n} commit pushed since the last deployment to “{server}”"
 msgstr ""
 
-#: galet/window.py:912
+#: galet/window.py:926
 msgid "{n} commits pushed since the last deployment to “{server}”"
 msgstr ""
 
-#: galet/window.py:975
+#: galet/window.py:989
 msgid "Tag “{tag}” added"
 msgstr ""
 
-#: galet/window.py:1101
+#: galet/window.py:1115
 msgid "Save Smart Folder"
 msgstr ""
 
-#: galet/window.py:1103
+#: galet/window.py:1117
 msgid "Smart folder “{name}” saved"
 msgstr ""
 
-#: galet/window.py:1147
+#: galet/window.py:1161
 msgid "No folder at “{path}”"
 msgstr ""
 
-#: galet/window.py:1149
+#: galet/window.py:1163
 msgid "Go to Location"
 msgstr ""

@@ -4,7 +4,7 @@ import os
 
 from gi.repository import Adw, Gdk, Gio, GLib, GObject, Gtk, Pango
 
-from . import dialogs, dnd, fileops, quickactions, search, servers
+from . import dialogs, dnd, fileops, imageeditor, quickactions, search, servers
 from .i18n import _, ngettext
 from .model import ATTRIBUTES, Location, start_location
 from .operations import OperationsButton
@@ -262,6 +262,7 @@ class GaletWindow(Adw.ApplicationWindow):
             "open-new-tab": lambda: self.current_pane.open_items(self.selection, new_tab=True),
             "open-with": lambda: fileops.launch(self, self.selection[0].target_file, always_ask=True),
             "quicklook": lambda: fileops.quicklook(self, self.selection[0]),
+            "edit-image": lambda: imageeditor.open_editor(self, self.selection[0]),
             "rename": lambda: self.current_pane.start_rename(),
             "undo": lambda: fileops.undo_last(self),
             "duplicate": lambda: fileops.duplicate(self, self.selection),
@@ -364,6 +365,9 @@ class GaletWindow(Adw.ApplicationWindow):
             self._enable(name, selection)
         self._enable("rename", len(selection) == 1)
         self._enable("open-with", len(selection) == 1 and not selection[0].is_dir)
+        self._enable("edit-image", len(selection) == 1 and not selection[0].is_dir
+                     and selection[0].content_type.startswith("image/") and bool(selection[0].path)
+                     and not pane.in_trash)
         self._enable("edit-tags", any(i.path for i in selection))
         self._enable("back", pane.back_stack)
         self._enable("forward", pane.forward_stack)
@@ -743,7 +747,17 @@ class GaletWindow(Adw.ApplicationWindow):
         return focus is not None and focus.is_ancestor(self.terminal_panel)
 
     def show_terminal(self, show=True, create=True):
-        """Show (and focus) or hide the terminal panel under the files."""
+        """Show (and focus) or hide the terminal panel under the files.
+
+        Without VTE (no gir1.2-vte-3.91 outside the Flatpak) there is no built-in
+        panel: open the system's terminal application in the current folder instead.
+        """
+        from . import terminal
+
+        if show and not terminal.available():
+            pane = self.current_pane
+            fileops.open_terminal(self, pane.current_dir() if pane is not None else None)
+            return
         panel = self.terminal_panel
         if show:
             if not panel.get_visible():

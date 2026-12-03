@@ -444,10 +444,15 @@ class BrowserPane(Gtk.Box):
     # --------------------------------------------------------------- actions
 
     def open_items(self, items, new_tab=False):
+        from . import imageeditor
+
         folders = [i for i in items if i.is_dir]
         for item in items:
             if not item.is_dir:
-                fileops.launch(self.window, item.target_file)
+                if item.content_type.startswith("image/") and item.path and not self.in_trash:
+                    imageeditor.open_editor(self.window, item)
+                else:
+                    fileops.launch(self.window, item.target_file)
         if not folders:
             return
         if len(folders) == 1 and not new_tab and len(items) == 1:
@@ -505,6 +510,9 @@ class BrowserPane(Gtk.Box):
                 menu.append_section(None, section)
                 section = Gio.Menu()
             section.append(_("Quick Look"), "win.quicklook")
+            if len(items) == 1 and not items[0].is_dir and not self.in_trash \
+                    and items[0].content_type.startswith("image/") and items[0].path:
+                section.append(_("Edit Image…"), "win.edit-image")
             if len(items) == 1:
                 section.append(_("Rename…"), "win.rename")
             if not self.in_trash:
