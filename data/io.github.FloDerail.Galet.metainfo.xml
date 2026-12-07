@@ -11,12 +11,14 @@
   </developer>
   <description>
     <p>
-      Galet brings the best of the macOS Finder to Linux, as a native GNOME application.
-      Its author never found a file manager that suited him, so he built his own.
+      Galet brings the best of the macOS Finder to Linux, as a native GTK application
+      for GNOME and KDE Plasma. Its author never found a file manager that suited him,
+      so he built his own.
     </p>
     <p xml:lang="fr">
-      Galet apporte le meilleur du Finder de macOS à Linux, en application GNOME native.
-      Son auteur n’a jamais trouvé d’explorateur qui lui convienne : il a créé le sien.
+      Galet apporte le meilleur du Finder de macOS à Linux, en application GTK native
+      pour GNOME et KDE Plasma. Son auteur n’a jamais trouvé d’explorateur qui lui convienne :
+      il a créé le sien.
     </p>
     <ul>
       <li>Colour tags on files and folders, with a sidebar section per tag</li>
@@ -24,7 +26,7 @@
       <li>Search in sub-folders and inside documents, smart folders</li>
       <li>Quick actions: rotate, convert, resize, create PDF, compress, extract</li>
       <li>Network servers (SMB, SFTP, FTP, WebDAV), send to phone</li>
-      <li>Themes: System, macOS, Windows 11 or your own</li>
+      <li>Themes: System, macOS, Windows 11, KDE Breeze, Orchis, Catppuccin Mocha, Nord, Sweet Ambar Blue, WhiteSur or your own</li>
       <li>Optional AI (local Ollama by default, or Claude, Mistral, Gemini, ChatGPT): plain-language search and tag suggestions</li>
     </ul>
   </description>

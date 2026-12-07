@@ -23,8 +23,9 @@ elle s'intègre naturellement au thème et aux couleurs de votre système.
 
 L'explorateur de GNOME est simple, mais il lui manque ce que les utilisateurs de Mac adorent :
 les **tags de couleur**, la **vue en colonnes**, la **galerie**, les **actions rapides** ou les
-**dossiers intelligents**. Galet les apporte, sans changer vos habitudes Linux. Et comme c'est un
-logiciel libre, il peut maintenant convenir à d'autres aussi.
+**dossiers intelligents**. Galet les apporte, sans changer vos habitudes Linux — que vous soyez
+sur **GNOME** ou sur **KDE Plasma**. Et comme c'est un logiciel libre, il peut maintenant convenir
+à d'autres aussi.
 
 ## Ce que Galet sait faire
 
