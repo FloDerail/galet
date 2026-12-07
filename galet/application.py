@@ -297,7 +297,7 @@ class GaletApplication(Adw.Application):
             license_type=Gtk.License.GPL_3_0,
             copyright="© 2026 Florian Dérail",
             developers=["Florian Dérail https://florianderail.fr"],
-            website="https://florianderail.fr",
+            website="https://floderail.github.io/galet/",
             issue_url="https://github.com/FloDerail/galet/issues",
         )
         about.add_link(_("Source Code"), "https://github.com/FloDerail/galet")

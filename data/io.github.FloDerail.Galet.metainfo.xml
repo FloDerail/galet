@@ -32,7 +32,7 @@
   <provides>
     <binary>galet</binary>
   </provides>
-  <url type="homepage">https://florianderail.fr</url>
+  <url type="homepage">https://floderail.github.io/galet/</url>
   <url type="bugtracker">https://github.com/FloDerail/galet/issues</url>
   <url type="vcs-browser">https://github.com/FloDerail/galet</url>
   <url type="translate">https://github.com/FloDerail/galet/blob/main/CONTRIBUTING.md</url>

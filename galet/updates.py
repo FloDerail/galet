@@ -25,7 +25,7 @@ REPO = "FloDerail/galet"
 API_URL = f"https://api.github.com/repos/{REPO}/releases/latest"
 GITHUB_RELEASES = f"https://github.com/{REPO}/releases"
 FLATHUB_PAGE = "https://flathub.org/apps/io.github.FloDerail.Galet"  # TODO: publié sur Flathub
-SITE_PAGE = "https://florianderail.fr"  # page d'accueil du projet (le site dédié n'existe pas encore)
+SITE_PAGE = "https://floderail.github.io/galet/"
 CHECK_INTERVAL = 60  # cooldown mini (évite le double appel si do_activate est relancé vite) : vérifié à chaque lancement
 
 
