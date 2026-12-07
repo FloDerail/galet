@@ -24,7 +24,8 @@ from .sandbox import IN_FLATPAK
 REPO = "FloDerail/galet"
 API_URL = f"https://api.github.com/repos/{REPO}/releases/latest"
 GITHUB_RELEASES = f"https://github.com/{REPO}/releases"
-FLATHUB_PAGE = "https://flathub.org/apps/io.github.FloDerail.Galet"
+FLATHUB_PAGE = "https://flathub.org/apps/io.github.FloDerail.Galet"  # TODO: publié sur Flathub
+SITE_PAGE = "https://florianderail.fr"  # page d'accueil du projet (le site dédié n'existe pas encore)
 CHECK_INTERVAL = 5 * 60  # automatic check at most every 5 minutes (once per launch in practice)
 
 
@@ -77,7 +78,9 @@ def check(callback):
 
 
 def download_url():
-    return FLATHUB_PAGE if IN_FLATPAK else GITHUB_RELEASES
+    # Flathub renvoie 404 tant que Galet n'y est pas publié : on pointe vers les
+    # releases GitHub dans tous les cas, le Flatpak se met à jour via GNOME Software.
+    return GITHUB_RELEASES
 
 
 def open_download_page(parent):
