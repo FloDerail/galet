@@ -132,7 +132,8 @@ class GaletWindow(Adw.ApplicationWindow):
         self.search_entry = Gtk.SearchEntry(placeholder_text=_("Search"), hexpand=True, width_chars=8)
         self.search_entry.connect("search-changed", lambda *_a: self._apply_search())
         self.search_entry.connect("stop-search", lambda *_a: self.search_bar.set_search_mode(False))
-        search_row = Gtk.Box(spacing=6, wrap=True)  # wrap : les filtres passent à la ligne en fenêtre étroite
+        search_row = Gtk.FlowBox(selection_mode=Gtk.SelectionMode.NONE, homogeneous=False,
+                                  row_spacing=6, column_spacing=6, margin_top=4, margin_bottom=4)  # wrap : les filtres passent à la ligne en fenêtre étroite
         search_row.append(self.search_entry)
         scopes = Gtk.Box(css_classes=["linked"])
         self.scope_buttons = {}
