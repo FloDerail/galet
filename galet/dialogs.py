@@ -23,7 +23,7 @@ def edit_tags(window, items):
     checks = {}
 
     def add_row(name, color):
-        row = Adw.ActionRow(title=name)
+        row = Adw.ActionRow(title=GLib.markup_escape_text(name))
         check = Gtk.CheckButton(valign=Gtk.Align.CENTER)
         count = sum(1 for tags in current.values() if name in tags)
         if count == len(paths):

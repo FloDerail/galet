@@ -50,9 +50,10 @@ def _color_dropdown(color):
 
 class PreferencesDialog(Adw.PreferencesDialog):
     def __init__(self, app):
-        super().__init__(title=_("Settings"), search_enabled=False)
+        super().__init__(title=_("Settings"), search_enabled=False, content_width=700, content_height=620)
         self.settings = app.settings
         self.tagstore = app.tagstore
+        self._theme_previews = []
         self.add(self._appearance_page())
         self.add(self._general_page())
         self.add(self._sidebar_page())
@@ -66,15 +67,28 @@ class PreferencesDialog(Adw.PreferencesDialog):
         self.help_page = help_page(app.get_active_window)
         self.add(self.help_page)
         self._tags_handler = self.tagstore.connect("tags-changed", lambda *_a: self._fill_tags())
-        self._settings_handler = self.settings.connect(
-            "changed", lambda _s, key: self._fill_servers() if key == "servers"
-            else self._fill_folder_palette() if key == "folder_palette" else None)
+        self._settings_handler = self.settings.connect("changed", self._on_setting_changed)
+        self._dark_handler = Adw.StyleManager.get_default().connect("notify::dark",
+                                                                    lambda *_a: self._redraw_theme_previews())
         self.connect("closed", self._on_closed)
         self.app = app
+
+    def _on_setting_changed(self, _settings, key):
+        if key == "servers":
+            self._fill_servers()
+        elif key == "folder_palette":
+            self._fill_folder_palette()
+        elif key in ("color_scheme", "window_buttons", "window_controls", "theme"):
+            self._redraw_theme_previews()
+
+    def _redraw_theme_previews(self):
+        for area in self._theme_previews:
+            area.queue_draw()
 
     def _on_closed(self, *_args):
         self.tagstore.disconnect(self._tags_handler)
         self.settings.disconnect(self._settings_handler)
+        Adw.StyleManager.get_default().disconnect(self._dark_handler)
 
     # ------------------------------------------------------------- appearance
 
@@ -86,12 +100,23 @@ class PreferencesDialog(Adw.PreferencesDialog):
                                      description=_("Change the look of Galet: colours, window buttons, font."))
         cards = Gtk.FlowBox(selection_mode=Gtk.SelectionMode.NONE, max_children_per_line=4, min_children_per_line=2,
                             homogeneous=True, column_spacing=12, row_spacing=12, margin_top=6)
-        dark = Adw.StyleManager.get_default().get_dark()
         first = None
         self.theme_buttons = {}
+        style_manager = Adw.StyleManager.get_default()
+
+        def draw_card(_area, cr, w, h, theme_name):
+            forced = self.settings.get("color_scheme", "auto")
+            is_dark = forced == "dark" if forced in ("light", "dark") else style_manager.get_dark()
+            themes.draw_preview(
+                cr, w, h, theme_name, is_dark,
+                buttons_override=self.settings.get("window_buttons", "theme"),
+                controls_override=self.settings.get("window_controls", "theme"),
+            )
+
         for name in themes.THEME_ORDER:
             preview = Gtk.DrawingArea(content_width=120, content_height=78)
-            preview.set_draw_func(lambda _a, cr, w, h, n=name: themes.draw_preview(cr, w, h, n, dark))
+            preview.set_draw_func(draw_card, name)
+            self._theme_previews.append(preview)
             box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=6)
             box.append(preview)
             box.append(Gtk.Label(label=_(themes.THEMES[name]["label"])))
@@ -105,7 +130,11 @@ class PreferencesDialog(Adw.PreferencesDialog):
         page.add(group)
 
         style = Adw.PreferencesGroup()
-        style.add(_combo(self.settings, "color_scheme", _("Style"), themes.COLOR_SCHEMES))
+        style.add(_combo(self.settings, "color_scheme", _("Style"), themes.COLOR_SCHEMES, default="auto"))
+        style.add(_combo(self.settings, "window_buttons", _("Window buttons style"),
+                         themes.BUTTON_STYLES, default="theme"))
+        style.add(_combo(self.settings, "window_controls", _("Window buttons position"),
+                         themes.CONTROL_SIDES, default="theme"))
         page.add(style)
 
         self.custom_group = Adw.PreferencesGroup(title=_("Custom Theme"))
@@ -117,10 +146,6 @@ class PreferencesDialog(Adw.PreferencesDialog):
         color_button.connect("notify::rgba", lambda b, _p: self.settings.set("custom_accent", _hex(b.get_rgba())))
         accent.add_suffix(color_button)
         self.custom_group.add(accent)
-        self.custom_group.add(_combo(self.settings, "custom_controls", _("Window buttons position"),
-                                     themes.CONTROL_SIDES, default=themes.CUSTOM_DEFAULTS["custom_controls"]))
-        self.custom_group.add(_combo(self.settings, "custom_buttons", _("Window buttons style"),
-                                     themes.BUTTON_STYLES, default=themes.CUSTOM_DEFAULTS["custom_buttons"]))
         radius = Adw.ActionRow(title=_("Rounded corners"))
         scale = Gtk.Scale.new_with_range(Gtk.Orientation.HORIZONTAL, 0, 16, 1)
         scale.set_value(self.settings.get("custom_radius", themes.CUSTOM_DEFAULTS["custom_radius"]))

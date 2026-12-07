@@ -2217,3 +2217,23 @@ msgstr "Les deux dossiers sont comparés à chaque fois ; sur un serveur, un gro
 #: galet/updates.py
 msgid "What's new:"
 msgstr "Nouveautés :"
+
+#: galet/themes.py
+msgid "Follow theme"
+msgstr "Selon le thème"
+
+#: galet/themes.py
+msgid "GNOME (round)"
+msgstr "GNOME (ronds)"
+
+#: galet/themes.py
+msgid "Windows (rectangles)"
+msgstr "Windows (rectangles)"
+
+#: galet/themes.py
+msgid "KDE Breeze"
+msgstr "KDE Breeze"
+
+#: galet/themes.py
+msgid "macOS / Apple (coloured dots)"
+msgstr "macOS / Apple (pastilles colorées)"

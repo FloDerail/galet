@@ -210,7 +210,7 @@ class GetInfoDialog(Adw.Dialog):
         page.add(general)
 
         tags = Adw.PreferencesGroup(title=_("Tags"))
-        tag_row = Adw.ActionRow(title=", ".join(item.tags) if item.tags else _("No tags"))
+        tag_row = Adw.ActionRow(title=GLib.markup_escape_text(", ".join(item.tags)) if item.tags else _("No tags"))
         dots = TagDots(window.tagstore, 12, max_dots=8)
         dots.set_tags(item.tags)
         tag_row.add_prefix(dots)

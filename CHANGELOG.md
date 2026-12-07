@@ -2,6 +2,32 @@
 
 Galet — logiciel libre et open source de [Florian Dérail](https://florianderail.fr).
 
+## 0.15.1 — Lisibilité, choix des boutons de fenêtre et correctifs
+
+- 🪟 **Choix des boutons de fenêtre pour tous les thèmes** : dans Réglages → Apparence,
+  choisissez le style (*Selon le thème*, *GNOME (ronds)*, *Windows (rectangles)*,
+  *KDE Breeze*, *macOS / Apple (pastilles colorées)*, *Système*) et la position
+  (*Selon le thème*, *À gauche*, *À droite*, *Système*) indépendamment du thème choisi.
+- 🎨 **Contraste et thèmes système** : textes, cartes de thèmes, barre d'onglets des
+  Réglages, barre de chemin, interrupteurs et boutons de fenêtre restent lisibles et
+  cohérents même lorsqu'un thème GTK4 système (Zorin, WhiteSur, Breeze-GTK…) surcharge
+  libadwaita.
+- 🐛 **Correctifs** : icône symbolique embarquée pour la vue Galerie, icône monochrome
+  pour l'onglet Aide, redessin en direct des aperçus de thèmes, suppression d'une section
+  dupliquée dans le menu principal, thème/boutons appliqués à l'éditeur d'images et
+  échappement Pango des noms de tags.
+
+- 🪟 **Window buttons choice for all themes**: in Settings → Appearance, pick the style
+  (*Follow theme*, *GNOME (round)*, *Windows (rectangles)*, *KDE Breeze*, *macOS / Apple
+  (coloured dots)*, *System*) and side (*Follow theme*, *Left*, *Right*, *System*)
+  regardless of the active theme.
+- 🎨 **Contrast and system GTK4 themes**: Settings rows, theme cards, bottom tab bar,
+  path bar, switches and window controls stay crisp and legible even when a desktop
+  GTK4 theme (Zorin, WhiteSur, Breeze-GTK…) overrides libadwaita.
+- 🐛 **Bug fixes**: bundled symbolic icon for Gallery view, monochrome icon for the Help
+  tab, live redraw of theme previews, fixed duplicate section in the main menu, themed
+  image editor window, and Pango markup escaping for tag names.
+
 ## 0.15.0 — Intégration KDE Plasma, six nouveaux thèmes et modèles de documents
 
 - 🎨 **Six nouveaux thèmes** : KDE Breeze, Orchis, Catppuccin Mocha, Nord,

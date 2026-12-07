@@ -147,7 +147,7 @@ GUIDE = (
 
 
 def help_page(window_getter):
-    page = Adw.PreferencesPage(title=_("Help"), icon_name="help-browser-symbolic")
+    page = Adw.PreferencesPage(title=_("Help"), icon_name="help-about-symbolic")
 
     guide = Adw.PreferencesGroup(title=_("Using Galet Well"),
                                  description=_("The essentials, topic by topic. The full guide with pictures is "

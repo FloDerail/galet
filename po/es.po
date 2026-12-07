@@ -2055,3 +2055,23 @@ msgstr "Comparando… {n} carpetas comparadas"
 
 msgid "Both folders are compared each time; on a server, a big site can take a minute."
 msgstr "Las dos carpetas se comparan cada vez; en un servidor, un sitio grande puede tardar un minuto."
+
+#: galet/themes.py
+msgid "Follow theme"
+msgstr "Según el tema"
+
+#: galet/themes.py
+msgid "GNOME (round)"
+msgstr "GNOME (redondos)"
+
+#: galet/themes.py
+msgid "Windows (rectangles)"
+msgstr "Windows (rectángulos)"
+
+#: galet/themes.py
+msgid "KDE Breeze"
+msgstr "KDE Breeze"
+
+#: galet/themes.py
+msgid "macOS / Apple (coloured dots)"
+msgstr "macOS / Apple (puntos de colores)"

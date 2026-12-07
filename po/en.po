@@ -2899,3 +2899,23 @@ msgstr "Go to Location"
 #: galet/updates.py
 msgid "What's new:"
 msgstr "What's new:"
+
+#: galet/themes.py
+msgid "Follow theme"
+msgstr "Follow theme"
+
+#: galet/themes.py
+msgid "GNOME (round)"
+msgstr "GNOME (round)"
+
+#: galet/themes.py
+msgid "Windows (rectangles)"
+msgstr "Windows (rectangles)"
+
+#: galet/themes.py
+msgid "KDE Breeze"
+msgstr "KDE Breeze"
+
+#: galet/themes.py
+msgid "macOS / Apple (coloured dots)"
+msgstr "macOS / Apple (colored dots)"

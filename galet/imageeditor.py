@@ -120,7 +120,9 @@ class ImageWindow(Adw.ApplicationWindow):
 
     def __init__(self, app, galet_window, path):
         super().__init__(application=app, title=os.path.basename(path))
+        self.add_css_class("galet-window")
         self.galet_window = galet_window
+        self.settings = app.settings
         self.paths = folder_images(path)
         self.index = self.paths.index(path) if path in self.paths else 0
         self.path = self.paths[self.index]
@@ -139,8 +141,25 @@ class ImageWindow(Adw.ApplicationWindow):
         self._build_ui()
         self._setup_actions()
         self._setup_shortcuts()
+        self._apply_window_buttons()
+        self._settings_handler = self.settings.connect("changed", self._on_setting_changed)
         self.connect("close-request", self._on_close_request)
+        self.connect("destroy", lambda *_a: self._disconnect_settings())
         self.load_current()
+
+    def _apply_window_buttons(self):
+        from . import themes
+
+        self.header.set_decoration_layout(themes.decoration_layout(self.settings))
+
+    def _on_setting_changed(self, _settings, key):
+        if key in ("theme", "window_buttons", "window_controls") or key.startswith("custom_"):
+            self._apply_window_buttons()
+
+    def _disconnect_settings(self):
+        if getattr(self, "_settings_handler", 0):
+            self.settings.disconnect(self._settings_handler)
+            self._settings_handler = 0
 
     # ------------------------------------------------------------------- UI
 
@@ -148,7 +167,7 @@ class ImageWindow(Adw.ApplicationWindow):
         self.toast_overlay = Adw.ToastOverlay()
         view = Adw.ToolbarView()
 
-        header = Adw.HeaderBar()
+        header = self.header = Adw.HeaderBar()
         nav = Gtk.Box(css_classes=["linked"])
         self.prev_button = Gtk.Button(icon_name="go-previous-symbolic", tooltip_text=_("Previous Image (←)"))
         self.next_button = Gtk.Button(icon_name="go-next-symbolic", tooltip_text=_("Next Image (→)"))
@@ -636,7 +655,7 @@ class ImageWindow(Adw.ApplicationWindow):
         return True  # closing is handled by the dialog
 
     def _toast(self, message):
-        self.toast_overlay.add_toast(Adw.Toast(title=message))
+        self.toast_overlay.add_toast(Adw.Toast(title=GLib.markup_escape_text(message)))
 
 
 def open_editor(galet_window, item):

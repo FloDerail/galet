@@ -70,6 +70,8 @@ DEFAULTS = {
     "smart_folders": [],
     "theme": "system",
     "color_scheme": "auto",
+    "window_buttons": "theme",
+    "window_controls": "theme",
     "sort_by": "name",
     "folder_views": {},
     "folder_color_from_tags": True,

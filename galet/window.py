@@ -71,6 +71,7 @@ class GaletWindow(Adw.ApplicationWindow):
         section.append(_("New Window"), "app.new-window")
         section.append(_("New Tab"), "win.new-tab")
         menu.append_section(None, section)
+        section = Gio.Menu()
         section.append(_("Merge All Windows"), "win.merge-windows")
         menu.append_section(None, section)
         go_menu = Gio.Menu()
@@ -124,7 +125,7 @@ class GaletWindow(Adw.ApplicationWindow):
         for mode, icon, tooltip in (("grid", "view-grid-symbolic", _("Icons")),
                                     ("list", "view-list-symbolic", _("List")),
                                     ("columns", "galet-view-columns-symbolic", _("Columns")),
-                                    ("gallery", "view-paged-symbolic", _("Gallery"))):
+                                    ("gallery", "galet-view-gallery-symbolic", _("Gallery"))):
             button = Gtk.ToggleButton(icon_name=icon, tooltip_text=tooltip)
             button.set_detailed_action_name(f"win.view-mode::{mode}")
             modes.append(button)
@@ -614,7 +615,7 @@ class GaletWindow(Adw.ApplicationWindow):
             value = GLib.Variant("b", bool(self.settings.get(key)))
             if self.preview_action.get_state() != value:
                 self.preview_action.set_state(value)
-        elif key == "theme" or key.startswith("custom_"):
+        elif key in ("theme", "window_buttons", "window_controls") or key.startswith("custom_"):
             self._apply_window_buttons()
         elif key in ("icon_size", "folders_first", "show_extensions", "group_by", "sort_by",
                      "folder_color_from_tags", "default_folder_color"):
