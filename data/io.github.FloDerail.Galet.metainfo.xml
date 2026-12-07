@@ -85,6 +85,9 @@
     <keyword>explorer</keyword>
   </keywords>
   <releases>
+    <release version="0.14.0" date="2026-12-07">
+      <description><p>English locale (en.po), refreshed logo, responsive layout (info panel hidden on narrow windows, wrapping search bar), backup v2 including mounted drives and recent servers.</p></description>
+    </release>
     <release version="0.13.0" date="2026-12-03">
       <description><p>Built-in image viewer and editor (crop, rotate, flip, resize, save as PNG/JPEG/WebP); without VTE outside the Flatpak, the Terminal menu opens the system's default terminal in the current folder.</p></description>
     </release>

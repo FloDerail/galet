@@ -2,6 +2,20 @@
 
 Galet — logiciel libre et open source de [Florian Dérail](https://florianderail.fr).
 
+## 0.14.0 — International, responsive et sauvegarde complète
+
+- 🌍 **Traduction anglaise** : `po/en.po` (722 chaînes) pour ouvrir Galet au public international.
+- 🎨 **Nouveau logo** : galet avec dégradé riche, reflet, ombre portée et icône dossier Finder.
+- 📱 **Responsive** : le panneau d'info latéral est masqué sous 640 px ; la barre de recherche
+  passe à la ligne sur les fenêtres étroites.
+- 💾 **Sauvegarde v2** : les disques montés/volumes externes et les serveurs récents sont
+  maintenant inclus dans l'export (format v2).
+
+- 🌍 English locale (en.po, 722 entries) for the international audience.
+- 🎨 New logo: richer gradient stone with sheen, soft shadow and Finder-style folder.
+- 📱 Responsive: info panel hidden under 640 px; search bar wraps on narrow windows.
+- 💾 Backup v2: mounted drives/external volumes and recent servers now included in the export.
+
 ## 0.13.0 — Visionneuse et éditeur d'images intégrés
 
 - 🔍 **Mises à jour** : menu « Vérifier les mises à jour… » interroge les releases GitHub du projet ;
