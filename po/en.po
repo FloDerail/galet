@@ -1,0 +1,2893 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: galet/ai.py:34
+msgid "Ollama (local, private)"
+msgstr "Ollama (local, private)"
+
+#: galet/ai.py:39
+msgid "Claude Code (command line)"
+msgstr "Claude Code (command line)"
+
+#: galet/ai.py:40
+msgid "Gemini CLI (command line)"
+msgstr "Gemini CLI (command line)"
+
+#: galet/application.py:263
+msgid "Checking for updates…"
+msgstr "Checking for updates…"
+
+#: galet/application.py:270
+msgid "Could not check for updates (offline?)"
+msgstr "Could not check for updates (offline?)"
+
+#: galet/application.py:274
+msgid "Galet is up to date ({version})"
+msgstr "Galet is up to date ({version})"
+
+#: galet/application.py:277
+msgid "Galet {version} is available"
+msgstr "Galet {version} is available"
+
+#: galet/application.py:278
+msgid "A new version of Galet is ready."
+msgstr "A new version of Galet is ready."
+
+#: galet/application.py:279
+msgid "Later"
+msgstr "Later"
+
+#: galet/application.py:280
+msgid "Download"
+msgstr "Download"
+
+#: galet/application.py:295
+msgid "A Finder-inspired file manager with tabs, columns and colour tags.\nFree and open source software."
+msgstr "A Finder-inspired file manager with tabs, columns and colour tags.\nFree and open source software."
+
+#: galet/application.py:303
+msgid "Source Code"
+msgstr "Source Code"
+
+#: galet/deploy.py:45
+msgid "Git is not installed."
+msgstr "Git is not installed."
+
+#: galet/deploy.py:72
+msgid "This folder is not in a Git repository."
+msgstr "This folder is not in a Git repository."
+
+#: galet/deploy.py:227
+msgid "Added"
+msgstr "Added"
+
+#: galet/deploy.py:227
+msgid "Modified"
+msgstr "Modified"
+
+#: galet/deploy.py:227
+msgid "Deleted in Git"
+msgstr "Deleted in Git"
+
+#: galet/deploy.py:228
+msgid "More recent at destination"
+msgstr "More recent at destination"
+
+#: galet/deploy.py:239
+msgid "Deploy With Git"
+msgstr "Deploy With Git"
+
+#: galet/deploy.py:247
+msgid "Send"
+msgstr "Send"
+
+#: galet/deploy.py:249
+msgid "Cancel"
+msgstr "Cancel"
+
+#: galet/deploy.py:265
+msgid "The Server Is Already Up to Date"
+msgstr "The Server Is Already Up to Date"
+
+#: galet/deploy.py:267
+msgid "Remember the current commit as deployed without sending anything. Next time, only the files of your new commits will be sent."
+msgstr "Remember the current commit as deployed without sending anything. Next time, only the files of your new commits will be sent."
+
+#: galet/deploy.py:272
+msgid "Commits"
+msgstr "Commits"
+
+#: galet/deploy.py:289
+msgid "{project} → {server}"
+msgstr "{project} → {server}"
+
+#: galet/deploy.py:291
+msgid "Looking for the commits to deploy…"
+msgstr "Looking for the commits to deploy…"
+
+#: galet/deploy.py:304
+msgid "Comparing with the server… {n} folder"
+msgstr "Comparing with the server… {n} folder"
+
+#: galet/deploy.py:304
+msgid "Comparing with the server… {n} folders"
+msgstr "Comparing with the server… {n} folders"
+
+#: galet/deploy.py:319
+msgid "First deployment: comparing the files tracked by Git with the server…"
+msgstr "First deployment: comparing the files tracked by Git with the server…"
+
+#: galet/deploy.py:326
+msgid "Marked as deployed ({sha}): next time, only new commits are sent."
+msgstr "Marked as deployed ({sha}): next time, only new commits are sent."
+
+#: galet/deploy.py:340
+msgid "First deployment: the files tracked by Git ({ref}, {sha}) are compared with the server (size and date). Next time, only the files changed by your new commits will be sent."
+msgstr "First deployment: the files tracked by Git ({ref}, {sha}) are compared with the server (size and date). Next time, only the files changed by your new commits will be sent."
+
+#: galet/deploy.py:344
+msgid "Nothing to deploy: the server already has {ref} ({sha})."
+msgstr "Nothing to deploy: the server already has {ref} ({sha})."
+
+#: galet/deploy.py:347
+msgid "{n} commit pushed since the last deployment ({base} → {sha}, {ref})."
+msgstr "{n} commit pushed since the last deployment ({base} → {sha}, {ref})."
+
+#: galet/deploy.py:347
+msgid "{n} commits pushed since the last deployment ({base} → {sha}, {ref})."
+msgstr "{n} commits pushed since the last deployment ({base} → {sha}, {ref})."
+
+#: galet/deploy.py:351
+msgid "This branch has no upstream on GitHub: the local branch “{branch}” is used."
+msgstr "This branch has no upstream on GitHub: the local branch “{branch}” is used."
+
+#: galet/deploy.py:358
+msgid "{n} commit"
+msgstr "{n} commit"
+
+#: galet/deploy.py:358
+msgid "{n} commits"
+msgstr "{n} commits"
+
+#: galet/deploy.py:383
+msgid "Send {n} file"
+msgstr "Send {n} file"
+
+#: galet/deploy.py:383
+msgid "Send {n} files"
+msgstr "Send {n} files"
+
+#: galet/deploy.py:385
+msgid "delete {n} item"
+msgstr "delete {n} item"
+
+#: galet/deploy.py:385
+msgid "delete {n} items"
+msgstr "delete {n} items"
+
+#: galet/deploy.py:388
+msgid "Mark as Deployed"
+msgstr "Mark as Deployed"
+
+#: galet/deploy.py:401
+msgid "{current} of {total} — {name}"
+msgstr "{current} of {total} — {name}"
+
+#: galet/deploy.py:411
+msgid "Some files could not be deployed: {error}"
+msgstr "Some files could not be deployed: {error}"
+
+#: galet/deploy.py:418
+msgid "Deployed: {n} file ({sha})"
+msgstr "Deployed: {n} file ({sha})"
+
+#: galet/deploy.py:418
+msgid "Deployed: {n} files ({sha})"
+msgstr "Deployed: {n} files ({sha})"
+
+#: galet/deploy.py:422
+msgid "Deploying to “{name}”"
+msgstr "Deploying to “{name}”"
+
+#: galet/deploy.py:430
+msgid "Open your project on one side and the server folder on the other."
+msgstr "Open your project on one side and the server folder on the other."
+
+#: galet/dialogs.py:19
+msgid "{n} item"
+msgstr "{n} item"
+
+#: galet/dialogs.py:19
+msgid "{n} items"
+msgstr "{n} items"
+
+#: galet/dialogs.py:20
+msgid "Tags"
+msgstr "Tags"
+
+#: galet/dialogs.py:52
+msgid "No Color"
+msgstr "No Color"
+
+#: galet/dialogs.py:54
+msgid "New Tag"
+msgstr "New Tag"
+
+#: galet/dialogs.py:79
+msgid "Apply"
+msgstr "Apply"
+
+#: galet/dialogs.py:99
+msgid "Could not change tags: {error}"
+msgstr "Could not change tags: {error}"
+
+#: galet/dialogs.py:107
+msgid "Delete Tag “{name}”?"
+msgstr "Delete Tag “{name}”?"
+
+#: galet/dialogs.py:108
+msgid "The tag will be removed from all files."
+msgstr "The tag will be removed from all files."
+
+#: galet/dialogs.py:110
+msgid "Delete"
+msgstr "Delete"
+
+#: galet/dialogs.py:122
+msgid "No tag suggestion"
+msgstr "No tag suggestion"
+
+#: galet/dialogs.py:124
+msgid "Suggested Tags"
+msgstr "Suggested Tags"
+
+#: galet/dialogs.py:125
+msgid "Untick what you don't want, then apply."
+msgstr "Untick what you don't want, then apply."
+
+#: galet/fileops.py:35
+msgid "Nothing to undo"
+msgstr "Nothing to undo"
+
+#: galet/fileops.py:39
+msgid "Undone: {action}"
+msgstr "Undone: {action}"
+
+#: galet/fileops.py:53
+msgid "Could not open “{name}”: {error}"
+msgstr "Could not open “{name}”: {error}"
+
+#: galet/fileops.py:66
+msgid "Quick Look needs the “gnome-sushi” package."
+msgstr "Quick Look needs the “gnome-sushi” package."
+
+#: galet/fileops.py:111
+msgid "No terminal application found."
+msgstr "No terminal application found."
+
+#: galet/fileops.py:171
+msgid "Could not rename: {error}"
+msgstr "Could not rename: {error}"
+
+#: galet/fileops.py:176
+msgid "Rename"
+msgstr "Rename"
+
+#: galet/fileops.py:189
+msgid "untitled folder"
+msgstr "untitled folder"
+
+#: galet/fileops.py:195
+msgid "Could not create the folder: {error}"
+msgstr "Could not create the folder: {error}"
+
+#: galet/fileops.py:197
+msgid "New Folder"
+msgstr "New Folder"
+
+#: galet/fileops.py:211
+msgid "New Folder With Items"
+msgstr "New Folder With Items"
+
+#: galet/fileops.py:247
+msgid "Could not move to the trash: {error}"
+msgstr "Could not move to the trash: {error}"
+
+#: galet/fileops.py:250
+msgid "Move to Trash"
+msgstr "Move to Trash"
+
+#: galet/fileops.py:253
+msgid "{n} item moved to the trash"
+msgstr "{n} item moved to the trash"
+
+#: galet/fileops.py:253
+msgid "{n} items moved to the trash"
+msgstr "{n} items moved to the trash"
+
+#: galet/fileops.py:306
+msgid "Could not restore: {error}"
+msgstr "Could not restore: {error}"
+
+#: galet/fileops.py:309
+msgid "{n} item put back"
+msgstr "{n} item put back"
+
+#: galet/fileops.py:309
+msgid "{n} items put back"
+msgstr "{n} items put back"
+
+#: galet/fileops.py:335
+msgid "Putting Back"
+msgstr "Putting Back"
+
+#: galet/fileops.py:363
+msgid "Emptying the Trash"
+msgstr "Emptying the Trash"
+
+#: galet/fileops.py:366
+msgid "Empty the Trash?"
+msgstr "Empty the Trash?"
+
+#: galet/fileops.py:366
+msgid "All items in the trash will be permanently deleted."
+msgstr "All items in the trash will be permanently deleted."
+
+#: galet/fileops.py:367
+msgid "Empty Trash"
+msgstr "Empty Trash"
+
+#: galet/fileops.py:383
+msgid "Deleting"
+msgstr "Deleting"
+
+#: galet/fileops.py:385
+msgid "Permanently delete {n} item?"
+msgstr "Permanently delete {n} item?"
+
+#: galet/fileops.py:385
+msgid "Permanently delete {n} items?"
+msgstr "Permanently delete {n} items?"
+
+#: galet/fileops.py:386
+msgid "This cannot be undone."
+msgstr "This cannot be undone."
+
+#: galet/fileops.py:398
+msgid "Path copied"
+msgstr "Path copied"
+
+#: galet/fileops.py:427
+msgid "Nothing to paste"
+msgstr "Nothing to paste"
+
+#: galet/fileops.py:468
+msgid "{name} copy{ext}"
+msgstr "{name} copy{ext}"
+
+#: galet/fileops.py:470
+msgid "{name} copy {n}{ext}"
+msgstr "{name} copy {n}{ext}"
+
+#: galet/fileops.py:532
+msgid "An item with the same name already exists in this location."
+msgstr "An item with the same name already exists in this location."
+
+#: galet/fileops.py:534
+msgid "Merge: only new and modified files are copied; nothing is deleted."
+msgstr "Merge: only new and modified files are copied; nothing is deleted."
+
+#: galet/fileops.py:535
+msgid "“{name}” already exists"
+msgstr "“{name}” already exists"
+
+#: galet/fileops.py:536
+msgid "Apply to all"
+msgstr "Apply to all"
+
+#: galet/fileops.py:538
+msgid "Skip"
+msgstr "Skip"
+
+#: galet/fileops.py:539
+msgid "Keep Both"
+msgstr "Keep Both"
+
+#: galet/fileops.py:540
+msgid "Replace"
+msgstr "Replace"
+
+#: galet/fileops.py:543
+msgid "Merge"
+msgstr "Merge"
+
+#: galet/fileops.py:576
+msgid "Comparing “{name}”…"
+msgstr "Comparing “{name}”…"
+
+#: galet/fileops.py:582
+msgid "Merging — {name}"
+msgstr "Merging — {name}"
+
+#: galet/fileops.py:613
+msgid "Moving {n} item"
+msgstr "Moving {n} item"
+
+#: galet/fileops.py:613
+msgid "Moving {n} items"
+msgstr "Moving {n} items"
+
+#: galet/fileops.py:614
+msgid "Copying {n} item"
+msgstr "Copying {n} item"
+
+#: galet/fileops.py:614
+msgid "Copying {n} items"
+msgstr "Copying {n} items"
+
+#: galet/fileops.py:629
+msgid "cannot copy a folder into itself"
+msgstr "cannot copy a folder into itself"
+
+#: galet/fileops.py:681
+msgid "Some items could not be copied: {error}"
+msgstr "Some items could not be copied: {error}"
+
+#: galet/fileops.py:683
+msgid "Merged: {n} new or modified file sent"
+msgstr "Merged: {n} new or modified file sent"
+
+#: galet/fileops.py:683
+msgid "Merged: {n} new or modified files sent"
+msgstr "Merged: {n} new or modified files sent"
+
+#: galet/fileops.py:688
+msgid "{n} item moved"
+msgstr "{n} item moved"
+
+#: galet/fileops.py:688
+msgid "{n} items moved"
+msgstr "{n} items moved"
+
+#: galet/fileops.py:691
+msgid "{n} item copied"
+msgstr "{n} item copied"
+
+#: galet/fileops.py:691
+msgid "{n} items copied"
+msgstr "{n} items copied"
+
+#: galet/fileops.py:693
+msgid "Move"
+msgstr "Move"
+
+#: galet/fileops.py:693
+msgid "Copy"
+msgstr "Copy"
+
+#: galet/fileops.py:716
+msgid "Moving Back"
+msgstr "Moving Back"
+
+#: galet/folders.py:19
+msgid "Red"
+msgstr "Red"
+
+#: galet/folders.py:19
+msgid "Orange"
+msgstr "Orange"
+
+#: galet/folders.py:19
+msgid "Yellow"
+msgstr "Yellow"
+
+#: galet/folders.py:20
+msgid "Green"
+msgstr "Green"
+
+#: galet/folders.py:20
+msgid "Teal"
+msgstr "Teal"
+
+#: galet/folders.py:20
+msgid "Blue"
+msgstr "Blue"
+
+#: galet/folders.py:21
+msgid "Purple"
+msgstr "Purple"
+
+#: galet/folders.py:21
+msgid "Pink"
+msgstr "Pink"
+
+#: galet/folders.py:21
+msgid "Gray"
+msgstr "Gray"
+
+#: galet/help.py:29
+msgid "or"
+msgstr "or"
+
+#: galet/help.py:37
+msgid "Windows and Tabs"
+msgstr "Windows and Tabs"
+
+#: galet/help.py:38
+msgid "New window"
+msgstr "New window"
+
+#: galet/help.py:38
+msgid "New tab"
+msgstr "New tab"
+
+#: galet/help.py:38
+msgid "Close tab"
+msgstr "Close tab"
+
+#: galet/help.py:39
+msgid "Settings"
+msgstr "Settings"
+
+#: galet/help.py:39
+msgid "Help and shortcuts"
+msgstr "Help and shortcuts"
+
+#: galet/help.py:39
+msgid "Quit"
+msgstr "Quit"
+
+#: galet/help.py:40
+msgid "Navigation"
+msgstr "Navigation"
+
+#: galet/help.py:41
+msgid "Back"
+msgstr "Back"
+
+#: galet/help.py:41
+msgid "Forward"
+msgstr "Forward"
+
+#: galet/help.py:41
+msgid "Enclosing folder"
+msgstr "Enclosing folder"
+
+#: galet/help.py:42
+msgid "Open"
+msgstr "Open"
+
+#: galet/help.py:42
+msgid "Open in a new tab"
+msgstr "Open in a new tab"
+
+#: galet/help.py:43
+msgid "Go to a location"
+msgstr "Go to a location"
+
+#: galet/help.py:43
+msgid "Home folder"
+msgstr "Home folder"
+
+#: galet/help.py:44
+msgid "Desktop"
+msgstr "Desktop"
+
+#: galet/help.py:44
+msgid "Documents"
+msgstr "Documents"
+
+#: galet/help.py:45
+msgid "Downloads"
+msgstr "Downloads"
+
+#: galet/help.py:45
+msgid "Recent files"
+msgstr "Recent files"
+
+#: galet/help.py:46
+msgid "Network"
+msgstr "Network"
+
+#: galet/help.py:47
+msgid "View"
+msgstr "View"
+
+#: galet/help.py:48
+msgid "Icons"
+msgstr "Icons"
+
+#: galet/help.py:48
+msgid "List"
+msgstr "List"
+
+#: galet/help.py:49
+msgid "Columns"
+msgstr "Columns"
+
+#: galet/help.py:49
+msgid "Gallery"
+msgstr "Gallery"
+
+#: galet/help.py:50
+msgid "Show hidden files"
+msgstr "Show hidden files"
+
+#: galet/help.py:50
+msgid "Preview pane"
+msgstr "Preview pane"
+
+#: galet/help.py:51
+msgid "Get info"
+msgstr "Get info"
+
+#: galet/help.py:51
+msgid "Reload"
+msgstr "Reload"
+
+#: galet/help.py:52
+msgid "Files"
+msgstr "Files"
+
+#: galet/help.py:53
+msgid "Select all"
+msgstr "Select all"
+
+#: galet/help.py:53
+msgid "Cut"
+msgstr "Cut"
+
+#: galet/help.py:54
+msgid "Paste"
+msgstr "Paste"
+
+#: galet/help.py:54
+msgid "Duplicate"
+msgstr "Duplicate"
+
+#: galet/help.py:55
+msgid "Move to the trash"
+msgstr "Move to the trash"
+
+#: galet/help.py:55
+msgid "Delete permanently"
+msgstr "Delete permanently"
+
+#: galet/help.py:56
+msgid "Undo"
+msgstr "Undo"
+
+#: galet/help.py:56
+msgid "New folder"
+msgstr "New folder"
+
+#: galet/help.py:57
+msgid "New folder with the selection"
+msgstr "New folder with the selection"
+
+#: galet/help.py:58
+msgid "Quick Look"
+msgstr "Quick Look"
+
+#: galet/help.py:58
+msgid "Copy the path"
+msgstr "Copy the path"
+
+#: galet/help.py:59
+msgid "Context menu"
+msgstr "Context menu"
+
+#: galet/help.py:60
+msgid "Search"
+msgstr "Search"
+
+#: galet/help.py:61
+msgid "Servers, Terminal and Transfers"
+msgstr "Servers, Terminal and Transfers"
+
+#: galet/help.py:62
+msgid "Server manager"
+msgstr "Server manager"
+
+#: galet/help.py:62
+msgid "Built-in terminal"
+msgstr "Built-in terminal"
+
+#: galet/help.py:63
+msgid "Dual pane"
+msgstr "Dual pane"
+
+#: galet/help.py:74
+msgid "Close the search window"
+msgstr "Close the search window"
+
+#: galet/help.py:75
+msgid "Copy in the terminal"
+msgstr "Copy in the terminal"
+
+#: galet/help.py:76
+msgid "Paste in the terminal"
+msgstr "Paste in the terminal"
+
+#: galet/help.py:81
+msgid "Getting around"
+msgstr "Getting around"
+
+#: galet/help.py:82
+msgid "Four views"
+msgstr "Four views"
+
+#: galet/help.py:82
+msgid "Icons, List, Columns (with preview) and Gallery: Ctrl+1 to Ctrl+4. Each folder remembers its own view."
+msgstr "Icons, List, Columns (with preview) and Gallery: Ctrl+1 to Ctrl+4. Each folder remembers its own view."
+
+#: galet/help.py:84
+msgid "Tabs"
+msgstr "Tabs"
+
+#: galet/help.py:84
+msgid "Ctrl+T opens a tab; drop files on a tab to copy them there; drag a tab out to make a new window."
+msgstr "Ctrl+T opens a tab; drop files on a tab to copy them there; drag a tab out to make a new window."
+
+#: galet/help.py:86
+msgid "Type to select"
+msgstr "Type to select"
+
+#: galet/help.py:86
+msgid "In a folder, just type the beginning of a name to jump to it."
+msgstr "In a folder, just type the beginning of a name to jump to it."
+
+#: galet/help.py:87
+msgid "Space shows a large preview of the selected file, like on a Mac."
+msgstr "Space shows a large preview of the selected file, like on a Mac."
+
+#: galet/help.py:88
+msgid "Tags and colours"
+msgstr "Tags and colours"
+
+#: galet/help.py:89
+msgid "Tag a file or folder"
+msgstr "Tag a file or folder"
+
+#: galet/help.py:89
+msgid "Right-click → a colour dot. Tags are stored in the files themselves and follow them when they are moved."
+msgstr "Right-click → a colour dot. Tags are stored in the files themselves and follow them when they are moved."
+
+#: galet/help.py:91
+msgid "Find everything with a tag"
+msgstr "Find everything with a tag"
+
+#: galet/help.py:91
+msgid "Click the tag in the sidebar."
+msgstr "Click the tag in the sidebar."
+
+#: galet/help.py:92
+msgid "Folder colours"
+msgstr "Folder colours"
+
+#: galet/help.py:92
+msgid "Right-click a folder → Folder Colour. A folder can also take the colour of its tag (Settings → Folders)."
+msgstr "Right-click a folder → Folder Colour. A folder can also take the colour of its tag (Settings → Folders)."
+
+#: galet/help.py:95
+msgid "Big search bar"
+msgstr "Big search bar"
+
+#: galet/help.py:95
+msgid "Ctrl+F: search names and even the content of documents and code. Choose the classic bar or the big one in Settings → General."
+msgstr "Ctrl+F: search names and even the content of documents and code. Choose the classic bar or the big one in Settings → General."
+
+#: galet/help.py:97
+msgid "Simple or AI mode"
+msgstr "Simple or AI mode"
+
+#: galet/help.py:97
+msgid "The AI mode understands sentences (“photos of the beach”, “a piece of code that reads JSON”). It is off by default (Settings → AI)."
+msgstr "The AI mode understands sentences (“photos of the beach”, “a piece of code that reads JSON”). It is off by default (Settings → AI)."
+
+#: galet/help.py:99
+msgid "Smart folders"
+msgstr "Smart folders"
+
+#: galet/help.py:99
+msgid "Save a search to find it again in the sidebar."
+msgstr "Save a search to find it again in the sidebar."
+
+#: galet/help.py:100
+msgid "Servers"
+msgstr "Servers"
+
+#: galet/help.py:101
+msgid "Add a server"
+msgstr "Add a server"
+
+#: galet/help.py:101
+msgid "Ctrl+K → New Server: protocol (SFTP, SMB, WebDAV, FTP…), host, port, folder and user name. The password goes to the GNOME keyring."
+msgstr "Ctrl+K → New Server: protocol (SFTP, SMB, WebDAV, FTP…), host, port, folder and user name. The password goes to the GNOME keyring."
+
+#: galet/help.py:103
+msgid "Connect"
+msgstr "Connect"
+
+#: galet/help.py:103
+msgid "Click the server in the sidebar. If a password is needed, Galet asks for it; if the connection fails, a message explains why."
+msgstr "Click the server in the sidebar. If a password is needed, Galet asks for it; if the connection fails, a message explains why."
+
+#: galet/help.py:105
+msgid "SSH keys"
+msgstr "SSH keys"
+
+#: galet/help.py:105
+msgid "For SFTP, your keys in ~/.ssh are used automatically: no password needed."
+msgstr "For SFTP, your keys in ~/.ssh are used automatically: no password needed."
+
+#: galet/help.py:106
+msgid "Transfers"
+msgstr "Transfers"
+
+#: galet/help.py:107
+msgid "F3 (or “Transfer” on a server card): your computer on one side, the server on the other. Drag and drop, or right-click → Copy to the Other Side."
+msgstr "F3 (or “Transfer” on a server card): your computer on one side, the server on the other. Drag and drop, or right-click → Copy to the Other Side."
+
+#: galet/help.py:109
+msgid "Copying a folder that already exists? Choose Merge: only new and modified files are copied, nothing is deleted."
+msgstr "Copying a folder that already exists? Choose Merge: only new and modified files are copied, nothing is deleted."
+
+#: galet/help.py:111
+msgid "Synchronise"
+msgstr "Synchronise"
+
+#: galet/help.py:111
+msgid "The ⟳ button of the dual pane compares both folders and shows a preview before sending only what changed. ⇄ reverses the direction."
+msgstr "The ⟳ button of the dual pane compares both folders and shows a preview before sending only what changed. ⇄ reverses the direction."
+
+#: galet/help.py:113
+msgid "Git and GitHub for beginners"
+msgstr "Git and GitHub for beginners"
+
+#: galet/help.py:114
+msgid "Install"
+msgstr "Install"
+
+#: galet/help.py:114
+msgid "In a terminal (F4): sudo apt install git gh"
+msgstr "In a terminal (F4): sudo apt install git gh"
+
+#: galet/help.py:115
+msgid "Sign in to GitHub"
+msgstr "Sign in to GitHub"
+
+#: galet/help.py:115
+msgid "gh auth login → GitHub.com → HTTPS → “Login with a web browser”: copy the code shown, the browser opens, paste it and accept. Done once."
+msgstr "gh auth login → GitHub.com → HTTPS → “Login with a web browser”: copy the code shown, the browser opens, paste it and accept. Done once."
+
+#: galet/help.py:117
+msgid "Tell Git who you are"
+msgstr "Tell Git who you are"
+
+#: galet/help.py:117
+msgid "git config --global user.name \"Your Name\" then git config --global user.email \"you@example.com\" (once)."
+msgstr "git config --global user.name \"Your Name\" then git config --global user.email \"you@example.com\" (once)."
+
+#: galet/help.py:119
+msgid "A new project"
+msgstr "A new project"
+
+#: galet/help.py:119
+msgid "In the project folder: git init, git add ., git commit -m \"First version\", then gh repo create --source=. --private --push creates it on GitHub."
+msgstr "In the project folder: git init, git add ., git commit -m \"First version\", then gh repo create --source=. --private --push creates it on GitHub."
+
+#: galet/help.py:121
+msgid "A project already on GitHub"
+msgstr "A project already on GitHub"
+
+#: galet/help.py:121
+msgid "gh repo clone your-name/project copies it to your computer."
+msgstr "gh repo clone your-name/project copies it to your computer."
+
+#: galet/help.py:122
+msgid "Every day"
+msgstr "Every day"
+
+#: galet/help.py:122
+msgid "git add . then git commit -m \"What I changed\" then git push. Galet does not need your GitHub account: it reads the project on your computer."
+msgstr "git add . then git commit -m \"What I changed\" then git push. Galet does not need your GitHub account: it reads the project on your computer."
+
+#: galet/help.py:124
+msgid "Deploy with Git"
+msgstr "Deploy with Git"
+
+#: galet/help.py:125
+msgid "1. Push"
+msgstr "1. Push"
+
+#: galet/help.py:125
+msgid "Work as usual, then git add, git commit and git push."
+msgstr "Work as usual, then git add, git commit and git push."
+
+#: galet/help.py:126
+msgid "2. Open the project and the server"
+msgstr "2. Open the project and the server"
+
+#: galet/help.py:126
+msgid "Your Git project on one side of the dual pane (F3), the server folder (e.g. www) on the other."
+msgstr "Your Git project on one side of the dual pane (F3), the server folder (e.g. www) on the other."
+
+#: galet/help.py:128
+msgid "3. Deploy"
+msgstr "3. Deploy"
+
+#: galet/help.py:128
+msgid "A banner shows the commits pushed since the last deployment. “Deploy…” sends only the files those commits changed."
+msgstr "A banner shows the commits pushed since the last deployment. “Deploy…” sends only the files those commits changed."
+
+#: galet/help.py:130
+msgid "What is never sent"
+msgstr "What is never sent"
+
+#: galet/help.py:130
+msgid "Uncommitted changes, commits not pushed yet, and files ignored by Git (.env, node_modules)."
+msgstr "Uncommitted changes, commits not pushed yet, and files ignored by Git (.env, node_modules)."
+
+#: galet/help.py:132
+msgid "Pushed from another computer?"
+msgstr "Pushed from another computer?"
+
+#: galet/help.py:132
+msgid "Run git pull (or git fetch) in the project first."
+msgstr "Run git pull (or git fetch) in the project first."
+
+#: galet/help.py:133
+msgid "The server already has the site?"
+msgstr "The server already has the site?"
+
+#: galet/help.py:133
+msgid "On the first deployment, click “The Server Is Already Up to Date”: nothing is sent, and next time only your new commits are."
+msgstr "On the first deployment, click “The Server Is Already Up to Date”: nothing is sent, and next time only your new commits are."
+
+#: galet/help.py:137
+msgid "Open it"
+msgstr "Open it"
+
+#: galet/help.py:137
+msgid "F4 or Ctrl+² (the key under Esc): a terminal under the files, in the current folder."
+msgstr "F4 or Ctrl+² (the key under Esc): a terminal under the files, in the current folder."
+
+#: galet/help.py:138
+msgid "On a server"
+msgstr "On a server"
+
+#: galet/help.py:138
+msgid "On an SFTP server, it opens an SSH session in the same folder."
+msgstr "On an SFTP server, it opens an SSH session in the same folder."
+
+#: galet/help.py:139
+msgid "Keyboard"
+msgstr "Keyboard"
+
+#: galet/help.py:139
+msgid "While you type in it, Ctrl+C, Ctrl+R, Ctrl+L… go to the terminal. Copy and paste with Ctrl+Shift+C and Ctrl+Shift+V."
+msgstr "While you type in it, Ctrl+C, Ctrl+R, Ctrl+L… go to the terminal. Copy and paste with Ctrl+Shift+C and Ctrl+Shift+V."
+
+#: galet/help.py:141
+msgid "Security and backups"
+msgstr "Security and backups"
+
+#: galet/help.py:142
+msgid "Encrypted server list"
+msgstr "Encrypted server list"
+
+#: galet/help.py:142
+msgid "Your servers are encrypted (AES-256). A master password can lock them like a vault (Settings → Servers → Security)."
+msgstr "Your servers are encrypted (AES-256). A master password can lock them like a vault (Settings → Servers → Security)."
+
+#: galet/help.py:144
+msgid "Backups"
+msgstr "Backups"
+
+#: galet/help.py:144
+msgid "Settings → Advanced → Backup: settings, tags, colours, favourites and servers in one file, encrypted with a password. API keys and passwords are never included."
+msgstr "Settings → Advanced → Backup: settings, tags, colours, favourites and servers in one file, encrypted with a password. API keys and passwords are never included."
+
+#: galet/help.py:150
+msgid "Help"
+msgstr "Help"
+
+#: galet/help.py:152
+msgid "Using Galet Well"
+msgstr "Using Galet Well"
+
+#: galet/help.py:153
+msgid "The essentials, topic by topic. The full guide with pictures is on the website."
+msgstr "The essentials, topic by topic. The full guide with pictures is on the website."
+
+#: galet/help.py:164
+msgid "More Help"
+msgstr "More Help"
+
+#: galet/help.py:166
+msgid "Full guide on the website"
+msgstr "Full guide on the website"
+
+#: galet/help.py:167
+msgid "Report a problem or suggest an idea"
+msgstr "Report a problem or suggest an idea"
+
+#: galet/help.py:168
+msgid "Attach the log file: ~/.cache/galet/galet.log (Flatpak: ~/.var/app/io.github.FloDerail.Galet/cache/galet/galet.log)"
+msgstr "Attach the log file: ~/.cache/galet/galet.log (Flatpak: ~/.var/app/io.github.FloDerail.Galet/cache/galet/galet.log)"
+
+#: galet/help.py:177
+msgid "Keyboard Shortcuts"
+msgstr "Keyboard Shortcuts"
+
+#: galet/help.py:178
+msgid "Ctrl+letter shortcuts are left to the terminal while you type in it."
+msgstr "Ctrl+letter shortcuts are left to the terminal while you type in it."
+
+#: galet/imageeditor.py:153
+msgid "Previous Image (←)"
+msgstr "Previous Image (←)"
+
+#: galet/imageeditor.py:154
+msgid "Next Image (→)"
+msgstr "Next Image (→)"
+
+#: galet/imageeditor.py:164
+msgid "Zoom Out (−)"
+msgstr "Zoom Out (−)"
+
+#: galet/imageeditor.py:167
+msgid "Zoom In (+)"
+msgstr "Zoom In (+)"
+
+#: galet/imageeditor.py:169
+msgid "Fit to Window (0)"
+msgstr "Fit to Window (0)"
+
+#: galet/imageeditor.py:177
+msgid "Full Screen (F11)"
+msgstr "Full Screen (F11)"
+
+#: galet/imageeditor.py:214
+msgid "Crop (C) — drag a rectangle on the image"
+msgstr "Crop (C) — drag a rectangle on the image"
+
+#: galet/imageeditor.py:217
+msgid "Apply the crop selection (double-click)"
+msgstr "Apply the crop selection (double-click)"
+
+#: galet/imageeditor.py:223
+msgid "Rotate Counterclockwise"
+msgstr "Rotate Counterclockwise"
+
+#: galet/imageeditor.py:224
+msgid "Rotate Clockwise"
+msgstr "Rotate Clockwise"
+
+#: galet/imageeditor.py:227
+msgid "Flip Horizontally"
+msgstr "Flip Horizontally"
+
+#: galet/imageeditor.py:228
+msgid "Flip Vertically"
+msgstr "Flip Vertically"
+
+#: galet/imageeditor.py:232
+msgid "Resize…"
+msgstr "Resize…"
+
+#: galet/imageeditor.py:233
+msgid "Resize the image"
+msgstr "Resize the image"
+
+#: galet/imageeditor.py:235
+msgid "Discard All Changes"
+msgstr "Discard All Changes"
+
+#: galet/imageeditor.py:238
+msgid "Save (Ctrl+S) — overwrite the original file"
+msgstr "Save (Ctrl+S) — overwrite the original file"
+
+#: galet/imageeditor.py:240
+msgid "Save a Copy As… (Ctrl+Shift+S)"
+msgstr "Save a Copy As… (Ctrl+Shift+S)"
+
+#: galet/imageeditor.py:312
+msgid "Could not edit this image: {error}"
+msgstr "Could not edit this image: {error}"
+
+#: galet/imageeditor.py:330
+msgid "modified"
+msgstr "modified"
+
+#: galet/imageeditor.py:424
+msgid "Drag a rectangle on the image, then Apply (or double-click)"
+msgstr "Drag a rectangle on the image, then Apply (or double-click)"
+
+#: galet/imageeditor.py:485
+msgid "Crop area too small"
+msgstr "Crop area too small"
+
+#: galet/imageeditor.py:488
+msgid "Cropped to {w} × {h}"
+msgstr "Cropped to {w} × {h}"
+
+#: galet/imageeditor.py:494
+msgid "Resize Image"
+msgstr "Resize Image"
+
+#: galet/imageeditor.py:495
+msgid "New size in pixels. The aspect ratio is kept by default."
+msgstr "New size in pixels. The aspect ratio is kept by default."
+
+#: galet/imageeditor.py:498
+msgid "Width"
+msgstr "Width"
+
+#: galet/imageeditor.py:501
+msgid "Height"
+msgstr "Height"
+
+#: galet/imageeditor.py:502
+msgid "Keep Aspect Ratio"
+msgstr "Keep Aspect Ratio"
+
+#: galet/imageeditor.py:520
+msgid "Resize"
+msgstr "Resize"
+
+#: galet/imageeditor.py:530
+msgid "Resized to {w} × {h}"
+msgstr "Resized to {w} × {h}"
+
+#: galet/imageeditor.py:538
+msgid "Discard Changes?"
+msgstr "Discard Changes?"
+
+#: galet/imageeditor.py:539
+msgid "The image will be reloaded from disk; unsaved edits are lost."
+msgstr "The image will be reloaded from disk; unsaved edits are lost."
+
+#: galet/imageeditor.py:541
+msgid "Discard"
+msgstr "Discard"
+
+#: galet/imageeditor.py:553
+msgid "No changes to save"
+msgstr "No changes to save"
+
+#: galet/imageeditor.py:558
+msgid "Could not save: {error}"
+msgstr "Could not save: {error}"
+
+#: galet/imageeditor.py:562
+msgid "Image saved"
+msgstr "Image saved"
+
+#: galet/imageeditor.py:570
+msgid "Save a Copy As…"
+msgstr "Save a Copy As…"
+
+#: galet/imageeditor.py:574
+msgid "PNG image"
+msgstr "PNG image"
+
+#: galet/imageeditor.py:575
+msgid "JPEG image"
+msgstr "JPEG image"
+
+#: galet/imageeditor.py:576
+msgid "WebP image"
+msgstr "WebP image"
+
+#: galet/imageeditor.py:591
+msgid "Only local files are supported"
+msgstr "Only local files are supported"
+
+#: galet/imageeditor.py:604
+msgid "Saved as {name}"
+msgstr "Saved as {name}"
+
+#: galet/imageeditor.py:617
+msgid "Save Changes?"
+msgstr "Save Changes?"
+
+#: galet/imageeditor.py:618
+msgid "“{name}” has unsaved edits."
+msgstr "“{name}” has unsaved edits."
+
+#: galet/imageeditor.py:620
+msgid "Don't Save"
+msgstr "Don't Save"
+
+#: galet/imageeditor.py:621
+msgid "Save"
+msgstr "Save"
+
+#: galet/imageeditor.py:646
+msgid "This image is not on the local file system"
+msgstr "This image is not on the local file system"
+
+#: galet/info.py:107
+msgid "No Selection"
+msgstr "No Selection"
+
+#: galet/info.py:134
+msgid "Dimensions"
+msgstr "Dimensions"
+
+#: galet/info.py:137
+msgid "Created"
+msgstr "Created"
+
+#: galet/info.py:151
+msgid "Get Info"
+msgstr "Get Info"
+
+#: galet/info.py:162
+msgid "Read and write"
+msgstr "Read and write"
+
+#: galet/info.py:164
+msgid "Read only"
+msgstr "Read only"
+
+#: galet/info.py:166
+msgid "Write only"
+msgstr "Write only"
+
+#: galet/info.py:167
+msgid "No access"
+msgstr "No access"
+
+#: galet/info.py:174
+msgid "{name} Info"
+msgstr "{name} Info"
+
+#: galet/info.py:189
+msgid "General"
+msgstr "General"
+
+#: galet/info.py:190
+msgid "Kind"
+msgstr "Kind"
+
+#: galet/info.py:192
+msgid "Size"
+msgstr "Size"
+
+#: galet/info.py:192
+msgid "Calculating…"
+msgstr "Calculating…"
+
+#: galet/info.py:193
+msgid "{size} ({bytes} bytes)"
+msgstr "{size} ({bytes} bytes)"
+
+#: galet/info.py:196
+msgid "Where"
+msgstr "Where"
+
+#: galet/info.py:204
+msgid "Last opened"
+msgstr "Last opened"
+
+#: galet/info.py:213
+msgid "No tags"
+msgstr "No tags"
+
+#: galet/info.py:217
+msgid "Edit…"
+msgstr "Edit…"
+
+#: galet/info.py:224
+msgid "Comments"
+msgstr "Comments"
+
+#: galet/info.py:225
+msgid "Comment"
+msgstr "Comment"
+
+#: galet/info.py:236
+msgid "Sharing & Permissions"
+msgstr "Sharing & Permissions"
+
+#: galet/info.py:237
+msgid "Owner ({name})"
+msgstr "Owner ({name})"
+
+#: galet/info.py:238
+msgid "Group ({name})"
+msgstr "Group ({name})"
+
+#: galet/info.py:240
+msgid "Everyone"
+msgstr "Everyone"
+
+#: galet/info.py:262
+msgid "{size} for {n} items"
+msgstr "{size} for {n} items"
+
+#: galet/info.py:286
+msgid "Could not save the comment: {error}"
+msgstr "Could not save the comment: {error}"
+
+#: galet/info.py:295
+msgid "Open With"
+msgstr "Open With"
+
+#: galet/info.py:299
+msgid "Application"
+msgstr "Application"
+
+#: galet/info.py:299
+msgid "None"
+msgstr "None"
+
+#: galet/info.py:309
+msgid "Change All…"
+msgstr "Change All…"
+
+#: galet/info.py:315
+msgid "{app} will open all “{kind}” files"
+msgstr "{app} will open all “{kind}” files"
+
+#: galet/model.py:55
+msgid "Computer"
+msgstr "Computer"
+
+#: galet/model.py:94
+msgid "Folder"
+msgstr "Folder"
+
+#: galet/model.py:98
+msgid "Document"
+msgstr "Document"
+
+#: galet/operations.py:80
+msgid "File Operations"
+msgstr "File Operations"
+
+#: galet/pane.py:73
+msgid "Items in the trash"
+msgstr "Items in the trash"
+
+#: galet/pane.py:73
+msgid "Empty Trash…"
+msgstr "Empty Trash…"
+
+#: galet/pane.py:208
+msgid "No Results"
+msgstr "No Results"
+
+#: galet/pane.py:209
+msgid "Galet searches file and folder names (and the text of documents with the Contents option). It cannot see what a photo shows: try another word, a folder name, or remove some filters."
+msgstr "Galet searches file and folder names (and the text of documents with the Contents option). It cannot see what a photo shows: try another word, a folder name, or remove some filters."
+
+#: galet/pane.py:215
+msgid "No Tagged Files"
+msgstr "No Tagged Files"
+
+#: galet/pane.py:217
+msgid "Right-click a file and choose a colour to tag it."
+msgstr "Right-click a file and choose a colour to tag it."
+
+#: galet/pane.py:227
+msgid "Unable to Open This Folder"
+msgstr "Unable to Open This Folder"
+
+#: galet/pane.py:244
+msgid "{size} available"
+msgstr "{size} available"
+
+#: galet/pane.py:439
+msgid "{n} item selected"
+msgstr "{n} item selected"
+
+#: galet/pane.py:439
+msgid "{n} items selected"
+msgstr "{n} items selected"
+
+#: galet/pane.py:494
+msgid "Open in New Tab"
+msgstr "Open in New Tab"
+
+#: galet/pane.py:496
+msgid "Open With…"
+msgstr "Open With…"
+
+#: galet/pane.py:502
+msgid "Copy to the Other Side {arrow}"
+msgstr "Copy to the Other Side {arrow}"
+
+#: galet/pane.py:503
+msgid "Move to the Other Side {arrow}"
+msgstr "Move to the Other Side {arrow}"
+
+#: galet/pane.py:508
+msgid "Put Back"
+msgstr "Put Back"
+
+#: galet/pane.py:509
+msgid "Delete Permanently…"
+msgstr "Delete Permanently…"
+
+#: galet/pane.py:515
+msgid "Edit Image…"
+msgstr "Edit Image…"
+
+#: galet/pane.py:517
+msgid "Rename…"
+msgstr "Rename…"
+
+#: galet/pane.py:522
+msgid "Copy Path"
+msgstr "Copy Path"
+
+#: galet/pane.py:534
+msgid "Quick Actions"
+msgstr "Quick Actions"
+
+#: galet/pane.py:536
+msgid "New Folder With Selection"
+msgstr "New Folder With Selection"
+
+#: galet/pane.py:544
+msgid "Send to Phone"
+msgstr "Send to Phone"
+
+#: galet/pane.py:551
+msgid "Add to Sidebar"
+msgstr "Add to Sidebar"
+
+#: galet/pane.py:555
+msgid "Folder Colour"
+msgstr "Folder Colour"
+
+#: galet/pane.py:561
+msgid "Tags…"
+msgstr "Tags…"
+
+#: galet/pane.py:563
+msgid "Suggest Tags (AI)"
+msgstr "Suggest Tags (AI)"
+
+#: galet/pane.py:565
+msgid "Analyse Photos (AI)"
+msgstr "Analyse Photos (AI)"
+
+#: galet/pane.py:584
+msgid "Synchronise With the Other Side…"
+msgstr "Synchronise With the Other Side…"
+
+#: galet/pane.py:587
+msgid "Deploy the Pushed Commits (Git)…"
+msgstr "Deploy the Pushed Commits (Git)…"
+
+#: galet/pane.py:591
+msgid "Analyse Photos in This Folder (AI)"
+msgstr "Analyse Photos in This Folder (AI)"
+
+#: galet/pane.py:592
+msgid "Open in Terminal"
+msgstr "Open in Terminal"
+
+#: galet/pane.py:593
+msgid "Show Hidden Files"
+msgstr "Show Hidden Files"
+
+#: galet/preferences.py:84
+msgid "Appearance"
+msgstr "Appearance"
+
+#: galet/preferences.py:85
+msgid "Theme"
+msgstr "Theme"
+
+#: galet/preferences.py:86
+msgid "Change the look of Galet: colours, window buttons, font."
+msgstr "Change the look of Galet: colours, window buttons, font."
+
+#: galet/preferences.py:108
+msgid "Style"
+msgstr "Style"
+
+#: galet/preferences.py:111
+msgid "Custom Theme"
+msgstr "Custom Theme"
+
+#: galet/preferences.py:112
+msgid "Accent colour"
+msgstr "Accent colour"
+
+#: galet/preferences.py:120
+msgid "Window buttons position"
+msgstr "Window buttons position"
+
+#: galet/preferences.py:122
+msgid "Window buttons style"
+msgstr "Window buttons style"
+
+#: galet/preferences.py:124
+msgid "Rounded corners"
+msgstr "Rounded corners"
+
+#: galet/preferences.py:133
+msgid "Font"
+msgstr "Font"
+
+#: galet/preferences.py:143
+msgid "Tint the sidebar with the accent colour"
+msgstr "Tint the sidebar with the accent colour"
+
+#: galet/preferences.py:161
+msgid "Windows"
+msgstr "Windows"
+
+#: galet/preferences.py:162
+msgid "New windows show"
+msgstr "New windows show"
+
+#: galet/preferences.py:163
+msgid "Open folders in tabs instead of new windows"
+msgstr "Open folders in tabs instead of new windows"
+
+#: galet/preferences.py:164
+msgid "When another application asks to open a folder"
+msgstr "When another application asks to open a folder"
+
+#: galet/preferences.py:168
+msgid "Search window (Ctrl+F)"
+msgstr "Search window (Ctrl+F)"
+
+#: galet/preferences.py:171
+msgid "Default search mode"
+msgstr "Default search mode"
+
+#: galet/preferences.py:177
+msgid "Default view"
+msgstr "Default view"
+
+#: galet/preferences.py:179
+msgid "Icon size"
+msgstr "Icon size"
+
+#: galet/preferences.py:190
+msgid "Show path and status bar"
+msgstr "Show path and status bar"
+
+#: galet/preferences.py:193
+msgid "Updates"
+msgstr "Updates"
+
+#: galet/preferences.py:194
+msgid "Check for updates at startup"
+msgstr "Check for updates at startup"
+
+#: galet/preferences.py:195
+msgid "Once a day; a notification offers the download when a new version exists."
+msgstr "Once a day; a notification offers the download when a new version exists."
+
+#: galet/preferences.py:202
+msgid "Sidebar"
+msgstr "Sidebar"
+
+#: galet/preferences.py:203
+msgid "Show these items in the sidebar"
+msgstr "Show these items in the sidebar"
+
+#: galet/preferences.py:216
+msgid "Folders"
+msgstr "Folders"
+
+#: galet/preferences.py:218
+msgid "Folder Colours"
+msgstr "Folder Colours"
+
+#: galet/preferences.py:219
+msgid "Right-click a folder → Folder Colour to colour it."
+msgstr "Right-click a folder → Folder Colour to colour it."
+
+#: galet/preferences.py:220
+msgid "Colour folders with their tag colour"
+msgstr "Colour folders with their tag colour"
+
+#: galet/preferences.py:221
+msgid "A folder tagged “Red” shows a red folder icon"
+msgstr "A folder tagged “Red” shows a red folder icon"
+
+#: galet/preferences.py:222
+msgid "Theme icon"
+msgstr "Theme icon"
+
+#: galet/preferences.py:223
+msgid "Default colour of all folders"
+msgstr "Default colour of all folders"
+
+#: galet/preferences.py:233
+msgid "Add a Folder Colour"
+msgstr "Add a Folder Colour"
+
+#: galet/preferences.py:234
+msgid "Name"
+msgstr "Name"
+
+#: galet/preferences.py:263
+msgid "Colours in the Menu"
+msgstr "Colours in the Menu"
+
+#: galet/preferences.py:264
+msgid "Reset"
+msgstr "Reset"
+
+#: galet/preferences.py:274
+msgid "Remove"
+msgstr "Remove"
+
+#: galet/preferences.py:313
+msgid "Your Tags"
+msgstr "Your Tags"
+
+#: galet/preferences.py:314
+msgid "Rename a tag by editing its name. The switch shows it in the sidebar."
+msgstr "Rename a tag by editing its name. The switch shows it in the sidebar."
+
+#: galet/preferences.py:321
+msgid "Tag"
+msgstr "Tag"
+
+#: galet/preferences.py:332
+msgid "Show in sidebar"
+msgstr "Show in sidebar"
+
+#: galet/preferences.py:337
+msgid "Delete Tag…"
+msgstr "Delete Tag…"
+
+#: galet/preferences.py:344
+msgid "This name is already used."
+msgstr "This name is already used."
+
+#: galet/preferences.py:371
+msgid "My Servers"
+msgstr "My Servers"
+
+#: galet/preferences.py:372
+msgid "Shown in the sidebar. Passwords are kept in the GNOME keyring."
+msgstr "Shown in the sidebar. Passwords are kept in the GNOME keyring."
+
+#: galet/preferences.py:373
+msgid "New Server"
+msgstr "New Server"
+
+#: galet/preferences.py:395
+msgid "Not encrypted: the GNOME keyring is not available."
+msgstr "Not encrypted: the GNOME keyring is not available."
+
+#: galet/preferences.py:397
+msgid "Encrypted (AES-256), locked by your master password."
+msgstr "Encrypted (AES-256), locked by your master password."
+
+#: galet/preferences.py:399
+msgid "Encrypted (AES-256) with a key kept in the GNOME keyring."
+msgstr "Encrypted (AES-256) with a key kept in the GNOME keyring."
+
+#: galet/preferences.py:400
+msgid "Security"
+msgstr "Security"
+
+#: galet/preferences.py:401
+msgid "Server List"
+msgstr "Server List"
+
+#: galet/preferences.py:404
+msgid "Master Password"
+msgstr "Master Password"
+
+#: galet/preferences.py:405
+msgid "Lock the server list like a vault: asked once per session."
+msgstr "Lock the server list like a vault: asked once per session."
+
+#: galet/preferences.py:407
+msgid "On"
+msgstr "On"
+
+#: galet/preferences.py:407
+msgid "Off"
+msgstr "Off"
+
+#: galet/preferences.py:413
+msgid "Lock Servers"
+msgstr "Lock Servers"
+
+#: galet/preferences.py:424
+msgid "AI"
+msgstr "AI"
+
+#: galet/preferences.py:427
+msgid "AI (optional)"
+msgstr "AI (optional)"
+
+#: galet/preferences.py:428
+msgid "Search in plain language and get tag suggestions. With Ollama everything stays on your computer; online services receive file names and short document excerpts."
+msgstr "Search in plain language and get tag suggestions. With Ollama everything stays on your computer; online services receive file names and short document excerpts."
+
+#: galet/preferences.py:430
+msgid "Enable AI features"
+msgstr "Enable AI features"
+
+#: galet/preferences.py:432
+msgid "Provider"
+msgstr "Provider"
+
+#: galet/preferences.py:439
+msgid "Analysed photos"
+msgstr "Analysed photos"
+
+#: galet/preferences.py:440
+msgid "{n} photos described by the AI, stored only on this computer"
+msgstr "{n} photos described by the AI, stored only on this computer"
+
+#: galet/preferences.py:442
+msgid "Forget"
+msgstr "Forget"
+
+#: galet/preferences.py:460
+msgid "Send data to {service}?"
+msgstr "Send data to {service}?"
+
+#: galet/preferences.py:461
+msgid "When you use AI features, Galet will send file names and short excerpts of the selected documents to this online service. Nothing is sent until you use an AI feature."
+msgstr "When you use AI features, Galet will send file names and short excerpts of the selected documents to this online service. Nothing is sent until you use an AI feature."
+
+#: galet/preferences.py:464
+msgid "I Agree"
+msgstr "I Agree"
+
+#: galet/preferences.py:496
+msgid "Ollama address"
+msgstr "Ollama address"
+
+#: galet/preferences.py:501
+msgid "Model"
+msgstr "Model"
+
+#: galet/preferences.py:503
+msgid "Refresh the list of models"
+msgstr "Refresh the list of models"
+
+#: galet/preferences.py:508
+msgid "Install Ollama"
+msgstr "Install Ollama"
+
+#: galet/preferences.py:509
+msgid "In a terminal: install Ollama, then download a model."
+msgstr "In a terminal: install Ollama, then download a model."
+
+#: galet/preferences.py:518
+msgid "API key"
+msgstr "API key"
+
+#: galet/preferences.py:527
+msgid "API key saved in the GNOME keyring"
+msgstr "API key saved in the GNOME keyring"
+
+#: galet/preferences.py:534
+msgid "Get a key"
+msgstr "Get a key"
+
+#: galet/preferences.py:537
+msgid "Forget the API key"
+msgstr "Forget the API key"
+
+#: galet/preferences.py:550
+msgid "Requires the “anthropic” Python package"
+msgstr "Requires the “anthropic” Python package"
+
+#: galet/preferences.py:558
+msgid "“{program}” is installed"
+msgstr "“{program}” is installed"
+
+#: galet/preferences.py:559
+msgid "“{program}” is not installed"
+msgstr "“{program}” is not installed"
+
+#: galet/preferences.py:560
+msgid "Uses your existing subscription: no API key needed."
+msgstr "Uses your existing subscription: no API key needed."
+
+#: galet/preferences.py:566
+msgid "Privacy: file names and short excerpts of the documents you select are sent to this service only when you use an AI feature."
+msgstr "Privacy: file names and short excerpts of the documents you select are sent to this service only when you use an AI feature."
+
+#: galet/preferences.py:605
+msgid "Backup"
+msgstr "Backup"
+
+#: galet/preferences.py:606
+msgid "Save your settings, tags, folder colours, favourites and servers in a file, to restore them later or on another computer. API keys and passwords are not included."
+msgstr "Save your settings, tags, folder colours, favourites and servers in a file, to restore them later or on another computer. API keys and passwords are not included."
+
+#: galet/preferences.py:608
+msgid "Tag names and colours"
+msgstr "Tag names and colours"
+
+#: galet/preferences.py:609
+msgid "Tags of your files and folders"
+msgstr "Tags of your files and folders"
+
+#: galet/preferences.py:610
+msgid "Sidebar favourites"
+msgstr "Sidebar favourites"
+
+#: galet/preferences.py:610
+msgid "AI photo descriptions"
+msgstr "AI photo descriptions"
+
+#: galet/preferences.py:611
+msgid "Servers (without their passwords)"
+msgstr "Servers (without their passwords)"
+
+#: galet/preferences.py:612
+msgid "What to include"
+msgstr "What to include"
+
+#: galet/preferences.py:612
+msgid "Everything, by default"
+msgstr "Everything, by default"
+
+#: galet/preferences.py:619
+msgid "Encrypt the backup"
+msgstr "Encrypt the backup"
+
+#: galet/preferences.py:620
+msgid "Protected by a password you choose (AES-256)"
+msgstr "Protected by a password you choose (AES-256)"
+
+#: galet/preferences.py:622
+msgid "Backup file"
+msgstr "Backup file"
+
+#: galet/preferences.py:623
+msgid "Export…"
+msgstr "Export…"
+
+#: galet/preferences.py:625
+msgid "Import…"
+msgstr "Import…"
+
+#: galet/preferences.py:639
+msgid "Backup Password"
+msgstr "Backup Password"
+
+#: galet/preferences.py:641
+msgid "Password"
+msgstr "Password"
+
+#: galet/preferences.py:643
+msgid "Confirm"
+msgstr "Confirm"
+
+#: galet/preferences.py:648
+msgid "Continue"
+msgstr "Continue"
+
+#: galet/preferences.py:680
+msgid "Choose a password (6 characters or more). It will be asked to import the backup; without it, the file cannot be opened."
+msgstr "Choose a password (6 characters or more). It will be asked to import the backup; without it, the file cannot be opened."
+
+#: galet/preferences.py:691
+msgid "Export Galet Backup"
+msgstr "Export Galet Backup"
+
+#: galet/preferences.py:712
+msgid "Could not save the backup: {error}"
+msgstr "Could not save the backup: {error}"
+
+#: galet/preferences.py:714
+msgid "Backup saved: {tags} tags, {files} tagged items, {colors} folder colours"
+msgstr "Backup saved: {tags} tags, {files} tagged items, {colors} folder colours"
+
+#: galet/preferences.py:718
+msgid "Saving the backup…"
+msgstr "Saving the backup…"
+
+#: galet/preferences.py:726
+msgid "Galet backups"
+msgstr "Galet backups"
+
+#: galet/preferences.py:731
+msgid "Import Galet Backup"
+msgstr "Import Galet Backup"
+
+#: galet/preferences.py:746
+msgid "Encrypted Backup"
+msgstr "Encrypted Backup"
+
+#: galet/preferences.py:747
+msgid "Wrong password, try again."
+msgstr "Wrong password, try again."
+
+#: galet/preferences.py:748
+msgid "This backup is encrypted. Type its password."
+msgstr "This backup is encrypted. Type its password."
+
+#: galet/preferences.py:751
+msgid "This file can't be imported: {error}"
+msgstr "This file can't be imported: {error}"
+
+#: galet/preferences.py:757
+msgid "Backup of {date}: {tags} tags, {files} tagged items, {colors} folder colours, {bookmarks} favourites, {photos} photo descriptions, {servers} servers.\n\nTags, colours, favourites and servers are added to yours; settings are replaced."
+msgstr "Backup of {date}: {tags} tags, {files} tagged items, {colors} folder colours, {bookmarks} favourites, {photos} photo descriptions, {servers} servers.\n\nTags, colours, favourites and servers are added to yours; settings are replaced."
+
+#: galet/preferences.py:763
+msgid "Import this backup?"
+msgstr "Import this backup?"
+
+#: galet/preferences.py:765
+msgid "Import"
+msgstr "Import"
+
+#: galet/preferences.py:773
+msgid "Backup imported: {tags} tags, {files} tagged items, {colors} folder colours"
+msgstr "Backup imported: {tags} tags, {files} tagged items, {colors} folder colours"
+
+#: galet/preferences.py:782
+msgid "Advanced"
+msgstr "Advanced"
+
+#: galet/preferences.py:784
+msgid "Show all filename extensions"
+msgstr "Show all filename extensions"
+
+#: galet/preferences.py:786
+msgid "Keep folders on top"
+msgstr "Keep folders on top"
+
+#: galet/preferences.py:787
+msgid "In icon, list and column views"
+msgstr "In icon, list and column views"
+
+#: galet/preferences.py
+msgid "Home"
+msgstr "Home"
+
+#: galet/preferences.py
+msgid "Recent"
+msgstr "Recent"
+
+#: galet/preferences.py
+msgid "Pictures"
+msgstr "Pictures"
+
+#: galet/preferences.py
+msgid "Music"
+msgstr "Music"
+
+#: galet/preferences.py
+msgid "Videos"
+msgstr "Videos"
+
+#: galet/preferences.py
+msgid "Bookmarks"
+msgstr "Bookmarks"
+
+#: galet/preferences.py
+msgid "External Drives"
+msgstr "External Drives"
+
+#: galet/preferences.py
+msgid "Trash"
+msgstr "Trash"
+
+#: galet/preferences.py
+msgid "system"
+msgstr "system"
+
+#: galet/preferences.py
+msgid "Big search bar (Spotlight style)"
+msgstr "Big search bar (Spotlight style)"
+
+#: galet/preferences.py
+msgid "Bar inside the window, with filters"
+msgstr "Bar inside the window, with filters"
+
+#: galet/preferences.py
+msgid "Simple (file and folder names)"
+msgstr "Simple (file and folder names)"
+
+#: galet/preferences.py
+msgid "AI (plain-language sentences)"
+msgstr "AI (plain-language sentences)"
+
+#: galet/preferences.py
+msgid "?"
+msgstr "?"
+
+#: galet/quickactions.py:40
+msgid "Rotate Left"
+msgstr "Rotate Left"
+
+#: galet/quickactions.py:41
+msgid "Rotate Right"
+msgstr "Rotate Right"
+
+#: galet/quickactions.py:42
+msgid "Convert to JPEG"
+msgstr "Convert to JPEG"
+
+#: galet/quickactions.py:43
+msgid "Convert to PNG"
+msgstr "Convert to PNG"
+
+#: galet/quickactions.py:44
+msgid "Reduce Size"
+msgstr "Reduce Size"
+
+#: galet/quickactions.py:45
+msgid "Create PDF"
+msgstr "Create PDF"
+
+#: galet/quickactions.py:47
+msgid "Extract Here"
+msgstr "Extract Here"
+
+#: galet/quickactions.py:49
+msgid "Compress"
+msgstr "Compress"
+
+#: galet/quickactions.py:96
+msgid "{n} file created"
+msgstr "{n} file created"
+
+#: galet/quickactions.py:96
+msgid "{n} files created"
+msgstr "{n} files created"
+
+#: galet/quickactions.py:102
+msgid "Some items could not be processed: {error}"
+msgstr "Some items could not be processed: {error}"
+
+#: galet/quickactions.py:117
+msgid "Rotating Images"
+msgstr "Rotating Images"
+
+#: galet/quickactions.py:139
+msgid "Converting Images"
+msgstr "Converting Images"
+
+#: galet/quickactions.py:140
+msgid "Convert"
+msgstr "Convert"
+
+#: galet/quickactions.py:155
+msgid "{name} (reduced){ext}"
+msgstr "{name} (reduced){ext}"
+
+#: galet/quickactions.py:163
+msgid "Resizing Images"
+msgstr "Resizing Images"
+
+#: galet/quickactions.py:171
+msgid "Images"
+msgstr "Images"
+
+#: galet/quickactions.py:204
+msgid "Creating PDF"
+msgstr "Creating PDF"
+
+#: galet/quickactions.py:226
+msgid "Archive"
+msgstr "Archive"
+
+#: galet/quickactions.py:255
+msgid "Compressing"
+msgstr "Compressing"
+
+#: galet/quickactions.py:279
+msgid "unsupported archive format"
+msgstr "unsupported archive format"
+
+#: galet/quickactions.py:289
+msgid "Extracting"
+msgstr "Extracting"
+
+#: galet/search.py:17
+msgid "Any Kind"
+msgstr "Any Kind"
+
+#: galet/search.py:18
+msgid "PDF"
+msgstr "PDF"
+
+#: galet/search.py:19
+msgid "Archives"
+msgstr "Archives"
+
+#: galet/search.py:19
+msgid "Code"
+msgstr "Code"
+
+#: galet/search.py:20
+msgid "Any Date"
+msgstr "Any Date"
+
+#: galet/search.py:20
+msgid "Today"
+msgstr "Today"
+
+#: galet/search.py:20
+msgid "Previous 7 Days"
+msgstr "Previous 7 Days"
+
+#: galet/search.py:21
+msgid "Previous 30 Days"
+msgstr "Previous 30 Days"
+
+#: galet/search.py:21
+msgid "This Year"
+msgstr "This Year"
+
+#: galet/search.py:159
+msgid "“{text}” in {folder}"
+msgstr "“{text}” in {folder}"
+
+#: galet/search.py:160
+msgid "Search in {folder}"
+msgstr "Search in {folder}"
+
+#: galet/search.py:293
+msgid "Smart Folder"
+msgstr "Smart Folder"
+
+#: galet/servers.py:169
+msgid "Galet server: {name}"
+msgstr "Galet server: {name}"
+
+#: galet/servers.py:313
+msgid "Log in to {server}"
+msgstr "Log in to {server}"
+
+#: galet/servers.py:314
+msgid "Wrong user name or password, try again."
+msgstr "Wrong user name or password, try again."
+
+#: galet/servers.py:315
+msgid "This server asks for a user name and a password."
+msgstr "This server asks for a user name and a password."
+
+#: galet/servers.py:318
+msgid "User Name"
+msgstr "User Name"
+
+#: galet/servers.py:319
+msgid "Domain (optional)"
+msgstr "Domain (optional)"
+
+#: galet/servers.py:324
+msgid "Connect as Guest"
+msgstr "Connect as Guest"
+
+#: galet/servers.py:328
+msgid "Remember Password"
+msgstr "Remember Password"
+
+#: galet/servers.py:328
+msgid "Kept in the GNOME keyring"
+msgstr "Kept in the GNOME keyring"
+
+#: galet/servers.py:381
+msgid "Could not connect to {server}"
+msgstr "Could not connect to {server}"
+
+#: galet/servers.py:382
+msgid "OK"
+msgstr "OK"
+
+#: galet/servers.py:384
+msgid "Edit Server…"
+msgstr "Edit Server…"
+
+#: galet/servers.py:405
+msgid "Connecting to {server}…"
+msgstr "Connecting to {server}…"
+
+#: galet/servers.py:454
+msgid "Could not disconnect: {error}"
+msgstr "Could not disconnect: {error}"
+
+#: galet/servers.py:456
+msgid "“{name}” disconnected"
+msgstr "“{name}” disconnected"
+
+#: galet/servers.py:497
+msgid "Change Master Password"
+msgstr "Change Master Password"
+
+#: galet/servers.py:497
+msgid "Set a Master Password"
+msgstr "Set a Master Password"
+
+#: galet/servers.py:498
+msgid "Your server list is encrypted. With a master password, it stays locked until you type it (once per session). If you forget it, the server list cannot be recovered."
+msgstr "Your server list is encrypted. With a master password, it stays locked until you type it (once per session). If you forget it, the server list cannot be recovered."
+
+#: galet/servers.py:501
+msgid "New Master Password"
+msgstr "New Master Password"
+
+#: galet/servers.py:546
+msgid "Edit Server"
+msgstr "Edit Server"
+
+#: galet/servers.py:553
+msgid "Protocol"
+msgstr "Protocol"
+
+#: galet/servers.py:557
+msgid "Host (name or IP address)"
+msgstr "Host (name or IP address)"
+
+#: galet/servers.py:559
+msgid "Port"
+msgstr "Port"
+
+#: galet/servers.py:560
+msgid "Folder or Share (optional)"
+msgstr "Folder or Share (optional)"
+
+#: galet/servers.py:561
+msgid "Server"
+msgstr "Server"
+
+#: galet/servers.py:571
+msgid "Login"
+msgstr "Login"
+
+#: galet/servers.py:572
+msgid "The password is kept in the GNOME keyring, never in a file. Leave it empty to be asked when connecting. For SFTP, your SSH keys (~/.ssh) are used automatically."
+msgstr "The password is kept in the GNOME keyring, never in a file. Leave it empty to be asked when connecting. For SFTP, your SSH keys (~/.ssh) are used automatically."
+
+#: galet/servers.py:581
+msgid "Delete Server"
+msgstr "Delete Server"
+
+#: galet/servers.py:640
+msgid "Address: {uri}"
+msgstr "Address: {uri}"
+
+#: galet/servers.py:647
+msgid "The password could not be saved in the keyring."
+msgstr "The password could not be saved in the keyring."
+
+#: galet/servers.py:671
+msgid "Quick Connect — address"
+msgstr "Quick Connect — address"
+
+#: galet/servers.py:677
+msgid "Save as a Server…"
+msgstr "Save as a Server…"
+
+#: galet/servers.py:681
+msgid "Examples: {examples}"
+msgstr "Examples: {examples}"
+
+#: galet/servers.py:687
+msgid "Search servers"
+msgstr "Search servers"
+
+#: galet/servers.py:729
+msgid "Save your servers with their login to connect in one click. They also appear in the sidebar."
+msgstr "Save your servers with their login to connect in one click. They also appear in the sidebar."
+
+#: galet/servers.py:741
+msgid "Recent Servers"
+msgstr "Recent Servers"
+
+#: galet/servers.py:760
+msgid "Servers Locked"
+msgstr "Servers Locked"
+
+#: galet/servers.py:761
+msgid "Your server list is encrypted. Type your master password to open it."
+msgstr "Your server list is encrypted. Type your master password to open it."
+
+#: galet/servers.py:763
+msgid "Unlock"
+msgstr "Unlock"
+
+#: galet/servers.py:771
+msgid "Wrong master password."
+msgstr "Wrong master password."
+
+#: galet/servers.py:780
+msgid "Servers Unavailable"
+msgstr "Servers Unavailable"
+
+#: galet/servers.py:781
+msgid "The encrypted server list could not be opened: the GNOME keyring is not available or its key is missing."
+msgstr "The encrypted server list could not be opened: the GNOME keyring is not available or its key is missing."
+
+#: galet/servers.py:796
+msgid "Connected"
+msgstr "Connected"
+
+#: galet/servers.py:800
+msgid "Open SSH Terminal"
+msgstr "Open SSH Terminal"
+
+#: galet/servers.py:804
+msgid "Transfer Files (dual pane)"
+msgstr "Transfer Files (dual pane)"
+
+#: galet/servers.py:812
+msgid "More"
+msgstr "More"
+
+#: galet/servers.py:815
+msgid "Copy Address"
+msgstr "Copy Address"
+
+#: galet/servers.py:853
+msgid "Address copied"
+msgstr "Address copied"
+
+#: galet/servers.py:857
+msgid "{name} (copy)"
+msgstr "{name} (copy)"
+
+#: galet/servers.py:862
+msgid "Delete “{name}”?"
+msgstr "Delete “{name}”?"
+
+#: galet/servers.py:863
+msgid "The server and its saved password are removed. Your files on the server are not touched."
+msgstr "The server and its saved password are removed. Your files on the server are not touched."
+
+#: galet/sidebar.py:83
+msgid "Favorites"
+msgstr "Favorites"
+
+#: galet/sidebar.py:104
+msgid "Locations"
+msgstr "Locations"
+
+#: galet/sidebar.py:143
+msgid "Unlock Servers…"
+msgstr "Unlock Servers…"
+
+#: galet/sidebar.py:151
+msgid "Smart Folders"
+msgstr "Smart Folders"
+
+#: galet/sidebar.py:202
+msgid "Disconnect"
+msgstr "Disconnect"
+
+#: galet/sidebar.py:222
+msgid "Remove from Sidebar"
+msgstr "Remove from Sidebar"
+
+#: galet/sidebar.py:224
+msgid "Remove Smart Folder"
+msgstr "Remove Smart Folder"
+
+#: galet/sidebar.py:231
+msgid "Remove from Favorites"
+msgstr "Remove from Favorites"
+
+#: galet/sidebar.py:275
+msgid "Click to connect"
+msgstr "Click to connect"
+
+#: galet/spotlight.py:44
+msgid "Simple"
+msgstr "Simple"
+
+#: galet/spotlight.py:61
+msgid "Close search"
+msgstr "Close search"
+
+#: galet/spotlight.py:80
+msgid "Show All in Galet"
+msgstr "Show All in Galet"
+
+#: galet/spotlight.py:82
+msgid "Enter: open · Ctrl+Enter: show in folder · Esc: close"
+msgstr "Enter: open · Ctrl+Enter: show in folder · Esc: close"
+
+#: galet/spotlight.py:105
+msgid "Describe what you are looking for, then press Enter"
+msgstr "Describe what you are looking for, then press Enter"
+
+#: galet/spotlight.py:106
+msgid "Example: “beach photos”, “a piece of code that reads JSON”, “my invoices from this month”"
+msgstr "Example: “beach photos”, “a piece of code that reads JSON”, “my invoices from this month”"
+
+#: galet/spotlight.py:109
+msgid "Search files and folders by name"
+msgstr "Search files and folders by name"
+
+#: galet/spotlight.py:148
+msgid "Asking the AI…"
+msgstr "Asking the AI…"
+
+#: galet/spotlight.py:154
+msgid "The AI is not available: {error}"
+msgstr "The AI is not available: {error}"
+
+#: galet/spotlight.py:159
+msgid "“{text}”"
+msgstr "“{text}”"
+
+#: galet/spotlight.py:161
+msgid "inside documents"
+msgstr "inside documents"
+
+#: galet/spotlight.py:162
+msgid "AI understood: {summary}"
+msgstr "AI understood: {summary}"
+
+#: galet/spotlight.py:179
+msgid "Searching…"
+msgstr "Searching…"
+
+#: galet/spotlight.py:221
+msgid "{n} result"
+msgstr "{n} result"
+
+#: galet/spotlight.py:221
+msgid "{n} results"
+msgstr "{n} results"
+
+#: galet/syncdialog.py:15
+msgid "New"
+msgstr "New"
+
+#: galet/syncdialog.py:17
+msgid "To delete"
+msgstr "To delete"
+
+#: galet/syncdialog.py:47
+msgid "Reverse the direction"
+msgstr "Reverse the direction"
+
+#: galet/syncdialog.py:56
+msgid "Ignore .git, node_modules and temporary files"
+msgstr "Ignore .git, node_modules and temporary files"
+
+#: galet/syncdialog.py:58
+msgid "Also delete at the destination what no longer exists at the source"
+msgstr "Also delete at the destination what no longer exists at the source"
+
+#: galet/syncdialog.py:59
+msgid "Off by default. Deleted items go to the trash when possible."
+msgstr "Off by default. Deleted items go to the trash when possible."
+
+#: galet/syncdialog.py:71
+msgid "Select All"
+msgstr "Select All"
+
+#: galet/syncdialog.py:121
+msgid "Comparing the two folders…"
+msgstr "Comparing the two folders…"
+
+#: galet/syncdialog.py:128
+msgid "Comparing… {n} folder compared"
+msgstr "Comparing… {n} folder compared"
+
+#: galet/syncdialog.py:128
+msgid "Comparing… {n} folders compared"
+msgstr "Comparing… {n} folders compared"
+
+#: galet/syncdialog.py:130
+msgid "Both folders are compared each time; on a server, a big site can take a minute."
+msgstr "Both folders are compared each time; on a server, a big site can take a minute."
+
+#: galet/syncdialog.py:146
+msgid "{n} modified file"
+msgstr "{n} modified file"
+
+#: galet/syncdialog.py:146
+msgid "{n} modified files"
+msgstr "{n} modified files"
+
+#: galet/syncdialog.py:147
+msgid "{n} new item"
+msgstr "{n} new item"
+
+#: galet/syncdialog.py:147
+msgid "{n} new items"
+msgstr "{n} new items"
+
+#: galet/syncdialog.py:148
+msgid "{n} item more recent at destination"
+msgstr "{n} item more recent at destination"
+
+#: galet/syncdialog.py:148
+msgid "{n} items more recent at destination"
+msgstr "{n} items more recent at destination"
+
+#: galet/syncdialog.py:151
+msgid "{n} item to delete"
+msgstr "{n} item to delete"
+
+#: galet/syncdialog.py:151
+msgid "{n} items to delete"
+msgstr "{n} items to delete"
+
+#: galet/syncdialog.py:154
+msgid "{n} identical file (skipped)"
+msgstr "{n} identical file (skipped)"
+
+#: galet/syncdialog.py:154
+msgid "{n} identical files (skipped)"
+msgstr "{n} identical files (skipped)"
+
+#: galet/syncdialog.py:157
+msgid "Everything is already up to date."
+msgstr "Everything is already up to date."
+
+#: galet/syncdialog.py:159
+msgid "Some folders could not be read: {error}"
+msgstr "Some folders could not be read: {error}"
+
+#: galet/syncdialog.py:164
+msgid "… and {n} more"
+msgstr "… and {n} more"
+
+#: galet/syncdialog.py:218
+msgid "Select None"
+msgstr "Select None"
+
+#: galet/syncdialog.py:251
+msgid "Some items could not be synchronised: {error}"
+msgstr "Some items could not be synchronised: {error}"
+
+#: galet/syncdialog.py:253
+msgid "Synchronised: {n} item"
+msgstr "Synchronised: {n} item"
+
+#: galet/syncdialog.py:253
+msgid "Synchronised: {n} items"
+msgstr "Synchronised: {n} items"
+
+#: galet/syncdialog.py:256
+msgid "Synchronising to “{name}”"
+msgstr "Synchronising to “{name}”"
+
+#: galet/syncdialog.py:259
+msgid "Delete {n} items at the destination?"
+msgstr "Delete {n} items at the destination?"
+
+#: galet/syncdialog.py:260
+msgid "They no longer exist at the source. They go to the trash when the destination supports it; on most servers they are deleted for good."
+msgstr "They no longer exist at the source. They go to the trash when the destination supports it; on most servers they are deleted for good."
+
+#: galet/syncdialog.py:279
+msgid "Synchronising works between two real folders."
+msgstr "Synchronising works between two real folders."
+
+#: galet/syncdialog.py:283
+msgid "Choose two different folders, not one inside the other."
+msgstr "Choose two different folders, not one inside the other."
+
+#: galet/terminal.py:101
+msgid "Could not start the terminal: {error}"
+msgstr "Could not start the terminal: {error}"
+
+#: galet/terminal.py:146
+msgid "New Terminal"
+msgstr "New Terminal"
+
+#: galet/terminal.py:147
+msgid "Go to the Current Folder"
+msgstr "Go to the Current Folder"
+
+#: galet/terminal.py:148
+msgid "Hide Terminal"
+msgstr "Hide Terminal"
+
+#: galet/terminal.py:156
+msgid "Terminal Unavailable"
+msgstr "Terminal Unavailable"
+
+#: galet/terminal.py:157
+msgid "The built-in terminal needs VTE: install the package gir1.2-vte-3.91 (Ubuntu, Zorin, Debian) or vte4 (Fedora, Arch), or use the Flatpak version of Galet."
+msgstr "The built-in terminal needs VTE: install the package gir1.2-vte-3.91 (Ubuntu, Zorin, Debian) or vte4 (Fedora, Arch), or use the Flatpak version of Galet."
+
+#: galet/terminal.py:161
+msgid "Open the System Terminal"
+msgstr "Open the System Terminal"
+
+#: galet/terminal.py:202
+msgid "Terminal"
+msgstr "Terminal"
+
+#: galet/themes.py:14
+msgid "System"
+msgstr "System"
+
+#: galet/themes.py:41
+msgid "Custom"
+msgstr "Custom"
+
+#: galet/themes.py:45
+msgid "Follow System"
+msgstr "Follow System"
+
+#: galet/themes.py:45
+msgid "Light"
+msgstr "Light"
+
+#: galet/themes.py:45
+msgid "Dark"
+msgstr "Dark"
+
+#: galet/themes.py:46
+msgid "Left"
+msgstr "Left"
+
+#: galet/themes.py:46
+msgid "Right"
+msgstr "Right"
+
+#: galet/themes.py:47
+msgid "Coloured dots (macOS)"
+msgstr "Coloured dots (macOS)"
+
+#: galet/themes.py:48
+msgid "Rectangles (Windows)"
+msgstr "Rectangles (Windows)"
+
+#: galet/views.py:26
+msgid "Today at {time}"
+msgstr "Today at {time}"
+
+#: galet/views.py:28
+msgid "Yesterday at {time}"
+msgstr "Yesterday at {time}"
+
+#: galet/views.py:376
+msgid "Date Modified"
+msgstr "Date Modified"
+
+#: galet/views.py:392
+msgid "Location"
+msgstr "Location"
+
+#: galet/views.py:438
+msgid "Applications"
+msgstr "Applications"
+
+#: galet/views.py:439
+msgid "Other"
+msgstr "Other"
+
+#: galet/views.py:444
+msgid "Unknown"
+msgstr "Unknown"
+
+#: galet/views.py:452
+msgid "Yesterday"
+msgstr "Yesterday"
+
+#: galet/views.py:458
+msgid "Earlier This Year"
+msgstr "Earlier This Year"
+
+#: galet/views.py:465
+msgid "No Tags"
+msgstr "No Tags"
+
+#: galet/widgets.py:173
+msgid "Default Colour"
+msgstr "Default Colour"
+
+#: galet/window.py:56
+msgid "Show Sidebar"
+msgstr "Show Sidebar"
+
+#: galet/window.py:69
+msgid "New Window"
+msgstr "New Window"
+
+#: galet/window.py:70
+msgid "New Tab"
+msgstr "New Tab"
+
+#: galet/window.py:72
+msgid "Merge All Windows"
+msgstr "Merge All Windows"
+
+#: galet/window.py:81
+msgid "Go"
+msgstr "Go"
+
+#: galet/window.py:82
+msgid "Go to Location…"
+msgstr "Go to Location…"
+
+#: galet/window.py:83
+msgid "Connect to Server…"
+msgstr "Connect to Server…"
+
+#: galet/window.py:85
+msgid "Dual Pane"
+msgstr "Dual Pane"
+
+#: galet/window.py:90
+msgid "Check for Updates…"
+msgstr "Check for Updates…"
+
+#: galet/window.py:91
+msgid "Help and Keyboard Shortcuts"
+msgstr "Help and Keyboard Shortcuts"
+
+#: galet/window.py:92
+msgid "About Galet"
+msgstr "About Galet"
+
+#: galet/window.py:95
+msgid "Main Menu"
+msgstr "Main Menu"
+
+#: galet/window.py:97
+msgid "Search (Ctrl+F)"
+msgstr "Search (Ctrl+F)"
+
+#: galet/window.py:108
+msgid "Sort By"
+msgstr "Sort By"
+
+#: galet/window.py:113
+msgid "Group By"
+msgstr "Group By"
+
+#: galet/window.py:115
+msgid "Show Preview"
+msgstr "Show Preview"
+
+#: galet/window.py:119
+msgid "Sort, Group and Display Options"
+msgstr "Sort, Group and Display Options"
+
+#: galet/window.py:140
+msgid "This Folder"
+msgstr "This Folder"
+
+#: galet/window.py:140
+msgid "Filter the current folder"
+msgstr "Filter the current folder"
+
+#: galet/window.py:141
+msgid "Subfolders"
+msgstr "Subfolders"
+
+#: galet/window.py:141
+msgid "Search this folder and all its subfolders"
+msgstr "Search this folder and all its subfolders"
+
+#: galet/window.py:142
+msgid "Everywhere"
+msgstr "Everywhere"
+
+#: galet/window.py:142
+msgid "Search your whole home folder"
+msgstr "Search your whole home folder"
+
+#: galet/window.py:155
+msgid "Also search inside documents (text, PDF, office files)"
+msgstr "Also search inside documents (text, PDF, office files)"
+
+#: galet/window.py:160
+msgid "AI mode: describe what you are looking for, then press Enter"
+msgstr "AI mode: describe what you are looking for, then press Enter"
+
+#: galet/window.py:169
+msgid "Save as Smart Folder"
+msgstr "Save as Smart Folder"
+
+#: galet/window.py:213
+msgid "Deploy…"
+msgstr "Deploy…"
+
+#: galet/window.py:399
+msgid "Sending {n} file to {device}…"
+msgstr "Sending {n} file to {device}…"
+
+#: galet/window.py:399
+msgid "Sending {n} files to {device}…"
+msgstr "Sending {n} files to {device}…"
+
+#: galet/window.py:428
+msgid "Describe what you are looking for, e.g. “PDF invoices from this week”"
+msgstr "Describe what you are looking for, e.g. “PDF invoices from this week”"
+
+#: galet/window.py:518
+msgid "No new photo to analyse here"
+msgstr "No new photo to analyse here"
+
+#: galet/window.py:521
+msgid "{n} photos will be described by {service} so you can find them by what they show."
+msgstr "{n} photos will be described by {service} so you can find them by what they show."
+
+#: galet/window.py:524
+msgid "Reduced copies of the photos (512 pixels) are sent to this online service."
+msgstr "Reduced copies of the photos (512 pixels) are sent to this online service."
+
+#: galet/window.py:553
+msgid "{n} photo analysed"
+msgstr "{n} photo analysed"
+
+#: galet/window.py:553
+msgid "{n} photos analysed"
+msgstr "{n} photos analysed"
+
+#: galet/window.py:555
+msgid "Analysing Photos"
+msgstr "Analysing Photos"
+
+#: galet/window.py:557
+msgid "Analyse photos with the AI?"
+msgstr "Analyse photos with the AI?"
+
+#: galet/window.py:557
+msgid "Analyse"
+msgstr "Analyse"
+
+#: galet/window.py:709
+msgid "Could not change the folder colour: {error}"
+msgstr "Could not change the folder colour: {error}"
+
+#: galet/window.py:824
+msgid "Enclosing Folder"
+msgstr "Enclosing Folder"
+
+#: galet/window.py:830
+msgid "Synchronise the two folders…"
+msgstr "Synchronise the two folders…"
+
+#: galet/window.py:833
+msgid "Deploy the pushed commits (Git)…"
+msgstr "Deploy the pushed commits (Git)…"
+
+#: galet/window.py:837
+msgid "Close Dual Pane"
+msgstr "Close Dual Pane"
+
+#: galet/window.py:897
+msgid "Open your Git project on one side and the server folder on the other."
+msgstr "Open your Git project on one side and the server folder on the other."
+
+#: galet/window.py:927
+msgid "{n} commit pushed since the last deployment to “{server}”"
+msgstr "{n} commit pushed since the last deployment to “{server}”"
+
+#: galet/window.py:927
+msgid "{n} commits pushed since the last deployment to “{server}”"
+msgstr "{n} commits pushed since the last deployment to “{server}”"
+
+#: galet/window.py:990
+msgid "Tag “{tag}” added"
+msgstr "Tag “{tag}” added"
+
+#: galet/window.py:1116
+msgid "Save Smart Folder"
+msgstr "Save Smart Folder"
+
+#: galet/window.py:1118
+msgid "Smart folder “{name}” saved"
+msgstr "Smart folder “{name}” saved"
+
+#: galet/window.py:1162
+msgid "No folder at “{path}”"
+msgstr "No folder at “{path}”"
+
+#: galet/window.py:1164
+msgid "Go to Location"
+msgstr "Go to Location"
