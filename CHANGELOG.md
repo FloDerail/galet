@@ -2,7 +2,7 @@
 
 Galet — logiciel libre et open source de [Florian Dérail](https://florianderail.fr).
 
-## Non publié — Intégration KDE Plasma et modèles de documents
+## 0.15.0 — Intégration KDE Plasma, six nouveaux thèmes et modèles de documents
 
 - 🎨 **Six nouveaux thèmes** : KDE Breeze, Orchis, Catppuccin Mocha, Nord,
   Sweet Ambar Blue et WhiteSur, chacun en clair et sombre, dans Réglages → Apparence.

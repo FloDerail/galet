@@ -59,6 +59,9 @@
     <keyword>explorer</keyword>
   </keywords>
   <releases>
+    <release version="0.15.0" date="2026-12-07">
+      <description><p>KDE Plasma integration (light/dark, accent, icons, Konsole, KDE Connect); six new themes (KDE Breeze, Orchis, Catppuccin Mocha, Nord, Sweet Ambar Blue, WhiteSur); document templates from ~/Templates in the right-click menu; changelog popup when an update is available; richer changelog on the website.</p></description>
+    </release>
     <release version="0.14.0" date="2026-12-07">
       <description><p>English locale (en.po), refreshed logo, responsive layout (info panel hidden on narrow windows, wrapping search bar), backup v2 including mounted drives and recent servers.</p></description>
     </release>
