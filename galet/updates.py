@@ -25,7 +25,7 @@ REPO = "FloDerail/galet"
 API_URL = f"https://api.github.com/repos/{REPO}/releases/latest"
 GITHUB_RELEASES = f"https://github.com/{REPO}/releases"
 FLATHUB_PAGE = "https://flathub.org/apps/io.github.FloDerail.Galet"
-CHECK_INTERVAL = 24 * 3600  # automatic check once a day
+CHECK_INTERVAL = 5 * 60  # automatic check at most every 5 minutes (once per launch in practice)
 
 
 def parse_version(text):
