@@ -69,6 +69,8 @@ class BrowserPane(Gtk.Box):
         self._info_separator = body.get_last_child().get_prev_sibling()
         self.append(body)
         self.connect("status-changed", lambda *_a: self._update_info_panel())
+        # Responsive : masque le panneau latéral quand la fenêtre est étroite.
+        self.connect("notify::allocation", lambda *_a: self._update_info_panel())
 
         self.trash_banner = Adw.Banner(title=_("Items in the trash"), button_label=_("Empty Trash…"),
                                        action_name="win.empty-trash")
@@ -374,7 +376,12 @@ class BrowserPane(Gtk.Box):
                 and self.location.gfile.get_uri_scheme() == "trash")
 
     def _update_info_panel(self):
-        visible = bool(self.settings.get("show_preview")) and self.effective_mode in ("grid", "list")
+        # En fenêtre étroite, le panneau d'info latéral (290 px) écraserait la
+        # liste des fichiers : on le masque sous 640 px de largeur allouée.
+        narrow = self.get_width() > 0 and self.get_width() < 640
+        visible = (bool(self.settings.get("show_preview"))
+                   and self.effective_mode in ("grid", "list")
+                   and not narrow)
         self.info_panel.set_visible(visible)
         self._info_separator.set_visible(visible)
         if visible:
