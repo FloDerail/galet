@@ -19,8 +19,8 @@ from gi.repository import Gio, GLib
 from . import __version__
 
 FORMAT = "galet-backup"
-FORMAT_VERSION = 1
-SECTIONS = ("settings", "tags", "file_tags", "folder_colors", "bookmarks", "photo_descriptions", "servers")
+FORMAT_VERSION = 2
+SECTIONS = ("settings", "tags", "file_tags", "folder_colors", "bookmarks", "photo_descriptions", "servers", "mounts")
 SKIPPED_SETTINGS = ("window_size",)
 BOOKMARKS = Path(GLib.get_user_config_dir()) / "gtk-3.0" / "bookmarks"
 
@@ -76,8 +76,57 @@ def collect(app, sections=SECTIONS):
             data["photo_descriptions"] = dict(PHOTO_INDEX._entries or {})
     if "servers" in sections:
         from . import vault
-        data["servers"] = vault.get(app.settings).export()["servers"]
+        exported = vault.get(app.settings).export()
+        data["servers"] = exported["servers"]
+        data["recent_servers"] = exported.get("recent", [])
+    if "mounts" in sections:
+        data["mounts"] = _collect_mounts()
     return data
+
+
+def _collect_mounts():
+    """Liste des volumes et montures actuels (disques externes, clés USB, lecteurs réseau).
+
+    On sauvegarde le nom, l'URI de la racine et le type (réseau vs local) pour pouvoir
+    les ré-afficher dans la barre latérale après une restauration sur une autre machine.
+    """
+    mounts = []
+    try:
+        monitor = Gio.VolumeMonitor.get()
+        for mount in monitor.get_mounts():
+            if mount.is_shadowed():
+                continue
+            root = mount.get_root()
+            if root is None:
+                continue
+            uri = root.get_uri()
+            scheme = root.get_uri_scheme()
+            mounts.append({
+                "name": mount.get_name(),
+                "uri": uri,
+                "scheme": scheme,
+                "network": scheme not in ("file", "trash", "recent"),
+                "can_unmount": mount.can_unmount(),
+            })
+        # Volumes non encore montés (clés USB insérées mais pas ouvertes)
+        for volume in monitor.get_volumes():
+            if volume.get_mount() is not None or not volume.can_mount():
+                continue
+            root = volume.get_activation_root()
+            drive = volume.get_drive()
+            if root is None and not (drive is not None and drive.is_removable()):
+                continue
+            mounts.append({
+                "name": volume.get_name(),
+                "uri": root.get_uri() if root else "",
+                "scheme": root.get_uri_scheme() if root else "",
+                "network": False,
+                "can_unmount": False,
+                "volume_only": True,
+            })
+    except Exception:
+        pass
+    return mounts
 
 
 def summary(data):
@@ -89,7 +138,8 @@ def summary(data):
         "folder_colors": len(data.get("folder_colors", {})),
         "bookmarks": len(data.get("bookmarks", [])),
         "photo_descriptions": len(data.get("photo_descriptions", {})),
-        "servers": len(data.get("servers", [])),
+        "servers": len(data.get("servers", [])) + len(data.get("recent_servers", [])),
+        "mounts": len(data.get("mounts", [])),
     }
 
 
@@ -234,5 +284,32 @@ def restore(app, data, sections=SECTIONS):
     if "servers" in sections and data.get("servers"):
         from . import vault
         report["servers"] = vault.get(app.settings).merge(data["servers"])
+    if "servers" in sections and data.get("recent_servers"):
+        from . import vault, servers
+        recent = [u for u in data["recent_servers"] if isinstance(u, str)]
+        for uri in recent:
+            servers.remember_recent(app.settings, uri)
+        report["servers"] += len(recent)
+    if "mounts" in sections:
+        # Les montures sont recréées sous forme de favoris GTK (bookmarks) pour les
+        # montures réseau, et simplement notées pour les volumes physiques.
+        remap_mount, _ = _remapper(data)
+        lines = _read_bookmarks()
+        existing = {line.split(" ", 1)[0] for line in lines}
+        count = 0
+        for mount in data.get("mounts", []):
+            uri = mount.get("uri", "")
+            if not uri or mount.get("volume_only"):
+                continue
+            name = mount.get("name", "")
+            line = uri + (" " + name if name else "")
+            if uri not in existing:
+                lines.append(line)
+                existing.add(uri)
+                count += 1
+        if count:
+            BOOKMARKS.parent.mkdir(parents=True, exist_ok=True)
+            BOOKMARKS.write_text("".join(l + "\n" for l in lines), encoding="utf-8")
+        report["mounts"] = count
     tagstore.flush()
     return report

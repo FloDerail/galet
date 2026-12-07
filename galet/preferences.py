@@ -605,10 +605,12 @@ class PreferencesDialog(Adw.PreferencesDialog):
             title=_("Backup"),
             description=_("Save your settings, tags, folder colours, favourites and servers in a file, to "
                           "restore them later or on another computer. API keys and passwords are not included."))
-        labels = {"settings": _("Settings"), "tags": _("Tag names and colours"),
+        labels = {"settings": _("Settings (theme, sidebar, view modes…)"),
+                  "tags": _("Tag names and colours"),
                   "file_tags": _("Tags of your files and folders"), "folder_colors": _("Folder colours"),
                   "bookmarks": _("Sidebar favourites"), "photo_descriptions": _("AI photo descriptions"),
-                  "servers": _("Servers (without their passwords)")}
+                  "servers": _("Servers and recent addresses (without passwords)"),
+                  "mounts": _("Mounted drives and external volumes")}
         expander = Adw.ExpanderRow(title=_("What to include"), subtitle=_("Everything, by default"))
         self.backup_rows = {}
         for key in backup.SECTIONS:
