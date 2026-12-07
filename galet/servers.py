@@ -4,7 +4,7 @@ Everything goes through GVfs, so Galet supports whatever GNOME supports:
 SMB/Windows shares, SFTP/SSH, FTP, WebDAV (Nextcloud, kDrive...), AFP, NFS.
 
 A saved server is a small card (protocol, host, port, user name, folder). Its
-password, when the user chooses to keep it, lives in the GNOME keyring — never in
+password, when the user chooses to keep it, lives in the system keyring (GNOME Keyring / KWallet) — never in
 the settings file or in backups. When a server asks for a login, Galet shows its
 own login window, pre-filled with what it knows.
 """
@@ -478,10 +478,11 @@ def open_ssh(window, server):
     if port and port != 22:
         args += ["-p", str(port)]
     args.append((f"{server['user']}@" if server.get("user") else "") + server["host"])
-    for program in ("ptyxis", "gnome-terminal", "kgx", "xdg-terminal-exec"):
+    from .fileops import terminal_programs
+    for program in terminal_programs():
         command = find_program(program)
         if command:
-            extra = args if program == "xdg-terminal-exec" else ["--", *args]
+            extra = args if program in ("xdg-terminal-exec", "x-terminal-emulator") else ["--", *args]
             subprocess.Popen([*command, *extra], start_new_session=True)
             return
     window.toast(_("No terminal application found."))
@@ -569,7 +570,7 @@ class ServerEditor(Adw.Dialog):
             self.password_row.set_text(get_password(self.server.get("id")))
         login = Adw.PreferencesGroup(
             title=_("Login"),
-            description=_("The password is kept in the GNOME keyring, never in a file. Leave it empty to be "
+            description=_("The password is kept in the system keyring (GNOME Keyring / KWallet), never in a file. Leave it empty to be "
                           "asked when connecting. For SFTP, your SSH keys (~/.ssh) are used automatically."))
         for row in (self.user_row, self.domain_row, self.password_row):
             login.add(row)
@@ -778,8 +779,8 @@ class ConnectDialog(Adw.Dialog):
         else:
             group = Adw.PreferencesGroup(
                 title=_("Servers Unavailable"),
-                description=_("The encrypted server list could not be opened: the GNOME keyring is not "
-                              "available or its key is missing."))
+                description=_("The encrypted server list could not be opened: the system keyring (GNOME Keyring / KWallet) is "
+                              "not available or its key is missing."))
         return group
 
     def _filter(self):

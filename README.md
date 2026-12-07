@@ -4,9 +4,9 @@
 
 # Galet
 
-**A Finder-inspired file manager for GNOME**
+**A Finder-inspired file manager for GNOME and KDE Plasma**
 Free and open source software by **[Florian Dérail](https://florianderail.fr)**.
-*Un gestionnaire de fichiers inspiré du Finder d'Apple, pour GNOME.*
+*Un gestionnaire de fichiers inspiré du Finder d'Apple, pour GNOME et KDE Plasma.*
 
 ![Galet: icon view with colour tags](docs/screenshots/icones-tags.png)
 
@@ -20,7 +20,9 @@ Free and open source software by **[Florian Dérail](https://florianderail.fr)**
 > *"I never found a file manager that really suited me, so I built my own, exactly the way I wanted it."*
 
 Galet brings the parts of macOS Finder people miss most on Linux, while
-staying a native GTK4 / libadwaita application that blends in with GNOME and Zorin OS.
+staying a native GTK4 / libadwaita application that blends in with GNOME, Zorin OS and
+KDE Plasma — it follows the system light/dark scheme, accent colour, icon theme and
+file dialogs through the desktop portals, and uses Konsole and KDE Connect on Plasma.
 
 ## Features
 

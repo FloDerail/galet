@@ -582,6 +582,14 @@ class BrowserPane(Gtk.Box):
         else:
             section = Gio.Menu()
             section.append(_("New Folder"), "win.new-folder")
+            templates = fileops.list_templates()
+            if templates:
+                submenu = Gio.Menu()
+                for name in templates:
+                    item = Gio.MenuItem.new(name, None)
+                    item.set_action_and_target_value("win.new-from-template", GLib.Variant("s", name))
+                    submenu.append_item(item)
+                section.append_submenu(_("New from Template"), submenu)
             section.append(_("Paste"), "win.paste")
             section.append(_("Undo"), "win.undo")
             menu.append_section(None, section)

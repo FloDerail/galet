@@ -3,7 +3,7 @@
 Providers:
 - **Ollama** (default): runs on the user's computer, nothing leaves it.
 - **Claude** (Anthropic API, official ``anthropic`` Python SDK), **Mistral**, **Gemini**,
-  **ChatGPT** (OpenAI): online services with an API key stored in the GNOME keyring.
+  **ChatGPT** (OpenAI): online services with an API key stored in the system keyring (GNOME Keyring / KWallet).
 - **Claude Code CLI** (``claude -p``) and **Gemini CLI** (``gemini -p``): reuse the
   user's existing subscription, no API key.
 

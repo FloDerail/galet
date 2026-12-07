@@ -99,7 +99,7 @@ GUIDE = (
         (_("Smart folders"), _("Save a search to find it again in the sidebar.")))),
     (_("Servers"), "network-server-symbolic", (
         (_("Add a server"), _("Ctrl+K → New Server: protocol (SFTP, SMB, WebDAV, FTP…), host, port, folder and "
-                              "user name. The password goes to the GNOME keyring.")),
+                              "user name. The password goes to the system keyring (GNOME Keyring / KWallet).")),
         (_("Connect"), _("Click the server in the sidebar. If a password is needed, Galet asks for it; if the "
                          "connection fails, a message explains why.")),
         (_("SSH keys"), _("For SFTP, your keys in ~/.ssh are used automatically: no password needed.")))),

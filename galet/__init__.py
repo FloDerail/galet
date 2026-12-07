@@ -1,4 +1,4 @@
-"""Galet — a Finder-inspired file manager for GNOME."""
+"""Galet — a Finder-inspired file manager for GNOME and KDE Plasma."""
 
 __version__ = "0.14.0"
 

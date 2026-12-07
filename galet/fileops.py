@@ -76,14 +76,32 @@ def quicklook(window, item):
 
 
 def _default_terminal_program():
-    """The terminal configured as the system default (GNOME: “Default applications”),
-    e.g. 'x-terminal-emulator' or 'gnome-terminal'."""
+    """The terminal configured as the system default, e.g. 'x-terminal-emulator',
+    'gnome-terminal' (GNOME: “Default applications” GSettings) or 'konsole'
+    (KDE Plasma: kdeglobals)."""
+    from . import desktop
+    if desktop.is_kde():
+        program = desktop.kde_default_terminal()
+        if program:
+            return program
     try:
         settings = Gio.Settings.new("org.gnome.desktop.default-applications.terminal")
         program = settings.get_string("exec")
     except GLib.Error:
         return None
     return shlex.split(program)[0] if program else None
+
+
+def terminal_programs():
+    """Terminal executables to try, most specific first: the desktop's configured
+    default (GNOME GSettings / Plasma kdeglobals), then the usual suspects."""
+    programs = []
+    default = _default_terminal_program()
+    if default and default not in programs:
+        programs.append(default)
+    programs += ["x-terminal-emulator", "ptyxis", "kgx", "gnome-terminal", "konsole",
+                 "xfce4-terminal", "xdg-terminal-exec"]
+    return programs
 
 
 def open_terminal(window, gfile):
@@ -94,12 +112,7 @@ def open_terminal(window, gfile):
         return
     from .sandbox import find_program
 
-    programs = []
-    default = _default_terminal_program()
-    if default and default not in programs:
-        programs.append(default)
-    programs += ["x-terminal-emulator", "ptyxis", "kgx", "gnome-terminal", "xdg-terminal-exec"]
-    for program in programs:
+    for program in terminal_programs():
         command = find_program(program)
         if command:
             # xdg-terminal-exec and the generic x-terminal-emulator link take no
@@ -219,6 +232,58 @@ def duplicate(window, items):
             by_parent.setdefault(parent.get_uri(), (parent, []))[1].append(item.gfile.get_uri())
     for parent, uris in by_parent.values():
         transfer(window, uris, parent, move=False)
+
+
+# ------------------------------------------------------------------ templates
+
+def templates_dir():
+    """The XDG Templates folder (~/Templates, ~/Modèles…): files dropped there are
+    offered as models in the right-click menu, like Finder and GNOME Files do."""
+    path = GLib.get_user_special_dir(GLib.UserDirectory.DIRECTORY_TEMPLATES)
+    if not path:  # no xdg-user-dirs configuration: fall back to ~/Templates
+        path = GLib.build_filenamev([GLib.get_home_dir(), "Templates"])
+    return Gio.File.new_for_path(path)
+
+
+def list_templates():
+    """Names of the regular, non-hidden files in the Templates folder, sorted.
+    Empty when the folder does not exist (most systems have none)."""
+    try:
+        children = templates_dir().enumerate_children("standard::name,standard::type,standard::is-hidden",
+                                                       Gio.FileQueryInfoFlags.NONE, None)
+    except GLib.Error:
+        return []
+    names = []
+    try:
+        for info in children:
+            if not info.get_is_hidden() and info.get_file_type() == Gio.FileType.REGULAR:
+                names.append(info.get_name())
+    except GLib.Error:
+        pass
+    finally:
+        children.close(None)
+    return sorted(names, key=str.lower)
+
+
+def new_from_template(window, directory, template_name, on_created=None):
+    """Copy a file from the Templates folder into ``directory`` (Finder-style
+    “New from Template”), with a unique name, and report it for undo."""
+    source = templates_dir().get_child(template_name)
+    target = unique_child(directory, template_name)
+
+    def work():
+        try:
+            source.copy(target, Gio.FileCopyFlags.NONE, None)
+        except GLib.Error as err:
+            GLib.idle_add(window.toast,
+                          _("Could not create the file: {error}").format(error=err.message))
+            return
+        GLib.idle_add(push_undo, window, _("New from Template"),
+                      lambda w: trash_files(w, [target], record=False))
+        if on_created is not None:
+            GLib.idle_add(on_created, target)
+
+    threading.Thread(target=work, daemon=True).start()
 
 
 # ---------------------------------------------------------------------- trash

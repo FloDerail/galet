@@ -20,10 +20,11 @@ finish-args:
   - --talk-name=org.gtk.vfs.*
   # Servers (SMB, SFTP, WebDAV…) and the optional local AI (Ollama on localhost)
   - --share=network
-  # Quick Look (GNOME Sushi) and Send to Phone (Zorin Connect / GSConnect)
+  # Quick Look (GNOME Sushi) and Send to Phone (Zorin Connect / GSConnect / KDE Connect)
   - --talk-name=org.gnome.NautilusPreviewer
   - --talk-name=org.gnome.Shell.Extensions.ZorinConnect
   - --talk-name=org.gnome.Shell.Extensions.GSConnect
+  - --talk-name=org.kde.kdeconnect
   # Answer "Show in folder" from other apps (VS Code, browsers…)
   - --own-name=org.freedesktop.FileManager1
   # Open a terminal, run thumbnailers, pdftotext and 7z from the host system

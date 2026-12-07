@@ -4,7 +4,7 @@ import os
 
 from gi.repository import Adw, Gdk, Gio, GLib, GObject, Gtk, Pango
 
-from . import dialogs, dnd, fileops, imageeditor, quickactions, search, servers
+from . import desktop, dialogs, dnd, fileops, imageeditor, quickactions, search, servers
 from .i18n import _, ngettext
 from .model import ATTRIBUTES, Location, start_location
 from .operations import OperationsButton
@@ -20,6 +20,8 @@ class GaletWindow(Adw.ApplicationWindow):
     def __init__(self, app, location=None, empty=False):
         super().__init__(application=app, title="Galet", width_request=360, height_request=320)
         self.add_css_class("galet-window")  # add, don't replace: the window keeps its "background" class
+        if desktop.is_kde():
+            self.add_css_class("plasma")  # Breeze-style tweaks in style.css
         self.app = app
         self._resetting_search = False
         self.tagstore = app.tagstore
@@ -320,6 +322,7 @@ class GaletWindow(Adw.ApplicationWindow):
                                ("quick-action", lambda name: quickactions.run(self, name, self.selection)),
                                ("remove-smart-folder", lambda name: search.remove_smart_folder(self.settings, name)),
                                ("send-to-device", self._send_to_device),
+                               ("new-from-template", self._new_from_template),
                                ("remove-bookmark", lambda uri: self.sidebar.remove_bookmark(uri))):
             action = Gio.SimpleAction.new(name, GLib.VariantType.new("s"))
             action.connect("activate", lambda _a, param, cb=callback: cb(param.get_string()))
@@ -376,6 +379,7 @@ class GaletWindow(Adw.ApplicationWindow):
         self._enable("up", pane.parent_dir() is not None)
         directory = pane.current_dir()
         self._enable("new-folder", directory is not None)
+        self._enable("new-from-template", directory is not None)
         self._enable("paste", directory is not None)
         self._enable("open-terminal", directory is not None and directory.get_path())
         self._enable("new-folder-with-selection", directory is not None and selection)
@@ -399,6 +403,13 @@ class GaletWindow(Adw.ApplicationWindow):
             name = phone.phones().devices[path]["name"]
             self.toast(ngettext("Sending {n} file to {device}…", "Sending {n} files to {device}…",
                                 len(files)).format(n=len(files), device=name))
+
+    def _new_from_template(self, template_name):
+        pane = self.current_pane
+        if pane is None or pane.current_dir() is None:
+            return
+        fileops.new_from_template(self, pane.current_dir(), template_name,
+                                  lambda f: pane.reveal(f, rename=True))
 
     def _on_ai_mode(self, button):
         if self._resetting_search:

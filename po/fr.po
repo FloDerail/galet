@@ -80,6 +80,10 @@ msgstr "Impossible de créer le dossier : {error}"
 msgid "New Folder"
 msgstr "Nouveau dossier"
 
+#: galet/pane.py
+msgid "New from Template"
+msgstr "Nouveau à partir d’un modèle"
+
 #: galet/fileops.py:127
 msgid "untitled folder"
 msgstr "dossier sans titre"

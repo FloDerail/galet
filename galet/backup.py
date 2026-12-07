@@ -2,7 +2,7 @@
 
 Contents: settings, tag definitions, tags of files and folders, folder colours,
 sidebar favourites, AI photo descriptions and server cards. API keys and server
-passwords are never included (they stay in the GNOME keyring). Paths are adapted
+passwords are never included (they stay in the system keyring). Paths are adapted
 when the home folder differs (another computer or user name).
 
 A backup can be encrypted with a password (GnuPG, AES-256): the file is then an

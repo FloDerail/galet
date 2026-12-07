@@ -288,6 +288,10 @@ msgstr "Could not create the folder: {error}"
 msgid "New Folder"
 msgstr "New Folder"
 
+#: galet/pane.py
+msgid "New from Template"
+msgstr "New from Template"
+
 #: galet/fileops.py:211
 msgid "New Folder With Items"
 msgstr "New Folder With Items"

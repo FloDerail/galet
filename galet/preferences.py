@@ -369,7 +369,7 @@ class PreferencesDialog(Adw.PreferencesDialog):
             self.servers_page.remove(self.servers_group)
         group = Adw.PreferencesGroup(
             title=_("My Servers"),
-            description=_("Shown in the sidebar. Passwords are kept in the GNOME keyring."))
+            description=_("Shown in the sidebar. Passwords are kept in the system keyring (GNOME Keyring / KWallet)."))
         add = Gtk.Button(icon_name="list-add-symbolic", css_classes=["flat"], tooltip_text=_("New Server"))
         add.connect("clicked", lambda *_a: servers.ServerEditor(self.app.get_active_window()).present(self))
         group.set_header_suffix(add)
@@ -392,11 +392,11 @@ class PreferencesDialog(Adw.PreferencesDialog):
             self.servers_page.remove(self.security_group)
         vault = vault_module.get(self.settings)
         if vault.plain:
-            status = _("Not encrypted: the GNOME keyring is not available.")
+            status = _("Not encrypted: the system keyring (GNOME Keyring / KWallet) is not available.")
         elif vault.uses_master:
             status = _("Encrypted (AES-256), locked by your master password.")
         else:
-            status = _("Encrypted (AES-256) with a key kept in the GNOME keyring.")
+            status = _("Encrypted (AES-256) with a key kept in the system keyring (GNOME Keyring / KWallet).")
         group = Adw.PreferencesGroup(title=_("Security"))
         row = Adw.ActionRow(title=_("Server List"), subtitle=status)
         row.add_prefix(Gtk.Image(icon_name="security-high-symbolic"))

@@ -37,7 +37,9 @@ if [ "$1" = "--default" ]; then
     # service instead of the default application: let Galet answer it too.
     mkdir -p "$(dirname "$DBUS_SERVICE")"
     printf '[D-BUS Service]\nName=org.freedesktop.FileManager1\nExec=%s --gapplication-service\n' "$BIN" > "$DBUS_SERVICE"
-    # GNOME Files may be running in the background and still own the service.
+    # The desktop's file manager may be running in the background and still own the
+    # service (GNOME Files / Nautilus, or Dolphin on KDE Plasma, which Galet replaces
+    # on the bus thanks to ALLOW_REPLACEMENT).
     if command -v nautilus >/dev/null 2>&1; then nautilus -q 2>/dev/null || true; fi
     echo "Galet is now the default file manager (also for “Show in folder” in other apps)."
 fi

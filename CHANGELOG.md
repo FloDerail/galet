@@ -2,6 +2,35 @@
 
 Galet — logiciel libre et open source de [Florian Dérail](https://florianderail.fr).
 
+## Non publié — Intégration KDE Plasma et modèles de documents
+
+- 📄 **Modèles de documents** : les fichiers déposés dans le dossier XDG Templates
+  (`~/Templates`, `~/Modèles`…) apparaissent dans le menu contextuel d'un dossier :
+  « Nouveau à partir d'un modèle » copie le modèle dans le dossier courant avec un
+  nom unique, annulable (Ctrl+Z), comme dans le Finder.
+- 🐧 **KDE Plasma** : Galet s'intègre maintenant à Plasma en plus de GNOME — schéma
+  clair/sombre, couleur d'accent, thème d'icônes et dialogues de fichiers natifs via
+  les portails du bureau, coins ajustés au style Breeze.
+- 🖥️ **Terminal par défaut** : sous Plasma, le terminal lu dans `kdeglobals` (Konsole…)
+  est utilisé pour « Ouvrir un terminal ici » ; `konsole` ajouté aux terminaux de repli.
+- 📱 **KDE Connect** : « Envoyer au téléphone » fonctionne aussi via `kdeconnect-cli`.
+- 🗂️ **Fichier .desktop** : catégorie `KDE` ajoutée ; manifeste Flatpak : accès D-Bus à
+  `org.kde.kdeconnect`.
+
+- 📄 **Document templates**: files dropped in the XDG Templates folder (`~/Templates`…)
+  appear in a folder's context menu: “New from Template” copies the model into the
+  current folder with a unique name, undoable (Ctrl+Z), like in Finder.
+- 🐧 **KDE Plasma**: Galet now integrates with Plasma as well as GNOME — light/dark
+  scheme, accent colour, icon theme and native file dialogs through the desktop
+  portals, corners tuned to the Breeze style. Passwords and API keys keep using the
+  freedesktop Secret Service, provided by KWallet on Plasma (texts updated).
+- 🖥️ **Default terminal**: on Plasma, the terminal from `kdeglobals` (Konsole…) is
+  used for "Open Terminal Here" and SSH sessions; `konsole` added to the fallback
+  terminals shared by both code paths.
+- 📱 **KDE Connect**: "Send to phone" now also works through `kdeconnect-cli`.
+- 🗂️ **.desktop file**: `KDE` category added; Flatpak manifest: D-Bus access to
+  `org.kde.kdeconnect`.
+
 ## 0.14.0 — International, responsive et sauvegarde complète
 
 - 🌍 **Traduction anglaise** : `po/en.po` (722 chaînes) pour ouvrir Galet au public international.

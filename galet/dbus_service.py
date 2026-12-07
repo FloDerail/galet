@@ -48,7 +48,7 @@ class FileManagerService:
         except GLib.Error as err:
             log.warning("FileManager1: cannot register object: %s", err.message)
             return
-        # Take the name over from GNOME Files when possible, and let it back if Galet quits.
+        # Take the name over from the desktop's file manager (GNOME Files, Dolphin…) when possible.
         flags = Gio.BusNameOwnerFlags.REPLACE | Gio.BusNameOwnerFlags.ALLOW_REPLACEMENT
         self._owner = Gio.bus_own_name_on_connection(connection, BUS_NAME, flags,
                                                      lambda *_a: log.info("FileManager1 name acquired"),

@@ -200,6 +200,12 @@ sudo apt install git python3-gi python3-gi-cairo gir1.2-gtk-4.0 gir1.2-adw-1 gno
 
 > Sur Zorin OS et Ubuntu récents, la plupart sont déjà installées : la commande ne fera que
 > vérifier. `gnome-sushi` sert au Coup d'œil (touche `Espace`).
+>
+> **KDE Plasma** : Galet fonctionne aussi sous Plasma — il suit automatiquement le thème
+> clair/sombre, la couleur d'accent et les icônes du système. Le Coup d'œil (`Espace`)
+> fonctionne avec `sushi` ; « Envoyer au téléphone » utilise KDE Connect (`kdeconnect-cli`) ;
+> le terminal par défaut est lu dans `kdeglobals` (Konsole…). Les mots de passe restent
+> dans KWallet.
 
 <details>
 <summary>Fedora, Arch, openSUSE…</summary>
