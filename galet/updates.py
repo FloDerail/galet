@@ -87,6 +87,45 @@ def open_download_page(parent):
     Gtk.UriLauncher(uri=download_url()).launch(parent, None, lambda *_a: None)
 
 
+def changelog_markup(body):
+    """Render a GitHub release body (markdown) as simple Pango markup:
+    '## x' headings become bold, '- x' list items become bullets."""
+    out = []
+    for line in (body or "").splitlines():
+        esc = GLib.markup_escape_text(line).strip()
+        if not esc:
+            continue
+        if esc.startswith("## "):
+            out.append(f"<b><big>{esc[3:].strip()}</big></b>")
+        elif esc.startswith("- "):
+            out.append(f"• {esc[2:].strip()}")
+        else:
+            out.append(esc)
+    return "\n".join(out) or GLib.markup_escape_text(_("A new version of Galet is ready."))
+
+
+def present_release(parent, release):
+    """Popup shown when a newer version exists: changelog of the release plus a
+    Download button (manual check and automatic startup check both use it)."""
+    version = release["version"].lstrip("vV")
+    dialog = Adw.AlertDialog(
+        heading=_("Galet {version} is available").format(version=version),
+        body=_("What's new:"))
+    label = Gtk.Label(label=changelog_markup(release["body"]), use_markup=True, wrap=True,
+                      xalign=0.0, selectable=True)
+    scroll = Gtk.ScrolledWindow(child=label, min_content_height=140, max_content_height=380,
+                                propagate_natural_height=True, hscrollbar_policy=Gtk.PolicyType.NEVER)
+    dialog.set_extra_child(scroll)
+    dialog.add_response("later", _("Later"))
+    dialog.add_response("download", _("Download"))
+    dialog.set_response_appearance("download", Adw.ResponseAppearance.SUGGESTED)
+    dialog.set_default_response("download")
+    dialog.set_close_response("later")
+    dialog.connect("response", lambda _d, r: open_download_page(parent) if r == "download" else None)
+    dialog.present(parent)
+    return dialog
+
+
 def check_automatically(app):
     """Once a day at most, quietly notify when a newer version exists."""
     settings = app.settings
@@ -101,12 +140,8 @@ def check_automatically(app):
         window = app.get_active_window()
         if window is None or error is not None or release is None:
             return
-        version = release["version"].lstrip("vV")
         if not is_newer(release["version"], __version__):
             return
-        toast = Adw.Toast(title=_("Galet {version} is available").format(version=version),
-                          button_label=_("Download"), timeout=15)
-        toast.connect("button-clicked", lambda *_a: open_download_page(window))
-        window.toast_overlay.add_toast(toast)
+        present_release(window, release)
 
     check(done)

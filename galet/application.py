@@ -269,20 +269,10 @@ class GaletApplication(Adw.Application):
             if error is not None or release is None:
                 win.toast(_("Could not check for updates (offline?)"))
                 return
-            version = release["version"].lstrip("vV")
             if not updates.is_newer(release["version"], __version__):
                 win.toast(_("Galet is up to date ({version})").format(version=__version__))
                 return
-            dialog = Adw.AlertDialog(
-                heading=_("Galet {version} is available").format(version=version),
-                body=release["body"] or _("A new version of Galet is ready."))
-            dialog.add_response("later", _("Later"))
-            dialog.add_response("download", _("Download"))
-            dialog.set_response_appearance("download", Adw.ResponseAppearance.SUGGESTED)
-            dialog.set_default_response("download")
-            dialog.set_close_response("later")
-            dialog.connect("response", lambda _d, r: updates.open_download_page(win) if r == "download" else None)
-            dialog.present(win)
+            updates.present_release(win, release)
 
         updates.check(done)
 

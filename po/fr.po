@@ -2213,3 +2213,7 @@ msgstr "Comparaison… {n} dossiers comparés"
 
 msgid "Both folders are compared each time; on a server, a big site can take a minute."
 msgstr "Les deux dossiers sont comparés à chaque fois ; sur un serveur, un gros site peut prendre une minute."
+
+#: galet/updates.py
+msgid "What's new:"
+msgstr "Nouveautés :"

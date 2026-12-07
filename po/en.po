@@ -2895,3 +2895,7 @@ msgstr "No folder at “{path}”"
 #: galet/window.py:1164
 msgid "Go to Location"
 msgstr "Go to Location"
+
+#: galet/updates.py
+msgid "What's new:"
+msgstr "What's new:"
