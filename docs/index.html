@@ -211,7 +211,7 @@
     <section id="fonctions">
       <div class="wrap">
         <h2>Tout ce qui manquait sous Linux</h2>
-        <p class="sub">Les meilleures idées du Finder d'Apple, adaptées à GNOME, sans changer vos habitudes.</p>
+        <p class="sub">Les meilleures idées du Finder d'Apple, adaptées à GNOME et KDE Plasma, sans changer vos habitudes.</p>
         <div class="grid">
           <div class="card"><div class="ico">🏷️</div><h3>Tags de couleur</h3><p>Clic droit → une pastille. Tous les fichiers d'un même tag en un clic depuis la barre latérale.</p></div>
           <div class="card"><div class="ico">🗂️</div><h3>4 présentations</h3><p>Icônes, liste, colonnes avec aperçu, galerie. Chaque dossier retient la sienne.</p></div>
@@ -219,7 +219,7 @@
           <div class="card"><div class="ico">⚡</div><h3>Actions rapides</h3><p>Pivoter, convertir, réduire une image, créer un PDF, compresser, extraire.</p></div>
           <div class="card"><div class="ico">↩️</div><h3>Confort</h3><p>Annuler (Ctrl+Z), renommer sur place, onglets, glisser-déposer, Coup d'œil (Espace).</p></div>
           <div class="card"><div class="ico">📁</div><h3>Dossiers colorés</h3><p>Choisissez la couleur d'un dossier, ou laissez-le prendre celle de son tag.</p></div>
-          <div class="card"><div class="ico">🌐</div><h3>Gestionnaire de serveurs</h3><p>SFTP, SMB, FTP, WebDAV (Nextcloud, kDrive…) : une fiche par serveur, connexion en un clic, mot de passe dans le trousseau GNOME.</p></div>
+          <div class="card"><div class="ico">🌐</div><h3>Gestionnaire de serveurs</h3><p>SFTP, SMB, FTP, WebDAV (Nextcloud, kDrive…) : une fiche par serveur, connexion en un clic, mot de passe dans le trousseau du système (GNOME Keyring / KWallet).</p></div>
           <div class="card"><div class="ico">💻</div><h3>Terminal intégré</h3><p>Un terminal sous vos fichiers (F4), ouvert dans le dossier affiché ou en SSH sur votre serveur.</p></div>
           <div class="card"><div class="ico">↔️</div><h3>Double panneau</h3><p>Votre ordinateur d'un côté, le serveur de l'autre (F3) : glissez-déposez pour transférer.</p></div>
           <div class="card"><div class="ico">🔐</div><h3>Tout est chiffré</h3><p>Liste des serveurs en AES-256, mot de passe maître facultatif, sauvegardes chiffrées.</p></div>
@@ -232,7 +232,7 @@
     <section id="captures">
       <div class="wrap">
         <h2>En images</h2>
-        <p class="sub">Une vraie application GNOME, qui suit le style de votre bureau.</p>
+        <p class="sub">Une application GTK native, qui suit le style de votre bureau (GNOME, KDE Plasma…).</p>
         <div class="gallery">
           <figure><img loading="lazy" src="screenshots/colonnes.png" alt="Vue en colonnes avec aperçu"><figcaption>Vue en colonnes, comme sur Mac</figcaption></figure>
           <figure><img loading="lazy" src="screenshots/galerie.png" alt="Vue Galerie"><figcaption>Galerie de photos</figcaption></figure>
@@ -255,7 +255,7 @@
           <h2 style="text-align:left">Serveurs, terminal et transferts</h2>
           <ul class="check">
             <li>Une <strong>fiche par serveur</strong> : protocole, hôte, port, dossier, identifiant — connexion en un clic</li>
-            <li>Mot de passe dans le <strong>trousseau GNOME</strong>, liste des serveurs <strong>chiffrée (AES-256)</strong>, mot de passe maître facultatif</li>
+            <li>Mot de passe dans le <strong>trousseau du système (GNOME Keyring / KWallet)</strong>, liste des serveurs <strong>chiffrée (AES-256)</strong>, mot de passe maître facultatif</li>
             <li><strong>Terminal intégré</strong> (F4 ou Ctrl+²) : dans le dossier affiché, ou en <strong>SSH</strong> sur le serveur</li>
             <li><strong>Double panneau</strong> (F3) : ordinateur à gauche, serveur à droite, glisser-déposer</li>
             <li><strong>Fusionner / Synchroniser</strong> : n'envoyer que les fichiers nouveaux ou modifiés, avec aperçu</li>
@@ -289,7 +289,7 @@
             <ol>
               <li><kbd>Ctrl</kbd>+<kbd>K</kbd> ouvre le gestionnaire de serveurs, puis <strong>Nouveau serveur</strong>.</li>
               <li>Choisissez le protocole (<strong>SFTP</strong>, SMB, WebDAV, FTP…), l'hôte, le port, le dossier et l'identifiant.</li>
-              <li>Le mot de passe est facultatif : il est gardé dans le <strong>trousseau GNOME</strong>. En SFTP, vos clés SSH (<code>~/.ssh</code>) sont utilisées automatiquement.</li>
+              <li>Le mot de passe est facultatif : il est gardé dans le <strong>trousseau du système (GNOME Keyring / KWallet)</strong>. En SFTP, vos clés SSH (<code>~/.ssh</code>) sont utilisées automatiquement.</li>
               <li>Le serveur apparaît dans la barre latérale : un clic et vous y êtes.</li>
             </ol>
           </div>
@@ -445,7 +445,7 @@ git push</pre>
         <p class="sub">Gratuit, sans compte, sans publicité. Il faut GTK 4.12+ et libadwaita 1.5+ (Zorin OS 17+, Ubuntu 24.04+, Fedora 40+).</p>
         <div class="card step" style="margin-bottom:18px;text-align:center">
           <h3 style="justify-content:center">🛍️ Le plus simple : la Logithèque</h3>
-          <p>Cliquez sur le bouton : votre Logithèque (GNOME Logiciels, Zorin, Ubuntu…) s'ouvre sur la fiche de Galet.
+          <p>Cliquez sur le bouton : votre Logithèque (GNOME Logiciels, KDE Discover, Zorin, Ubuntu…) s'ouvre sur la fiche de Galet.
             Cliquez sur « Installer ». <strong>Les mises à jour arrivent ensuite automatiquement.</strong></p>
           <p style="margin-top:16px"><a class="btn btn-primary" href="galet.flatpakref">🛍️ Installer dans la Logithèque</a></p>
           <pre style="text-align:left"><button class="copy">Copier</button>flatpak install --user --from https://floderail.github.io/galet/galet.flatpakref</pre>
@@ -528,14 +528,14 @@ cd galet && ./install.sh</pre>
     <section id="faq">
       <div class="wrap" style="max-width:820px">
         <h2>Questions fréquentes</h2>
-        <details><summary>Galet remplace-t-il l'explorateur de mon système ?</summary><p>Seulement si vous le souhaitez (<code>./install.sh --default</code>). Vous pouvez revenir à l'explorateur d'origine à tout moment avec <code>xdg-mime default org.gnome.Nautilus.desktop inode/directory</code>.</p></details>
+        <details><summary>Galet remplace-t-il l'explorateur de mon système ?</summary><p>Seulement si vous le souhaitez (<code>./install.sh --default</code>). Vous pouvez revenir à l'explorateur d'origine à tout moment avec <code>xdg-mime default org.gnome.Nautilus.desktop inode/directory</code> (sous KDE Plasma : <code>org.kde.dolphin.desktop</code>).</p></details>
         <details><summary>Où sont stockés mes tags ?</summary><p>Dans les fichiers eux-mêmes (attribut étendu <code>user.xdg.tags</code>, norme freedesktop, compatible KDE Dolphin). Ils suivent le fichier quand vous le déplacez ou le renommez.</p></details>
         <details><summary>L'IA envoie-t-elle mes fichiers sur Internet ?</summary><p>L'IA est désactivée par défaut. Avec Ollama, tout reste sur votre ordinateur. Si vous choisissez un service en ligne (Claude, Mistral, Gemini, ChatGPT), Galet vous prévient et n'envoie des noms de fichiers et de courts extraits que lorsque vous utilisez une fonction d'IA.</p></details>
         <details><summary>Galet sera-t-il sur Flathub ?</summary><p>Plus tard. Flathub demande un historique de développement plus long. En attendant, le bouton « Installer dans la Logithèque » utilise le dépôt Flatpak officiel de Galet, signé, avec mises à jour automatiques.</p></details>
         <details><summary>Le déploiement Git envoie-t-il mes fichiers secrets (.env) ?</summary><p>Non. Seuls les fichiers <strong>suivis par Git</strong> et modifiés par les commits poussés partent. Un <code>.env</code> non commité ou ignoré par <code>.gitignore</code> reste sur votre ordinateur.</p></details>
         <details><summary>J'ai poussé depuis un autre ordinateur : Galet le voit-il ?</summary><p>Galet lit l'état de GitHub connu de votre ordinateur (<code>origin/main</code>). Faites d'abord un <code>git pull</code> (ou <code>git fetch</code>) dans le projet, puis rouvrez le double panneau.</p></details>
         <details><summary>Et si je réécris l'historique (force push) ?</summary><p>Si le commit déployé n'existe plus, Galet repasse en « premier déploiement » : il compare les fichiers suivis par Git avec le serveur, puis retient le nouveau commit.</p></details>
-        <details><summary>Mes mots de passe de serveur sont-ils en sécurité ?</summary><p>Ils sont dans le trousseau GNOME, jamais dans un fichier. La liste des serveurs elle-même est chiffrée (AES-256), et vous pouvez la verrouiller par un mot de passe maître (Réglages → Serveurs → Sécurité).</p></details>
+        <details><summary>Mes mots de passe de serveur sont-ils en sécurité ?</summary><p>Ils sont dans le trousseau du système (KWallet sous KDE Plasma), jamais dans un fichier. La liste des serveurs elle-même est chiffrée (AES-256), et vous pouvez la verrouiller par un mot de passe maître (Réglages → Serveurs → Sécurité).</p></details>
         <details><summary>Galet est-il gratuit ?</summary><p>Oui, totalement. C'est un logiciel libre sous licence GPL-3.0 : vous pouvez l'utiliser, l'étudier, le modifier et le partager.</p></details>
         <details><summary>Comment signaler un bug ou proposer une idée ?</summary><p>Sur la page <a href="https://github.com/FloDerail/galet/issues">Issues</a> du projet. Joignez le fichier <code>~/.cache/galet/galet.log</code> si possible.</p></details>
       </div>

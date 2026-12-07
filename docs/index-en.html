@@ -211,7 +211,7 @@
     <section id="features">
       <div class="wrap">
         <h2>Everything that was missing on Linux</h2>
-        <p class="sub">The best ideas from Apple's Finder, adapted to GNOME, without changing your habits.</p>
+        <p class="sub">The best ideas from Apple's Finder, adapted to GNOME and KDE Plasma, without changing your habits.</p>
         <div class="grid">
           <div class="card"><div class="ico">🏷️</div><h3>Colour tags</h3><p>Right-click → a coloured dot. All files with the same tag in one click from the sidebar.</p></div>
           <div class="card"><div class="ico">🗂️</div><h3>4 views</h3><p>Icons, list, columns with preview, gallery. Each folder remembers its own.</p></div>
@@ -219,7 +219,7 @@
           <div class="card"><div class="ico">⚡</div><h3>Quick actions</h3><p>Rotate, convert, resize an image, create a PDF, compress, extract.</p></div>
           <div class="card"><div class="ico">↩️</div><h3>Comfort</h3><p>Undo (Ctrl+Z), rename in place, tabs, drag &amp; drop, Quick Look (Space).</p></div>
           <div class="card"><div class="ico">📁</div><h3>Coloured folders</h3><p>Pick a folder's colour, or let it take its tag's colour.</p></div>
-          <div class="card"><div class="ico">🌐</div><h3>Server manager</h3><p>SFTP, SMB, FTP, WebDAV (Nextcloud, kDrive…): one card per server, one-click connect, password in the GNOME keyring.</p></div>
+          <div class="card"><div class="ico">🌐</div><h3>Server manager</h3><p>SFTP, SMB, FTP, WebDAV (Nextcloud, kDrive…): one card per server, one-click connect, password in the system keyring (GNOME Keyring / KWallet).</p></div>
           <div class="card"><div class="ico">💻</div><h3>Built-in terminal</h3><p>A terminal below your files (F4), opened in the current folder or over SSH on your server.</p></div>
           <div class="card"><div class="ico">↔️</div><h3>Dual pane</h3><p>Your computer on one side, the server on the other (F3): drag &amp; drop to transfer.</p></div>
           <div class="card"><div class="ico">🔐</div><h3>Everything is encrypted</h3><p>Server list in AES-256, optional master password, encrypted backups.</p></div>
@@ -232,7 +232,7 @@
     <section id="screenshots">
       <div class="wrap">
         <h2>See it in pictures</h2>
-        <p class="sub">A true GNOME app that follows your desktop's style.</p>
+        <p class="sub">A native GTK app that follows your desktop's style (GNOME, KDE Plasma…).</p>
         <div class="gallery">
           <figure><img loading="lazy" src="screenshots/colonnes.png" alt="Column view with preview"><figcaption>Column view, like on Mac</figcaption></figure>
           <figure><img loading="lazy" src="screenshots/galerie.png" alt="Gallery view"><figcaption>Photo gallery</figcaption></figure>
@@ -255,7 +255,7 @@
           <h2 style="text-align:left">Servers, terminal and transfers</h2>
           <ul class="check">
             <li>One <strong>card per server</strong>: protocol, host, port, folder, login — one-click connect</li>
-            <li>Password in the <strong>GNOME keyring</strong>, server list <strong>encrypted (AES-256)</strong>, optional master password</li>
+            <li>Password in the <strong>system keyring (GNOME Keyring / KWallet)</strong>, server list <strong>encrypted (AES-256)</strong>, optional master password</li>
             <li><strong>Built-in terminal</strong> (F4 or Ctrl+²): in the current folder, or over <strong>SSH</strong> on the server</li>
             <li><strong>Dual pane</strong> (F3): computer left, server right, drag &amp; drop</li>
             <li><strong>Merge / Sync</strong>: send only new or modified files, with preview</li>
@@ -289,7 +289,7 @@
             <ol>
               <li><kbd>Ctrl</kbd>+<kbd>K</kbd> opens the server manager, then <strong>New server</strong>.</li>
               <li>Pick the protocol (<strong>SFTP</strong>, SMB, WebDAV, FTP…), host, port, folder and login.</li>
-              <li>The password is optional: it is kept in the <strong>GNOME keyring</strong>. Over SFTP, your SSH keys (<code>~/.ssh</code>) are used automatically.</li>
+              <li>The password is optional: it is kept in the <strong>system keyring (GNOME Keyring / KWallet)</strong>. Over SFTP, your SSH keys (<code>~/.ssh</code>) are used automatically.</li>
               <li>The server appears in the sidebar: one click and you are in.</li>
             </ol>
           </div>
@@ -445,7 +445,7 @@ git push</pre>
         <p class="sub">Free, no account, no ads. Requires GTK 4.12+ and libadwaita 1.5+ (Zorin OS 17+, Ubuntu 24.04+, Fedora 40+).</p>
         <div class="card step" style="margin-bottom:18px;text-align:center">
           <h3 style="justify-content:center">🛍️ Easiest: the Software app</h3>
-          <p>Click the button: your Software app (GNOME Software, Zorin, Ubuntu…) opens on Galet's page.
+          <p>Click the button: your Software app (GNOME Software, KDE Discover, Zorin, Ubuntu…) opens on Galet's page.
             Click "Install". <strong>Updates then arrive automatically.</strong></p>
           <p style="margin-top:16px"><a class="btn btn-primary" href="galet.flatpakref">🛍️ Install in Software</a></p>
           <pre style="text-align:left"><button class="copy">Copy</button>flatpak install --user --from https://floderail.github.io/galet/galet.flatpakref</pre>
@@ -528,14 +528,14 @@ cd galet && ./install.sh</pre>
     <section id="faq">
       <div class="wrap" style="max-width:820px">
         <h2>Frequently asked questions</h2>
-        <details><summary>Does Galet replace my system's file manager?</summary><p>Only if you want (<code>./install.sh --default</code>). You can switch back to the original file manager anytime with <code>xdg-mime default org.gnome.Nautilus.desktop inode/directory</code>.</p></details>
+        <details><summary>Does Galet replace my system's file manager?</summary><p>Only if you want (<code>./install.sh --default</code>). You can switch back to the original file manager anytime with <code>xdg-mime default org.gnome.Nautilus.desktop inode/directory</code> (on KDE Plasma: <code>org.kde.dolphin.desktop</code>).</p></details>
         <details><summary>Where are my tags stored?</summary><p>In the files themselves (extended attribute <code>user.xdg.tags</code>, freedesktop standard, compatible with KDE Dolphin). They follow the file when you move or rename it.</p></details>
         <details><summary>Does the AI send my files to the Internet?</summary><p>AI is off by default. With Ollama, everything stays on your computer. If you pick an online service (Claude, Mistral, Gemini, ChatGPT), Galet warns you and only sends file names and short snippets when you use an AI feature.</p></details>
         <details><summary>Will Galet be on Flathub?</summary><p>A submission is in review (PR #11515). Meanwhile, the "Install in Software" button uses Galet's official signed Flatpak repo, with automatic updates.</p></details>
         <details><summary>Does Git deployment send my secret files (.env)?</summary><p>No. Only <strong>Git-tracked</strong> files changed by pushed commits are sent. An uncommitted or <code>.gitignore</code>d <code>.env</code> stays on your computer.</p></details>
         <details><summary>I pushed from another computer: does Galet see it?</summary><p>Galet reads the GitHub state known to your computer (<code>origin/main</code>). First run <code>git pull</code> (or <code>git fetch</code>) in the project, then reopen the dual pane.</p></details>
         <details><summary>What if I rewrite history (force push)?</summary><p>If the deployed commit no longer exists, Galet falls back to "first deployment": it compares Git-tracked files with the server, then records the new commit.</p></details>
-        <details><summary>Are my server passwords safe?</summary><p>They live in the GNOME keyring, never in a file. The server list itself is encrypted (AES-256), and you can lock it with a master password (Settings → Servers → Security).</p></details>
+        <details><summary>Are my server passwords safe?</summary><p>They live in the system keyring (KWallet on KDE Plasma), never in a file. The server list itself is encrypted (AES-256), and you can lock it with a master password (Settings → Servers → Security).</p></details>
         <details><summary>Is Galet free?</summary><p>Yes, completely. It is free software under the GPL-3.0 license: you can use, study, modify and share it.</p></details>
         <details><summary>How do I report a bug or suggest a feature?</summary><p>On the project's <a href="https://github.com/FloDerail/galet/issues">Issues</a> page. Attach <code>~/.cache/galet/galet.log</code> if possible.</p></details>
       </div>
