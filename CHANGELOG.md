@@ -4,6 +4,8 @@ Galet — logiciel libre et open source de [Florian Dérail](https://floriandera
 
 ## Non publié — Intégration KDE Plasma et modèles de documents
 
+- 🎨 **Six nouveaux thèmes** : KDE Breeze, Orchis, Catppuccin Mocha, Nord,
+  Sweet Ambar Blue et WhiteSur, chacun en clair et sombre, dans Réglages → Apparence.
 - 📄 **Modèles de documents** : les fichiers déposés dans le dossier XDG Templates
   (`~/Templates`, `~/Modèles`…) apparaissent dans le menu contextuel d'un dossier :
   « Nouveau à partir d'un modèle » copie le modèle dans le dossier courant avec un
@@ -17,6 +19,8 @@ Galet — logiciel libre et open source de [Florian Dérail](https://floriandera
 - 🗂️ **Fichier .desktop** : catégorie `KDE` ajoutée ; manifeste Flatpak : accès D-Bus à
   `org.kde.kdeconnect`.
 
+- 🎨 **Six new themes**: KDE Breeze, Orchis, Catppuccin Mocha, Nord, Sweet Ambar
+  Blue and WhiteSur, each in light and dark, in Settings → Appearance.
 - 📄 **Document templates**: files dropped in the XDG Templates folder (`~/Templates`…)
   appear in a folder's context menu: “New from Template” copies the model into the
   current folder with a unique name, undoable (Ctrl+Z), like in Finder.
