@@ -4,7 +4,7 @@
 
 # Galet
 
-**A Finder-inspired file manager for GNOME / Zorin OS / Ubuntu.**
+**A Finder-inspired file manager for GNOME**
 Free and open source software by **[Florian Dérail](https://florianderail.fr)**.
 *Un gestionnaire de fichiers inspiré du Finder d'Apple, pour GNOME.*
 
