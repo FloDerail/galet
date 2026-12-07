@@ -76,8 +76,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/FloDerail/galet.git
-        tag: v0.13.0
-        commit: 4a0085cf2f79c5582cb80bef5d2b29d73b6b815d
+        tag: v0.14.0
+        commit: 5136c36648e066fd7e205fd0aaa29df750037b61
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$

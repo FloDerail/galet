@@ -36,32 +36,6 @@
   <url type="bugtracker">https://github.com/FloDerail/galet/issues</url>
   <url type="vcs-browser">https://github.com/FloDerail/galet</url>
   <url type="translate">https://github.com/FloDerail/galet/blob/main/CONTRIBUTING.md</url>
-  <screenshots>
-    <screenshot type="default">
-      <caption>Icon view with colour tags</caption>
-      <image>https://raw.githubusercontent.com/FloDerail/galet/main/docs/screenshots/icones-tags.png</image>
-    </screenshot>
-    <screenshot>
-      <caption>Column view</caption>
-      <image>https://raw.githubusercontent.com/FloDerail/galet/main/docs/screenshots/colonnes.png</image>
-    </screenshot>
-    <screenshot>
-      <caption>Gallery view</caption>
-      <image>https://raw.githubusercontent.com/FloDerail/galet/main/docs/screenshots/galerie.png</image>
-    </screenshot>
-    <screenshot>
-      <caption>Grouped icon view with coloured folders</caption>
-      <image>https://raw.githubusercontent.com/FloDerail/galet/main/docs/screenshots/icones-groupees.png</image>
-    </screenshot>
-    <screenshot>
-      <caption>Search inside documents</caption>
-      <image>https://raw.githubusercontent.com/FloDerail/galet/main/docs/screenshots/recherche-contenu.png</image>
-    </screenshot>
-    <screenshot>
-      <caption>macOS theme</caption>
-      <image>https://raw.githubusercontent.com/FloDerail/galet/main/docs/screenshots/theme-macos.png</image>
-    </screenshot>
-  </screenshots>
   <branding>
     <color type="primary" scheme_preference="light">#c9cff2</color>
     <color type="primary" scheme_preference="dark">#3b4a7a</color>
